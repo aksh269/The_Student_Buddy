@@ -1,18 +1,26 @@
-# ignore everything
-*
+# Python cache and virtual environments
+__pycache__/
+**/__pycache__/
+.venv/
+*.py[cod]
+.pytest_cache/
 
-# allow specific files
-!.gitignore
-!scraper.py
+# OS & editor files
+.DS_Store
 
-# allow folder (escape space!)
-!daiict_documents\ raw/
-!daiict_documents\ raw/**
+# Frontend dependencies, build output, and installers
+frontend/node_modules/
+frontend/dist/
+frontend/*.pkg
 
-!daiict_document processed/
-!daiict_document processed/**
+# Local environment and secrets
+.env
+.env.*
+!.env.example
 
-!README.md
-
-!Vector_Database/
-!Vector_Database/**
+# Runtime & generated databases / trace logs
+db/app.db
+db/chroma_db/
+*.db-wal
+*.db-shm
+eval/*_trace.jsonl

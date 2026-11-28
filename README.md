@@ -1,137 +1,144 @@
-# 🚀 Project Context: Student Buddy
+# StudentBuddy (UniAsist) — DA-IICT / DAU Campus AI Assistant
 
-This repository contains the current data preparation work for **Student Buddy**, a chatbot for DAIICT students.
+**StudentBuddy** is a multi-agent, retrieval-augmented campus assistant built for **Dhirubhai Ambani University (DAU, formerly DA-IICT)** students. It answers questions across academic policies, course catalogs, admissions, scholarships, placements, faculty directories, administrative procedures, and live campus events using hybrid dense + lexical search, multi-query expansion, bounded multi-hop retrieval, and tool-aware orchestration.
 
-### 📋 Project Details
-- **Institution:** DAIICT
-- **Chatbot Name:** Student Buddy
-- **Faculty Mentor:** Dr. Amit Mankodi (Amit Mankodi Sir)
----
-
-## 🛠️ Scraper Scripts
-
-The workspace contains scripts used to harvest and update the raw data from the intranet and official portal:
-- [`scraper.py`](./scraper.py): A multi-threaded web crawler that scans the DA-IICT intranet portal, builds an `inventory.csv` list of academic documents, and downloads them.
-- [`scrape_programs_of_study.py`](./scrape_programs_of_study.py): A web scraper that fetches curricula details, descriptions, downloadable PDFs/DOCs, and links from the official DA-IICT Programs of Study site, compiling them into organized category folders.
+- **Institution:** Dhirubhai Ambani University (DA-IICT), Gandhinagar
+- **Faculty Mentor:** Dr. Amit Mankodi
 
 ---
 
-## 📂 Detailed Knowledge Base Directory Structure
+## System Architecture
 
-All crawled files are normalized into Markdown format and organized under the main directory: [`daiict_document processed`](./daiict_document%20processed).
+```mermaid
+flowchart TD
+    UI["React + Vite Frontend (frontend/src)"] -->|REST / SSE| API["FastAPI Backend (app/main.py, app/api/routes.py)"]
+    API --> MEM["Conversation Memory (Redis / In-Memory)"]
+    API --> ORCH["Orchestrator & Evaluation Matrix (app/agents/orchestrator.py, evaluation_matrix.py)"]
 
-### 📋 Knowledge Base Dashboard
+    ORCH -->|Single-Intent Specialist| SPEC["Specialized Agents (Academic, Placement, Faculty, Admin, Events, Grade)"]
+    ORCH -->|General / Compound / Multi-Tool| RAG["LangGraph RagAgent (app/agents/rag_agent.py)"]
 
-| Directory Category | Path (Relative Link) | Files / Sub-folders | Summary of Covered Knowledge |
-| :--- | :--- | :--- | :--- |
-| **Academic** | [`/daiict_document processed/Academic`](./daiict_document%20processed/Academic) | 6 root files, 3 folders | Course booklets (Autumn/Winter), academic requirements, and internship policies. |
-| **Academic Rules & Guidelines** | [`/daiict_document processed/Academic Rules-Guidelines`](./daiict_document%20processed/Academic%20Rules-Guidelines) | 8 root files, 3 folders | Conduct codes, vehicle policies, exam regulations, and project/thesis guidelines. |
-| **Administration** | [`/daiict_document processed/administration`](./daiict_document%20processed/administration) | 22 files | Governance policies, TA/TF guidelines, employee terms, and holiday schedules. |
-| **Admissions** | [`/daiict_document processed/Admissions`](./daiict_document%20processed/Admissions) | 4 major folders | Eligibility, FAQs, seat criteria for UG, PG, Dual Degrees, and PhD. |
-| **Announcements** | [`/daiict_document processed/Announcement`](./daiict_document%20processed/Announcement) | 4 root files, 6 folders | Payment manuals, Moodle settings, ID cards, and medical insurance processes. |
-| **Faculty Profiles** | [`/daiict_document processed/faculty`](./daiict_document%20processed/faculty) | 9 root files, 5 folders | Detailed profile directories for Regular, Adjunct, Practice, and Int'l faculty. |
-| **Placements** | [`/daiict_document processed/placements`](./daiict_document%20processed/placements) | 12 files | Recruitment procedures, company rules (Dream categories), and placement stats. |
-| **Programs of Study** | [`/daiict_document processed/programs_of_study`](./daiict_document%20processed/programs_of_study) | 4 folders | Detailed course lists and curricula for all degrees offered. |
-| **Scholarships** | [`/daiict_document processed/scholarships DAIICT 2026`](./daiict_document%20processed/scholarships%20DAIICT%202026) | 15 files | Financial aid guidelines (DAFS, Cybage, Government, and Merit-cum-Means). |
-| **Student Services** | [`/daiict_document processed/student_services`](./daiict_document%20processed/student_services) | 13 root files, 5 folders | Hostel rules, committees (IEEE, Grievances), contacts, and social media links. |
+    RAG --> RW["Coreference Rewriting & Acronym Expansion (query_understanding.py)"]
+    RW --> PLAN{"Tool Planner (tool_planner.py)"}
 
----
+    PLAN -->|Tool Steps| TOOLS["Tool Registry (SPI/CPI, Placement Rules, Course Catalog, Faculty, Admin, Deadlines, SBG Events)"]
+    PLAN -->|RAG Steps| MQ["Multi-Query Retrieval (rag_service.py): Dense BGE-M3 + Cached BM25 -> Global RRF -> Dedupe & Diversity"]
 
-### 1. 🎓 Academic
-- **Path:** [`daiict_document processed/Academic`](./daiict_document%20processed/Academic)
-- **Overview:** Houses registration guides, official notices, graduation rules, and comprehensive curriculum details.
-- **Detailed Structure:**
-  - **Core Policies:** Handles registration notices, Student Document Services, and committee guidelines like [`Committees_T&R_2024-25 updated.md`](./daiict_document%20processed/Academic/Committees_T%26R_2024-25%20updated.md) and [`Minor_RAS_Policy_Document.md`](./daiict_document%20processed/Academic/Minor_RAS_Policy_Document.md).
-  - [`academic requirement`](./daiict_document%20processed/Academic/academic%20requirement): Contains 17 files detailing course structures and academic requirements for B.Tech (ICT, ICT-CS, MnC, EVD), M.Sc (IT, DS, AA), M.Tech (EC, ICT, CS&ML), M.Des (CD, IUxD), and PhD (HSS & Design, Engineering Science) streams.
-  - [`Course`](./daiict_document%20processed/Academic/Course):
-    - [`Course_Files_Autumn_2025_26`](./daiict_document%20processed/Academic/Course/Course_Files_Autumn_2025_26): Includes the Autumn semester course booklet and a subfolder of **109 individual course files** (e.g. CS374, CT204, DS603) detailing syllabus, instructors, and evaluation criteria.
-    - [`Course_Files_Winter_2025_26`](./daiict_document%20processed/Academic/Course/Course_Files_Winter_2025_26): Includes the Winter semester course booklet and a subfolder of **94 individual course files** (e.g. CS301, CT216, IT549).
-  - [`UG Internships`](./daiict_document%20processed/Academic/UG%20Internships): Contains materials for Summer Research, Industrial, and Rural internships, detailing safety guidelines, host organization reports (e.g., Seva Mandir, Prayas), FAQ packets, and student evaluation rubrics.
+    MQ --> MH{"Multi-Hop Sufficiency Check (multihop.py, max_hops=3)"}
+    MH -->|Missing Entity / Route Gap| MQ
+    MH -->|Resolved| POOL["Unified Evidence Pool + Authority Directory (entity_index.py)"]
+    TOOLS --> POOL
 
-### 2. 📜 Academic Rules & Guidelines
-- **Path:** [`daiict_document processed/Academic Rules-Guidelines`](./daiict_document%20processed/Academic%20Rules-Guidelines)
-- **Overview:** General code of conduct, medical benefits, and project workflows.
-- **Detailed Structure:**
-  - **General Guidelines:** Policies on late registration fines, student code of conduct, vehicle rules, and program transfers.
-  - [`Examinations Related`](./daiict_document%20processed/Academic%20Rules-Guidelines/Examinations%20Related): Exam rules, malpractice guidelines, and written exam guidelines for candidates with benchmark disabilities.
-  - [`Honours-Minor Policy`](./daiict_document%20processed/Academic%20Rules-Guidelines/Honours-Minor%20Policy%28Minor_Robotic%20and%20Autonomous%29): Policies for the Robotic and Autonomous Systems minor.
-  - [`Project-Thesis Guidelines`](./daiict_document%20processed/Academic%20Rules-Guidelines/Project-Thesis%20Guidelines): Deliverable rules for B.Tech Projects/Mini-Projects, M.Sc DS projects, and M.Tech Project/Thesis.
+    POOL --> SYNTH["Concise Grounded Synthesis (vLLM Qwen2.5-7B-Instruct + post_check_answer)"]
+    SYNTH -->|Streamed / JSON Response| UI
+```
 
-### 3. 🏢 Administration
-- **Path:** [`daiict_document processed/administration`](./daiict_document%20processed/administration)
-- **Overview:** Comprises 22 documentation files handling general institutional governance and policies.
-- **Detailed Structure:**
-  - Alumni privacy rules, employee service conditions, e-governance policies, travel policy, and TA/TF (Teaching Assistant/Fellow) policy frameworks.
-  - Plagiarism prevention rules, public self-disclosures (2025), and GSIRF accreditation status details.
-  - Grievance Redressal Authorities lists for students, faculty, and staff.
+### Core Pipeline Components
 
-### 4. 📝 Admissions
-- **Path:** [`daiict_document processed/Admissions`](./daiict_document%20processed/Admissions)
-- **Overview:** Contains admission handbooks, eligibility rules, and admission FAQs.
-- **Detailed Structure:**
-  - **Undergraduate:** Admissions guidelines for B.Tech CS-AI, ECE, EVD, Honours ICT, ICT, and MnC (broken down by Gujarat Category, All India Category, NRI/Foreign, and BTech FAQs).
-  - **Postgraduate:** All India and Gujarat category details for M.Tech ICT, and overview documents for M.Sc IT, M.Sc DS, M.Sc AA, and M.Des IUxD.
-  - **Dual Degrees & PhDs:** Admission rules for BS-MS (IT, DS-AI) and Ph.D (Regular, Part-Time, Visvesvaraya Scheme).
+1. **Query Understanding (`app/agents/query_understanding.py`):**
+   - Resolves follow-up pronouns and coreferences against chat history (`rewrite_with_history`).
+   - Expands institutional acronyms (`MnC`, `EVD`, `ICT`, `ICT-CS`, `SoT`, `SoL`, `PGPC`, `UGPC`, `DAFS`, `ACPC`, `EHC`, `SBG`, `MSTC`, `CINS`, `Dean AP`).
+   - Detects aggregation/list intent (`detect_aggregation_intent`) to raise `top_k` (`9`) and per-source diversity (`4`) dynamically, while keeping factual lookups compact (`top_k=5, max_per_source=2`).
+   - Generates cached query variants (`generate_query_variants`) and decomposes compound questions (`decompose_query`).
 
-### 5. 📢 Announcements & Resources
-- **Path:** [`daiict_document processed/Announcement`](./daiict_document%20processed/Announcement)
-- **Overview:** Student announcements, payment procedures, and welfare forms.
-- **Detailed Structure:**
-  - **General Guidelines:** Charges for documents, emergency procedures, student ID card workflows, and leave policies.
-  - [`Fees-Payment`](./daiict_document%20processed/Announcement/Fees-Payment): Step-by-step instructions on paying fee adjustments through UniRP.
-  - [`ICT Policy`](./daiict_document%20processed/Announcement/ICT%20Policy): Guidelines on printing quotas and computer use on campus.
-  - [`IT Resouce Guide`](./daiict_document%20processed/Announcement/IT%20Resouce%20Guide): Registration guidelines for Moodle and remote network access.
-  - [`Medical Insurance_Students`](./daiict_document%20processed/Announcement/Medical%20Insurance_Students): Group mediclaim policy, claim form, standard procedures, and accident coverage details.
-  - [`Semester_Registration`](./daiict_document%20processed/Announcement/Semester_Registration): UniRP portal registration guides.
+2. **Hybrid Multi-Query & Authority Retrieval (`app/services/rag_service.py`, `app/services/entity_index.py`):**
+   - **Dense retrieval:** `BAAI/bge-m3` normalized embeddings in ChromaDB (`db/chroma_db`).
+   - **Lexical retrieval:** Stopword-filtered BM25 over a `(collection_name, count)`-cached inverted index.
+   - **Fusion & Deduplication:** Reciprocal Rank Fusion (`RRF_K = 60`), near-duplicate text fingerprinting, per-source diversity capping, optional `BAAI/bge-reranker-v2-m3` cross-encoder reranking, and short-stub continuation expansion.
+   - **Entity Directory:** Programmatically extracts canonical leadership and role mappings (`Dean (AP)`, `Dean (Research)`, `Dean (Faculty)`, `Dean (Students)`, `Director General`, `Directors of SoT/SoL`, `Registrar`, and `Executive Assistant – Dean (AP)`) to prevent role misattribution.
 
-### 6. 🧑‍🏫 Faculty Profiles
-- **Path:** [`daiict_document processed/faculty`](./daiict_document%20processed/faculty)
-- **Overview:** Profiles, Boards of Studies, dean details, tenure regulations, and lists of teaching fellows.
-- **Detailed Structure:**
-  - [`regular`](./daiict_document%20processed/faculty/regular): **76 files** representing profiles and research domains of all full-time regular faculty (e.g. Dr. Amit Mankodi, Dr. Aditya Tatu, Dr. Maniklal Das).
-  - [`adjunct`](./daiict_document%20processed/faculty/adjunct): **29 profiles** of visiting/adjunct faculty.
-  - [`international_adjunct`](./daiict_document%20processed/faculty/international_adjunct): **22 profiles** of international professors affiliated with DA-IICT.
-  - [`professor_of_practice`](./daiict_document%20processed/faculty/professor_of_practice): **11 profiles** of active industry leaders instructing specialized classes.
-  - [`distinguished`](./daiict_document%20processed/faculty/distinguished): Profiles of distinguished faculty.
+3. **Bounded Multi-Hop Retrieval (`app/services/multihop.py`):**
+   - Runs up to `max_hops=3` with an `EvidencePool` tracking `{sub_question -> EvidenceRecord}` across hops.
+   - Uses cheap slot/entity heuristics (and optional LLM check when ambiguous) to detect missing emails, office/room numbers, admission routes, or scholarship criteria, querying discovered Hop-1 entities in Hop 2.
 
-### 7. 💼 Placements
-- **Path:** [`daiict_document processed/placements`](./daiict_document%20processed/placements)
-- **Overview:** Job placement cell organization, rules, and statistics.
-- **Detailed Structure:**
-  - Includes placement cell guidelines (v1 & v2), placement brochures (2025-26), recruitment steps, and salary placement statistics (2025-26).
-  - Company categorization policies (classification of Dream, Super Dream, and exceptions), candidate offer rejection terms, and job switching rules.
-  - IPRS Placement Report (2023-24).
+4. **Tool-Aware Orchestration (`app/agents/tool_planner.py`, `app/agents/tools/`):**
+   - Plans and executes existing campus tools alongside RAG retrieval:
+     - `calculate_spi_cpi` (`grade_tools.py`)
+     - `evaluate_placement_rules` & `search_placement_docs` (`placement_tools.py`)
+     - `search_course_catalog` (`academic_tools.py`)
+     - `search_faculty_profiles` (`faculty_tools.py`)
+     - `search_admin_procedures` (`admin_tools.py`)
+     - `extract_academic_deadlines` & `generate_ics_calendar` (`calendar_tools.py`)
+     - `get_sbg_events` (`sbg_events_tool.py`)
+   - Executes independent steps in parallel and dependent steps sequentially, isolating tool failures with explicit error records so partial evidence is preserved.
 
-### 8. 📖 Programs of Study (Curricula)
-- **Path:** [`daiict_document processed/programs_of_study`](./daiict_document%20processed/programs_of_study)
-- **Overview:** Explicit program structure and curriculum layouts.
-- **Detailed Structure:**
-  - [`undergraduate_programs`](./daiict_document%20processed/programs_of_study/undergraduate_programs): Curriculum rules for B.Tech CS-AI, B.Tech ECE-AI, B.Tech EVD, B.Tech Honours ICT with Computational Science, B.Tech ICT, and B.Tech MnC.
-  - [`postgraduate_programs`](./daiict_document%20processed/programs_of_study/postgraduate_programs): Layouts for M.Des (CD, IUxD), M.Sc (AA, DS, IT), and M.Tech ICT.
-  - [`dual_degree_programs`](./daiict_document%20processed/programs_of_study/dual_degree_programs): Structuring of the BS-MS in IT and BS-MS in DS & AI.
-  - [`doctoral_program`](./daiict_document%20processed/programs_of_study/doctoral_program): PhD program details and parameters.
+5. **Concise Grounded Synthesis (`app/config.py`, `app/prompts.py`, `app/services/rag_service.py`):**
+   - Controlled via toggleable flags: `RAG_MULTI_QUERY`, `RAG_MULTI_HOP`, `RAG_TOOL_PLANNER`, and `RAG_CONCISE_SYNTHESIS`.
+   - Enforces strict role-to-name attribution, partial-evidence reporting, `[at]`/`[dot]` email normalization, and post-generation email verification (`post_check_answer`).
 
-### 9. 💰 Scholarships
-- **Path:** [`daiict_document processed/scholarships DAIICT 2026`](./daiict_document%20processed/scholarships%20DAIICT%202026)
-- **Overview:** Comprehensive financial assistance details.
-- **Detailed Structure:**
-  - Includes 15 files covering B.Tech DAFS (Dhirubhai Ambani Foundation Scholarship), Institute fellowships, Merit-cum-Means terms, and program-wise fellowships (M.Des, M.Sc AA/DS/IT).
-  - Outlines Gujarat Government financial aid programs, Cybage Khushboo, HEST, Jai Jhulelal, and Satnaam WaheGuruji scholarships.
-
-### 10. 🏫 Student Services & Campus Life
-- **Path:** [`daiict_document processed/student_services`](./daiict_document%20processed/student_services)
-- **Overview:** Activities, medical systems, contact info, rules, and student organizations.
-- **Detailed Structure:**
-  - Dean of Students rules, holiday lists (2026), first-year onboarding guidelines, and campus events.
-  - [`alumni`](./daiict_document%20processed/student_services/alumni): Association rules, document requests, ID card processes, and alumni drives.
-  - [`committees`](./daiict_document%20processed/student_services/committees): Charters for E-Cell (Entrepreneurship Cell), Grievance Redressal Cells, IEEE Student Branch, and the Internal Complaints Committee (ICC).
-  - [`contact`](./daiict_document%20processed/student_services/contact): Administrative contact information, emergency phone lines, and directions/location contacts.
-  - [`rules`](./daiict_document%20processed/student_services/rules): Student leave policy, hostel rules and regulations, exam rules, disciplinary codes, vehicle guidelines, and UGC anti-ragging regulations.
-  - [`social_media`](./daiict_document%20processed/student_services/social_media): Integration details for Facebook, Instagram, LinkedIn, Twitter, and YouTube channels.
+6. **Dynamic Web-to-Markdown Ingestion (`app/services/web_to_md.py`, `app/api/document_routes.py`):**
+   - Converts live college web pages into clean Markdown and ingests them directly into ChromaDB alongside existing institutional documents.
 
 ---
 
-## 🤖 Data Ingestion Guidelines for Student Buddy
-1. **Clean Markdown Format:** All documentation files have been cleaned to minimize noise (script codes, styling elements, forms, and buttons are removed).
-2. **Strict Hierarchy:** Section titles (`#`, `##`, etc.) match structural divisions, ensuring splitters (e.g., recursive character text splitters) can partition files cleanly.
-3. **Cross-Linking:** Files contain relative links and references for RAG context verification.
+## Repository Structure
+
+```text
+The_Student_Buddy/
+├── app/
+│   ├── main.py                     # FastAPI application entrypoint
+│   ├── config.py                   # vLLM config, prompts, feature flags
+│   ├── prompts.py                  # User & concise synthesis prompt templates
+│   ├── api/                        # Chat, auth, and document management routes
+│   ├── agents/                     # Orchestrator, evaluation matrix, RagAgent, tool planner & tools
+│   ├── services/                   # RAG service, multihop, entity_index, web_to_md, SBG scraper
+│   └── memory/                     # Redis + fallback chat history store
+├── db/
+│   ├── document/daiict_document/   # Curated Markdown knowledge base (~556 docs)
+│   ├── document_loader.py          # Chunking + BAAI/bge-m3 ChromaDB ingestion script
+│   └── get_connection.py           # ChromaDB client helper
+├── eval/
+│   ├── dataset.csv                 # 32-query Phase 2 regression dataset
+│   ├── heldout_dataset.csv         # 32-query held-out evaluation dataset
+│   └── run_eval.py                 # Automated retrieval + LLM evaluation harness
+├── frontend/                       # React + Vite chat and document manager UI
+├── test_*.py                       # Unit and regression test suites
+├── requirements.txt                # Python dependencies
+└── API_README.md                   # API endpoint documentation
+```
+
+---
+
+## Setup & Running Locally
+
+### 1. Python Environment & Vector Database
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+
+# Build local ChromaDB index from db/document/daiict_document/
+python3 db/document_loader.py
+```
+
+### 2. Start Local LLM Server (`vllm-mlx`) & Backend API
+```bash
+# Example local Apple Silicon OpenAI-compatible server
+vllm-mlx serve mlx-community/Qwen2.5-7B-Instruct-4bit --host 0.0.0.0 --port 8000
+
+# Start FastAPI backend
+uvicorn app.main:app --host 0.0.0.0 --port 8080 --reload
+```
+
+### 3. Start Frontend
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+---
+
+## Testing & Evaluation
+
+```bash
+# Run unit and regression test suites
+RAG_OPENAI_MODEL=llama-rag python3 -m pytest \
+  test_rag_regression.py test_rag_pipeline.py test_agent_layer.py test_multi_agents.py test_web_to_md.py -v
+
+# Run retrieval-only evaluation on held-out benchmark
+python3 eval/run_eval.py --dataset eval/heldout_dataset.csv --retrieval-only --tag heldout_ret
+
+# Run full live-LLM evaluation
+python3 eval/run_eval.py --dataset eval/heldout_dataset.csv --with-llm --tag heldout_llm
+```
