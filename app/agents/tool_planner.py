@@ -23,6 +23,7 @@ from app.agents.tools.placement_tools import (
 )
 from app.agents.tools.sbg_events_tool import get_sbg_events
 from app.services import rag_service
+from app.services.guardrails import sanitize_tool_output, validate_tool_call
 from app.services.multihop import EvidencePool
 
 LOGGER = logging.getLogger(__name__)
@@ -237,9 +238,15 @@ def plan_query(query: str, use_llm: bool = False) -> Tuple[List[Dict[str, Any]],
 
     llm_calls = 0
     try:
-        from app.services.rag_service import _get_generation_model, _get_openai_client
+        from app.services.rag_service import (
+            _completion_kwargs,
+            _get_generation_model,
+            _get_openai_client,
+            _strip_think_tags,
+        )
 
         client = _get_openai_client()
+        model = _get_generation_model()
         sys_msg = (
             "Output ONLY valid JSON: a list of step objects "
             "[{\"id\":\"s1\",\"sub_question\":\"...\",\"source\":\"rag_search|calculate_spi_cpi|evaluate_placement_rules|"
@@ -247,18 +254,18 @@ def plan_query(query: str, use_llm: bool = False) -> Tuple[List[Dict[str, Any]],
             "get_sbg_events|search_placement_docs\",\"query\":\"...\",\"depends_on\":[]}]."
         )
         for attempt in range(2):
+            msgs = [
+                {"role": "system", "content": sys_msg},
+                {"role": "user", "content": query if attempt == 0 else f"Return ONLY valid JSON array for: {query}"},
+            ]
             resp = client.chat.completions.create(
-                model=_get_generation_model(),
-                messages=[
-                    {"role": "system", "content": sys_msg},
-                    {"role": "user", "content": query if attempt == 0 else f"Return ONLY valid JSON array for: {query}"},
-                ],
+                **_completion_kwargs(model, msgs, stream=False),
                 temperature=0.0,
                 max_tokens=240,
                 timeout=6,
             )
             llm_calls += 1
-            raw = (resp.choices[0].message.content or "").strip()
+            raw = _strip_think_tags(resp.choices[0].message.content or "")
             raw = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw, flags=re.DOTALL).strip()
             try:
                 parsed = json.loads(raw)
@@ -310,11 +317,14 @@ def execute_tool_plan(
         fn = TOOL_REGISTRY.get(src)
         if fn is None:
             return step["id"], "error", [], f"Unknown tool {src}"
+        tg = validate_tool_call(src, q_in, calls_so_far=len(tools_called))
+        if not tg.allowed:
+            return step["id"], src, [], f"[TOOL_BLOCKED: {tg.refusal_message}]"
         try:
             with ThreadPoolExecutor(max_workers=1) as ex:
-                fut = ex.submit(fn, q_in)
+                fut = ex.submit(fn, tg.sanitized_text)
                 out = fut.result(timeout=tool_timeout)
-            return step["id"], src, [], out
+            return step["id"], src, [], sanitize_tool_output(src, out)
         except FuturesTimeoutError:
             return step["id"], src, [], f"[TOOL_ERROR: {src} timed out after {tool_timeout}s; this part could not be retrieved]"
         except Exception as exc:

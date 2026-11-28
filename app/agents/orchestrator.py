@@ -14,6 +14,7 @@ from app.agents.specialized_agents import (
     GradeSimulatorAgent,
     PlacementAgent,
 )
+from app.services.guardrails import validate_and_sanitize_output, validate_input
 from app.services.rag_service import DEFAULT_TOP_K
 
 LOGGER = logging.getLogger(__name__)
@@ -86,16 +87,34 @@ class Orchestrator:
         collection_name: str = "documents_collection",
         session_id: str = "",
     ) -> Dict[str, Any]:
-        agent = self.resolve_agent(query)
+        in_guard = validate_input(query)
+        if not in_guard.allowed:
+            return {
+                "query": query,
+                "answer": in_guard.refusal_message or "Request blocked by input guardrail.",
+                "guardrail_blocked": in_guard.reason,
+                "retrieved_documents": [],
+                "context": "",
+            }
+
+        clean_query = in_guard.sanitized_text
+        agent = self.resolve_agent(clean_query)
         result = agent.run(
-            query=query,
+            query=clean_query,
             top_k=top_k,
             rerank=rerank,
             collection_name=collection_name,
             session_id=session_id,
         )
-        if isinstance(result, dict) and self.last_evaluation is not None:
-            result.setdefault("evaluation_matrix", self.last_evaluation["matrix"])
+        if isinstance(result, dict):
+            if result.get("answer"):
+                result["answer"] = validate_and_sanitize_output(
+                    result["answer"],
+                    context=result.get("context", ""),
+                    query=clean_query,
+                )
+            if self.last_evaluation is not None:
+                result.setdefault("evaluation_matrix", self.last_evaluation["matrix"])
         return result
 
     def stream(
@@ -106,14 +125,37 @@ class Orchestrator:
         collection_name: str = "documents_collection",
         session_id: str = "",
     ) -> Iterator[Dict[str, Any]]:
-        agent = self.resolve_agent(query)
-        yield from agent.stream(
-            query=query,
+        in_guard = validate_input(query)
+        if not in_guard.allowed:
+            refusal = in_guard.refusal_message or "Request blocked by input guardrail."
+            yield {"event": "status", "data": {"message": "Guardrail check completed"}}
+            yield {
+                "event": "final",
+                "data": {
+                    "answer": refusal,
+                    "guardrail_blocked": in_guard.reason,
+                    "retrieved_documents": [],
+                },
+            }
+            yield {"event": "done", "data": {}}
+            return
+
+        clean_query = in_guard.sanitized_text
+        agent = self.resolve_agent(clean_query)
+        for event in agent.stream(
+            query=clean_query,
             top_k=top_k,
             rerank=rerank,
             collection_name=collection_name,
             session_id=session_id,
-        )
+        ):
+            if event.get("event") == "final" and isinstance(event.get("data"), dict):
+                ans = event["data"].get("answer")
+                if ans:
+                    event["data"]["answer"] = validate_and_sanitize_output(
+                        ans, context="", query=clean_query
+                    )
+            yield event
 
 
 @lru_cache(maxsize=1)

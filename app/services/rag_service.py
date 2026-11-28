@@ -578,6 +578,9 @@ def _expand_short_or_list_chunks(
     wants_full_list = bool(
         re.search(r"\b(list\s+(?:all|every)|all\s+(?:the|\d+)|complete\s+list)\b", query or "", re.IGNORECASE)
     )
+    wants_detail = bool(
+        re.search(r"\b(in\s+detail|detailed|elaborate|full\s+policy|complete\s+policy)\b", query or "", re.IGNORECASE)
+    )
 
     needs_expand: List[int] = []
     for idx, doc in enumerate(retrieved_documents):
@@ -585,7 +588,7 @@ def _expand_short_or_list_chunks(
         if not meta.get("source_path") or meta.get("chunk_index") is None:
             continue
         text = (doc.get("text") or "").strip()
-        if len(text) < 200 or (idx < 3 and wants_full_list and "|" in text):
+        if len(text) < 200 or (idx < 3 and wants_full_list and "|" in text) or (idx < 2 and wants_detail):
             needs_expand.append(idx)
 
     if not needs_expand:
@@ -612,16 +615,24 @@ def _expand_short_or_list_chunks(
             expanded.append(doc)
             continue
 
-        target_ids = [f"{source_path}_{base_idx + offset}" for offset in (1, 2, 3)]
+        offsets = (-1, 1, 2, 3) if wants_detail else (1, 2, 3)
+        target_ids = [f"{source_path}_{base_idx + offset}" for offset in offsets if base_idx + offset >= 0]
         try:
             res = collection.get(ids=target_ids, include=["documents"])
             extra_map = dict(zip(res.get("ids") or [], res.get("documents") or []))
-            parts = [(doc.get("text") or "").strip()]
+            parts = []
+            if -1 in offsets:
+                prev_txt = (extra_map.get(f"{source_path}_{base_idx - 1}") or "").strip()
+                if prev_txt:
+                    parts.append(prev_txt)
+            parts.append((doc.get("text") or "").strip())
             for tid in target_ids:
+                if tid.endswith(f"_{base_idx - 1}"):
+                    continue
                 chunk_txt = (extra_map.get(tid) or "").strip()
                 if chunk_txt and chunk_txt not in parts[-1]:
                     parts.append(chunk_txt)
-            doc = {**doc, "text": "\n".join(parts)}
+            doc = {**doc, "text": "\n".join(p for p in parts if p)}
         except Exception:
             pass
         expanded.append(doc)
@@ -926,6 +937,26 @@ def _prepare_state_multi(
 
 
 _ANSWER_EMAIL_RE = re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b")
+_THINK_BLOCK_RE = re.compile(r"<think>.*?</think>\s*", re.DOTALL | re.IGNORECASE)
+
+
+def _strip_think_tags(text: str) -> str:
+    """Remove Qwen3 <think>...</think> reasoning blocks so only the final answer is returned."""
+    if not text:
+        return text
+    cleaned = _THINK_BLOCK_RE.sub("", text)
+    if "<think>" in cleaned.lower():
+        cleaned = re.split(r"<think>", cleaned, maxsplit=1, flags=re.IGNORECASE)[0]
+    return cleaned.strip()
+
+
+def _completion_kwargs(model: str, messages: List[Dict[str, str]], stream: bool = False) -> Dict[str, Any]:
+    kwargs: Dict[str, Any] = {"model": model, "messages": messages}
+    if stream:
+        kwargs["stream"] = True
+    if "qwen3" in (model or "").lower():
+        kwargs["extra_body"] = {"chat_template_kwargs": {"enable_thinking": False}}
+    return kwargs
 
 
 def post_check_answer(answer: str, context: str) -> str:
@@ -963,14 +994,19 @@ def _generate_answer(query: str, context: str, chat_history: List[Dict[str, str]
         {"role": "system", "content": sys_prompt},
     ]
     messages.extend(chat_history)
-    messages.append({"role": "user", "content": user_tmpl.format(query=query, context=context)})
-    response = client.chat.completions.create(
-        model=_get_generation_model(),
-        messages=messages,
+    user_content = user_tmpl.format(query=query, context=context)
+    if use_concise and re.search(r"\b(in\s+detail|detailed|elaborate|full\s+policy)\b", query or "", re.IGNORECASE):
+        user_content += "\nNote: The user explicitly asked for full details — provide a comprehensive, structured breakdown covering all clauses, roles, and rules in the evidence without cutting off at 120 words."
+    messages.append({"role": "user", "content": user_content})
+    model = _get_generation_model()
+    response = client.chat.completions.create(**_completion_kwargs(model, messages, stream=False))
+    from app.services.guardrails import validate_and_sanitize_output
+
+    answer = validate_and_sanitize_output(
+        response.choices[0].message.content or "",
+        context=context if use_concise else "",
+        query=query,
     )
-    answer = (response.choices[0].message.content or "").strip()
-    if use_concise:
-        answer = post_check_answer(answer, context)
     return answer
 
 
@@ -985,19 +1021,64 @@ def _stream_answer_tokens(query: str, context: str, chat_history: List[Dict[str,
         {"role": "system", "content": sys_prompt},
     ]
     messages.extend(chat_history)
-    messages.append({"role": "user", "content": user_tmpl.format(query=query, context=context)})
-    response = client.chat.completions.create(
-        model=_get_generation_model(),
-        messages=messages,
-        stream=True,
-    )
+    user_content = user_tmpl.format(query=query, context=context)
+    if use_concise and re.search(r"\b(in\s+detail|detailed|elaborate|full\s+policy)\b", query or "", re.IGNORECASE):
+        user_content += "\nNote: The user explicitly asked for full details — provide a comprehensive, structured breakdown covering all clauses, roles, and rules in the evidence without cutting off at 120 words."
+    messages.append({"role": "user", "content": user_content})
+    model = _get_generation_model()
+    response = client.chat.completions.create(**_completion_kwargs(model, messages, stream=True))
 
     answer_parts: List[str] = []
+    pending = ""
+    in_think = False
+    checked_prefix = False
+
     for chunk in response:
         token = _extract_stream_text(chunk)
-        if token:
-            answer_parts.append(token)
-            yield token
+        if not token:
+            continue
+        if in_think:
+            pending += token
+            end_idx = pending.lower().find("</think>")
+            if end_idx != -1:
+                after = pending[end_idx + len("</think>") :].lstrip("\r\n ")
+                in_think = False
+                pending = ""
+                if after:
+                    answer_parts.append(after)
+                    yield after
+            continue
+
+        if not checked_prefix:
+            pending += token
+            stripped = pending.lstrip()
+            if stripped.lower().startswith("<think>"):
+                in_think = True
+                checked_prefix = True
+                end_idx = pending.lower().find("</think>")
+                if end_idx != -1:
+                    after = pending[end_idx + len("</think>") :].lstrip("\r\n ")
+                    in_think = False
+                    pending = ""
+                    if after:
+                        answer_parts.append(after)
+                        yield after
+                continue
+            if len(stripped) < 7 and "<think>".startswith(stripped.lower()):
+                continue
+            checked_prefix = True
+            out = pending
+            pending = ""
+            answer_parts.append(out)
+            yield out
+            continue
+
+        answer_parts.append(token)
+        yield token
+
+    if pending and not in_think:
+        answer_parts.append(pending)
+        yield pending
 
     return "".join(answer_parts).strip()
 

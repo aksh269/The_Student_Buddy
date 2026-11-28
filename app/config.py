@@ -28,8 +28,9 @@ CONCISE_SYNTHESIS = _env_flag("RAG_CONCISE_SYNTHESIS", True)
 
 def resolve_openai_model() -> str:
     """Discover the active vLLM model and reject stale overrides."""
+    headers = {"Authorization": f"Bearer {OPENAI_API_KEY}"} if OPENAI_API_KEY else {}
     try:
-        response = requests.get(f"{OPENAI_BASE_URL}/models", timeout=5)
+        response = requests.get(f"{OPENAI_BASE_URL.rstrip('/')}/models", headers=headers, timeout=10)
         response.raise_for_status()
         models = response.json().get("data") or []
         model_ids = [str(model["id"]) for model in models if model.get("id")]

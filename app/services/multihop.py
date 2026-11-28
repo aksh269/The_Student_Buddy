@@ -170,31 +170,37 @@ def _subq_missing_gap(subq: str, records: Sequence[EvidenceRecord], discovered_e
 def _llm_gap_check(query: str, pool: EvidencePool) -> Optional[str]:
     """Optional cheap LLM sufficiency check only when heuristics are ambiguous."""
     try:
-        from app.services.rag_service import _get_generation_model, _get_openai_client
+        from app.services.rag_service import (
+            _completion_kwargs,
+            _get_generation_model,
+            _get_openai_client,
+            _strip_think_tags,
+        )
 
         client = _get_openai_client()
+        model = _get_generation_model()
         snippets = "\n".join(
             f"- [{r.source_title}] {r.text[:220].replace(chr(10), ' ')}"
             for r in pool.all_records()[:6]
         )
+        msgs = [
+            {
+                "role": "system",
+                "content": (
+                    "Check if the retrieved snippets contain enough information to answer every part of the question. "
+                    "Reply ONLY 'SUFFICIENT' or 'MISSING: <short 5-10 word search query for the missing fact>'."
+                ),
+            },
+            {"role": "user", "content": f"Question: {query}\n\nSnippets:\n{snippets}"},
+        ]
         resp = client.chat.completions.create(
-            model=_get_generation_model(),
-            messages=[
-                {
-                    "role": "system",
-                    "content": (
-                        "Check if the retrieved snippets contain enough information to answer every part of the question. "
-                        "Reply ONLY 'SUFFICIENT' or 'MISSING: <short 5-10 word search query for the missing fact>'."
-                    ),
-                },
-                {"role": "user", "content": f"Question: {query}\n\nSnippets:\n{snippets}"},
-            ],
+            **_completion_kwargs(model, msgs, stream=False),
             temperature=0.0,
             max_tokens=40,
             timeout=5,
         )
         pool.llm_calls += 1
-        out = (resp.choices[0].message.content or "").strip()
+        out = _strip_think_tags(resp.choices[0].message.content or "")
         if out.upper().startswith("MISSING:"):
             gap = out.split(":", 1)[1].strip()
             return expand_domain_acronyms(gap) if gap else None

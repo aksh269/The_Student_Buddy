@@ -33,6 +33,7 @@ _ACRONYM_EXPANSIONS: List[Tuple[re.Pattern[str], str]] = [
     (re.compile(r"\behc\b", re.IGNORECASE), "Electronics Hobby Club (EHC)"),
     (re.compile(r"\bbtp\b", re.IGNORECASE), "B.Tech Project (BTP)"),
     (re.compile(r"\bdac\b", re.IGNORECASE), "Disciplinary Action Committee (DAC)"),
+    (re.compile(r"\bpiaac\b", re.IGNORECASE), "Placements and Internship Affairs Action Committee (PIAAC)"),
     (re.compile(r"\bsbg\b", re.IGNORECASE), "Student Body Government (SBG)"),
     (re.compile(r"\bmstc\b", re.IGNORECASE), "Microsoft Student Technical Club (MSTC)"),
     (re.compile(r"\bcins\b", re.IGNORECASE), "Cyber Information and Network Security Club (CINS)"),
@@ -71,9 +72,15 @@ def rewrite_with_history(query: str, chat_history: List[Dict[str, str]]) -> str:
         return query
 
     try:
-        from app.services.rag_service import _get_generation_model, _get_openai_client
+        from app.services.rag_service import (
+            _completion_kwargs,
+            _get_generation_model,
+            _get_openai_client,
+            _strip_think_tags,
+        )
 
         client = _get_openai_client()
+        model = _get_generation_model()
         recent_history = chat_history[-4:]
         history_text = "\n".join(
             f"{'User' if m.get('role') == 'user' else 'Assistant'}: {m.get('content', '')[:220]}"
@@ -82,21 +89,21 @@ def rewrite_with_history(query: str, chat_history: List[Dict[str, str]]) -> str:
         prompt = (
             "Given the following conversation history and a follow-up question, rewrite the follow-up "
             "question into a standalone, complete search query by replacing ALL pronouns and ambiguous references "
-            "(e.g., 'his', 'her', 'it', 'its', 'one', 'they', 'that person', 'this program') with the exact "
+            "(e.g., 'his', 'her', 'it', 'its', 'one', 'they', 'that person', 'this program', 'this policy') with the exact "
             "person name, course code, club, or policy from the conversation history. "
             "Do NOT answer the question. Return ONLY the single rewritten standalone question.\n\n"
             f"Conversation History:\n{history_text}\n\n"
             f"Follow-up Question: {query}\n"
             "Standalone Question:"
         )
+        kwargs = _completion_kwargs(model, [{"role": "user", "content": prompt}], stream=False)
         response = client.chat.completions.create(
-            model=_get_generation_model(),
-            messages=[{"role": "user", "content": prompt}],
+            **kwargs,
             temperature=0.0,
             max_tokens=64,
             timeout=8,
         )
-        rewritten = (response.choices[0].message.content or "").strip().strip('"\'')
+        rewritten = _strip_think_tags(response.choices[0].message.content or "").strip('"\'')
         if rewritten and len(rewritten) > 3 and not rewritten.lower().startswith("sorry"):
             LOGGER.info("Query rewritten: '%s' -> '%s'", query, rewritten)
             return rewritten
@@ -162,28 +169,35 @@ def decompose_query(query: str, max_subqueries: int = 4) -> List[str]:
     )
     if has_compound_cue:
         try:
-            from app.services.rag_service import _get_generation_model, _get_openai_client
+            from app.services.rag_service import (
+                _completion_kwargs,
+                _get_generation_model,
+                _get_openai_client,
+                _strip_think_tags,
+            )
 
             client = _get_openai_client()
+            model = _get_generation_model()
+            msgs = [
+                {
+                    "role": "system",
+                    "content": (
+                        "Split the user's question into 1 to 4 independent, short search sub-queries "
+                        "(one per line, no numbering or bullets). If it is already a single topic, return just 1 line."
+                    ),
+                },
+                {"role": "user", "content": q},
+            ]
             resp = client.chat.completions.create(
-                model=_get_generation_model(),
-                messages=[
-                    {
-                        "role": "system",
-                        "content": (
-                            "Split the user's question into 1 to 4 independent, short search sub-queries "
-                            "(one per line, no numbering or bullets). If it is already a single topic, return just 1 line."
-                        ),
-                    },
-                    {"role": "user", "content": q},
-                ],
+                **_completion_kwargs(model, msgs, stream=False),
                 temperature=0.0,
                 max_tokens=120,
                 timeout=6,
             )
+            cleaned_out = _strip_think_tags(resp.choices[0].message.content or "")
             lines = [
                 re.sub(r"^\s*[-*\d.)]+\s*", "", line).strip()
-                for line in (resp.choices[0].message.content or "").splitlines()
+                for line in cleaned_out.splitlines()
             ]
             lines = [ln for ln in lines if len(ln.split()) >= 2]
             if 2 <= len(lines) <= max_subqueries:
@@ -203,27 +217,33 @@ def rewrite_for_second_pass(query: str) -> str:
     if not query or not query.strip():
         return query
     try:
-        from app.services.rag_service import _get_generation_model, _get_openai_client
+        from app.services.rag_service import (
+            _completion_kwargs,
+            _get_generation_model,
+            _get_openai_client,
+            _strip_think_tags,
+        )
 
         client = _get_openai_client()
+        model = _get_generation_model()
+        msgs = [
+            {
+                "role": "system",
+                "content": (
+                    "Rewrite the user's question into a concise keyword-rich DA-IICT / DAU campus "
+                    "document search query using full role titles, committee names, or policy names. "
+                    "Return ONLY the search query."
+                ),
+            },
+            {"role": "user", "content": query},
+        ]
         resp = client.chat.completions.create(
-            model=_get_generation_model(),
-            messages=[
-                {
-                    "role": "system",
-                    "content": (
-                        "Rewrite the user's question into a concise keyword-rich DA-IICT / DAU campus "
-                        "document search query using full role titles, committee names, or policy names. "
-                        "Return ONLY the search query."
-                    ),
-                },
-                {"role": "user", "content": query},
-            ],
+            **_completion_kwargs(model, msgs, stream=False),
             temperature=0.0,
             max_tokens=48,
             timeout=6,
         )
-        rewritten = (resp.choices[0].message.content or "").strip().strip('"\'')
+        rewritten = _strip_think_tags(resp.choices[0].message.content or "").strip('"\'')
         if rewritten and len(rewritten) > 3:
             return expand_domain_acronyms(rewritten)
     except Exception as exc:
@@ -233,7 +253,8 @@ def rewrite_for_second_pass(query: str) -> str:
 
 _AGGREGATION_INTENT_RE = re.compile(
     r"\b(ways?|types?|list\s+(?:all|every)?|all\s+\d+|different|criteria|steps?|rounds?|"
-    r"components?|documents?\s+required|scholarships?\s+offered|programs?\s+offered)\b",
+    r"components?|documents?\s+required|scholarships?\s+offered|programs?\s+offered|"
+    r"in\s+detail|detailed|elaborate)\b",
     re.IGNORECASE,
 )
 _ADMISSION_WAYS_RE = re.compile(r"\b(?:admission|admit|apply|ways?\s+.*admission|get\s+admission)\b", re.IGNORECASE)
@@ -303,26 +324,32 @@ def generate_query_variants(query: str, max_variants: int = 4, use_llm: bool = T
     # Variant 4: Optional LLM HyDE-lite paraphrase only for complex queries still < max_variants
     if use_llm and len(variants) < max_variants and (word_count >= 11 or is_agg):
         try:
-            from app.services.rag_service import _get_generation_model, _get_openai_client
+            from app.services.rag_service import (
+                _completion_kwargs,
+                _get_generation_model,
+                _get_openai_client,
+                _strip_think_tags,
+            )
 
             client = _get_openai_client()
+            model = _get_generation_model()
+            msgs = [
+                {
+                    "role": "system",
+                    "content": (
+                        "Write one concise search query or hypothetical handbook sentence (<=22 words) "
+                        "that would appear in a DA-IICT / DAU document answering the user's question."
+                    ),
+                },
+                {"role": "user", "content": expanded},
+            ]
             resp = client.chat.completions.create(
-                model=_get_generation_model(),
-                messages=[
-                    {
-                        "role": "system",
-                        "content": (
-                            "Write one concise search query or hypothetical handbook sentence (<=22 words) "
-                            "that would appear in a DA-IICT / DAU document answering the user's question."
-                        ),
-                    },
-                    {"role": "user", "content": expanded},
-                ],
+                **_completion_kwargs(model, msgs, stream=False),
                 temperature=0.0,
                 max_tokens=48,
                 timeout=5,
             )
-            hyde = (resp.choices[0].message.content or "").strip().strip('"\'')
+            hyde = _strip_think_tags(resp.choices[0].message.content or "").strip('"\'')
             _add(hyde)
         except Exception as exc:
             LOGGER.debug("Variant HyDE generation skipped (%s)", exc)
