@@ -5,11 +5,11 @@ import requests
 
 
 # OpenAI-compatible settings for the local vLLM server.
-OPENAI_BASE_URL = os.getenv("RAG_OPENAI_BASE_URL", "http://localhost:8000/v1")
+OPENAI_BASE_URL = os.getenv("RAG_OPENAI_BASE_URL", "https://governance-fits-ben-spears.trycloudflare.com/v1")
 # The OpenAI SDK requires a non-empty key even when vLLM authentication is off.
 # vLLM ignores this placeholder unless an API key was configured on its server.
-OPENAI_API_KEY = os.getenv("RAG_OPENAI_API_KEY", "local-api-key")
-OPENAI_MODEL = os.getenv("RAG_OPENAI_MODEL", "").strip()
+OPENAI_API_KEY = os.getenv("RAG_OPENAI_API_KEY", "your-strong-secret-key")
+OPENAI_MODEL = os.getenv("RAG_OPENAI_MODEL", "Qwen/Qwen3-14B-AWQ").strip()
 
 
 def _env_flag(name: str, default: bool = True) -> bool:
