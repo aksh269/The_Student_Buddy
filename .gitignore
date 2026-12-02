@@ -18,9 +18,7 @@ frontend/*.pkg
 .env.*
 !.env.example
 
-# Runtime & generated databases / trace logs
-db/app.db
-db/chroma_db/
+# Runtime & generated trace logs / SQLite WAL sidecars
 *.db-wal
 *.db-shm
 eval/*_trace.jsonl

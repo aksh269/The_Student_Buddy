@@ -1,0 +1,2 @@
+db/chroma_db/** filter=lfs diff=lfs merge=lfs -text
+db/app.db filter=lfs diff=lfs merge=lfs -text
