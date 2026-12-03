@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Sc. DS"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 |**Course Title**|**Interactive Data Visualization**|
 |---|---|
 |Course Code|DS612<br>Credit Structure<br>3-0-2-4 (L-T-P-C)|

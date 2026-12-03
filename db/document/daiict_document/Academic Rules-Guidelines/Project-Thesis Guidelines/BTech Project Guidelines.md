@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "ALL"
+level: "UG"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 # BTech Project Guidelines
 
 Source: `Z:/minor project/daiict_documents raw/Academic Rules-Guidelines/Project-Thesis Guidelines/BTech Project Guidelines.pdf`

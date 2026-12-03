@@ -2,9 +2,15 @@
 title: "People / Alumini / DAU Alumini Chapter Membership Drive"
 url: "https://www.daiict.ac.in/dau-alumni-chapter-membership-drive"
 category: "Student_services"
-
+doc_type: "student_services"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 **DAU Alumni Office** , building on this momentum, we are pleased to announce the Membership Drive for our Local Alumni Chapter. An initiative aimed at strengthening our alumni network and creating a platform for sustained engagement.

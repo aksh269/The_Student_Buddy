@@ -1,3 +1,14 @@
+---
+doc_type: "faculty_directory"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2026-05"
+effective_from: "2026-05"
+canonical: "true"
+supersedes: ""
+---
+
 ﻿---
 title: "Vinay Kulkarni"
 url: "https://www.daiict.ac.in/professor-practice/vinay-kulkarni"

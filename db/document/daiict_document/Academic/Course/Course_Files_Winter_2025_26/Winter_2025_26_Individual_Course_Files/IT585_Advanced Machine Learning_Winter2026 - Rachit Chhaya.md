@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Sc. DS; M.Tech ICT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 # **IT 585 : Advanced Machine Learning** 
 
 **Course Placement** : Advanced Machine Learning course is a core course for the 2nd Semester M.Tech students with Machine Learning Specialization 

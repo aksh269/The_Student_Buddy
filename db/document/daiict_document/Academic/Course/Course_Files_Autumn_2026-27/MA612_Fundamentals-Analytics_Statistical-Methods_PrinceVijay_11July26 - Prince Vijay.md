@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Sc. AA"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 **MA612: Fundamentals of Analytics / Statistical Methods Semester 1: 2026-2027 Program: Agriculture Analytics (AA) Course Placement: Core Instructor: Prof. Prince Vijay** 
 
 **Credit Structure: 3-0-2-4** (Three 50 minutes’ lectures and two hours’ lab per week). 

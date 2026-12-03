@@ -4,8 +4,15 @@ url: "https://www.daiict.ac.in/index.php/programs-of-study#tab-4"
 category: "Programs_of_Study"
 subcategory: "Dual Degree Programs"
 page_type: "Section Overview"
+doc_type: "programme_overview"
+programme: "BS-MS AI; M.Sc. DS"
+level: "UG; PG"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 Welcome to the **Dual Degree Programs** at Dhirubhai Ambani University — transformative, five-year integrated academic journeys that blend deep disciplinary foundations with advanced research and real-world innovation. Dual degree programs combine undergraduate breadth with postgraduate depth, enabling students to earn two academic milestones within a single, coherent curriculum. Designed to meet 21st-century demands, these programs equip students with analytical rigour, systems capability, and cross-disciplinary insights essential for leadership in academia, industry, and innovation ecosystems.

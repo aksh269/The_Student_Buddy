@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 **SC421: Introduction to Modern Algebra DA-IICT, B.Tech,** 
 
 **Course content** 

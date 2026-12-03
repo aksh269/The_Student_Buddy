@@ -2,9 +2,15 @@
 title: "Faculty Contract"
 url: "https://www.daiict.ac.in/faculty-contract"
 category: "Faculty"
-
+doc_type: "faculty_directory"
+programme: "M.Sc. DS; PhD"
+level: "PG; PhD"
+admission_category: "ALL"
+academic_year: "2024"
+effective_from: "2024"
+canonical: "true"
+supersedes: ""
 ---
-
 # Special Recruitment Drive – Teaching Track Faculty (on Contract)
 
 Applications are invited from suitable candidates for teaching track faculty positions (on contract) in the area of **Computer Science** and **Data Science**.

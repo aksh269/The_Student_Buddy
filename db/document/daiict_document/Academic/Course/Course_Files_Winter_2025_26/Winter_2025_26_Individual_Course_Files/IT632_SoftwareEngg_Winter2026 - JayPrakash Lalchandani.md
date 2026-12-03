@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Sc. IT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 Software Engineering (IT632) Core Course (3-0-2-4) MScIT Sem-II 
 
 # **Prerequisites** 

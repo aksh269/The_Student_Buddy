@@ -4,8 +4,15 @@ url: "https://www.daiict.ac.in/btech-honours-ict-minor-computational-science"
 category: "Programs_of_Study"
 subcategory: "Undergraduate Programs"
 page_type: "Program Page"
+doc_type: "programme_overview"
+programme: "B.Tech Honours"
+level: "UG"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 [Application Process](https://www.daiict.ac.in/admissions#tab-1) DAU’s **B.Tech. in ICT (Hons) with minor in Computational Science (ICT-CS)** is a four-year undergraduate program designed for students who wish to combine strong foundations in Information and Communication Technology (ICT) with the power of computational and scientific problem solving. As modern science, engineering, industry, and society increasingly rely on data-driven modelling, simulation, optimization, and high-performance computing, computational science has emerged as a key interdisciplinary field connecting computing, mathematics, and real-world applications.

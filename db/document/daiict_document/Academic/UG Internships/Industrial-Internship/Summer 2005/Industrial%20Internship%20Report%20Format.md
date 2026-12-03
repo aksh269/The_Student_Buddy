@@ -1,3 +1,14 @@
+---
+doc_type: "general"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 # Industrial%20Internship%20Report%20Format
 
 Source: `Z:/minor project/daiict_documents raw/Academic/UG Internships/Industrial-Internship/Summer 2005/Industrial%20Internship%20Report%20Format.pdf`

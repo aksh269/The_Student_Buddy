@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Sc. DS"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "false"
+supersedes: ""
+---
+
 # SC301 Numerical Linear Algebra 
 
 ## Aditya Tatu 

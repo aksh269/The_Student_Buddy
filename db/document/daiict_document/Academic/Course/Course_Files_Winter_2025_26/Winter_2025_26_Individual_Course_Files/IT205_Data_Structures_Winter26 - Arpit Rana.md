@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2026-26"
+effective_from: "2026-26"
+canonical: "true"
+supersedes: ""
+---
+
 IT205: Data Structures Academic Year 2026-26 (Winter) 
 
 **Instructor:** Dr. Arpit Rana / Dr. Supantha Pandit _[fname_lname@dau.ac.in]_ **Prerequisites:** Discrete Mathematics, Introduction to Programming (C) **Slot/ Category:** B.Tech. II Semester - Section A / B  |  Core **Course Credits:** 3 Credits (3-0-0) **Associated Lab Course:** IT206 / Data Structures Lab using OOP / 2 (1-0-2). **Foundation for:** CS / IT stream of courses **Lectures (1x3) LT-02:** TBD **TA contact info:** TBD 

@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2025-26"
+effective_from: "2025-26"
+canonical: "true"
+supersedes: ""
+---
+
 # **MC124 – Data Structures and Algorithms (3-0-2-4)** 
 
 Instructor: Dr. Manik Lal Das Office: 2103, Faculty Block 2, Email: maniklal_das@daiict.ac.in 

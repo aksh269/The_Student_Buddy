@@ -1,3 +1,14 @@
+---
+doc_type: "notice"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 # Student Registration Details in UniRP
 
 Source: `Z:/minor project/daiict_documents raw/Announcement/Semester_Registration/Student Registration Details in UniRP.pdf`

@@ -2,9 +2,15 @@
 title: "Youtube"
 url: "https://www.youtube.com/@dau_edu"
 category: "Student_services"
-
+doc_type: "student_services"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 This document contains the profile details and statistics of the official YouTube channel of Dhirubhai Ambani University (DAU).

@@ -1,3 +1,14 @@
+---
+doc_type: "notice"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2012"
+effective_from: "2012"
+canonical: "true"
+supersedes: ""
+---
+
 # Procedure Medical Emergency_2012feb
 
 Source: `Z:/minor project/daiict_documents raw/Announcement/Procedure Medical Emergency_2012feb.pdf`

@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 ## UNIVERSITY GRANTS COMMISSION BAHADURSHAH ZAFAR MARG NEW DELHI — 110 002 
 
 ## UGC REGULATIONS ON CURBING THE MENACE OF RAGGING IN HIGHER EDUCATIONAL INSTITUTIONS, 2009. (under Section 26 (1)(g) of the University Grants Commission Act, 1956) 

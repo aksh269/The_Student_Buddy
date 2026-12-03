@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2025-26"
+effective_from: "2025-26"
+canonical: "true"
+supersedes: ""
+---
+
 |**Course Title**|Numer|ical Optimization|
 |---|---|---|
 |Course Code|DS611|<br>Credit Structure<br>2-0-2-3 (L-T-P-C)|

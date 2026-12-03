@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech MnC; M.Tech ICT"
+level: "UG; PG"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 # **IT 584 : Approximation Algorithms** 
 
 **Course Placement** : Approximation Algorithms is an elective course for the first year (2nd Semester) students of the  M.Tech program with software systems specialization. It is also open as an elective to  B.Tech and B.Tech MnC students (recommended for those interested in theoretical analysis, mathematical and algorithmic aspects of CS). 

@@ -4,8 +4,15 @@ url: "https://daiict.ac.in/grievance-redressal-cell"
 category: "Student Services"
 gap_fixes:
   - "Q243 – First step for dispute resolution at DAU"
+doc_type: "student_services"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Grievance Redressal Cell – Dhirubhai Ambani University (DAU)
 
 ## Overview

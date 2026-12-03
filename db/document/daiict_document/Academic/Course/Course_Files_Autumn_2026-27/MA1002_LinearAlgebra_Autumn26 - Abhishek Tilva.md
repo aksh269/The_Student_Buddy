@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "BS-MS AI; M.Sc. DS"
+level: "UG; PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 # **Linear Algebra (Autumn Semester AY 2026-27)** 
 
 Course code: MA1002 Instructor: Prof. Abhishek Tilva Program / Semester: BS-MS DS & AI, 1<sup>st</sup> Semester Category: Core Credit Structure: 

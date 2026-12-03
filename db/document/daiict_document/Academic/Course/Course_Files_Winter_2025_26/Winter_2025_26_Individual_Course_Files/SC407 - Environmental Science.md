@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 # **Course Description** 
 
 How do nature and environment figure in both our ordinary and scientific discourses? The term environment mostly refers to the things which remain outside the human and social sphere, often hiding the complex relations of dependence and contiguity that define the human-environment nexus. Ecology is the field which investigates this nexus. In this course, we will study the main themes and ideas of the ecological debate, which intersects with hard sciences, technology and social sciences at the same time. This debate is roughly 150 years old and has contributions from across the board, from zoologists and geologists to poets and activists. 

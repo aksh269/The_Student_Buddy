@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 # Summer Research intern Guidelines
 
 Source: `Z:/minor project/daiict_documents raw/Academic/UG Internships/Guidlines/Summer Research intern Guidelines.pdf`

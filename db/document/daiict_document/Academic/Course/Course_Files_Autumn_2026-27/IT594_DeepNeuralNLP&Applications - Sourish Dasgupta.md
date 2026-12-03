@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Sc. DS; M.Tech ICT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 IT594: Deep Neural NLP & Applications 
 
 # **IT594: Deep Neural NLP & Applications** 

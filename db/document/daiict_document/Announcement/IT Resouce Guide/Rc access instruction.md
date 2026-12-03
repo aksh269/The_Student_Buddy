@@ -1,3 +1,14 @@
+---
+doc_type: "notice"
+programme: "M.Sc. IT; M.Sc. AA; PhD"
+level: "PG; PhD"
+admission_category: "ALL"
+academic_year: "2023"
+effective_from: "2023"
+canonical: "true"
+supersedes: ""
+---
+
 # Rc access instruction
 
 Source: `Z:/minor project/daiict_documents raw/Announcement/IT Resouce Guide/Rc access instruction.pdf`

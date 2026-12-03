@@ -7,8 +7,15 @@ scraped_date: "2026-05-31"
 team: "Team E"
 source_type: PDF
 pdf_name: "Placement / Placement Cell / DAU PG Placement Report(2023-2024)"
+doc_type: "placements"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2026-05"
+effective_from: "2026-05"
+canonical: "true"
+supersedes: ""
 ---
-
 # Placement / Placement Cell / DAU PG Placement Report(2023-2024)
 
 ## Overview

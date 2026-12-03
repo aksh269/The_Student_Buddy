@@ -4,8 +4,15 @@ url: "https://www.daiict.ac.in/index.php/programs-of-study#tab-1"
 category: "Programs_of_Study"
 subcategory: "Undergraduate Programs"
 page_type: "Section Overview"
+doc_type: "programme_overview"
+programme: "B.Tech ICT; B.Tech Honours; B.Tech MnC; B.Tech EVD"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 **Dhirubhai Ambani University (Formerly DA-IICT)** has played a pioneering role in shaping undergraduate education in Information and Communication Technology (ICT) in India, since its establishment in 2001. The University has consistently focused on creating innovative and interdisciplinary academic programs that integrate Information Technology, Communication Technology, Electronics Engineering, Mathematics, Sciences, Humanities, and Social Sciences. This holistic approach reflects the evolving nature of technology-driven disciplines and prepares students to address complex real-world challenges beyond the scope of conventional engineering education.

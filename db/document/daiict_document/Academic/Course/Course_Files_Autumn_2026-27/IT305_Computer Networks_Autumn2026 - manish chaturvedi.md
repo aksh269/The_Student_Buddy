@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 **Title of Course: Code and Credit Structure: Course Placement: Course level: Instructors:** 
 
 Computer Networks IT 305, 3-0-2-4 Undergraduate ICT and CS Group Core Under graduate Prof. Sanjay Srivastava 

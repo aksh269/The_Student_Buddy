@@ -1,3 +1,14 @@
+---
+doc_type: "general"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 **Prayas** (Endeavour) is a voluntary organisation working for social, political and economic development in Chittorgarh District of southern Rajasthan. 
 
 Prayas was originally established in Delhi by Dr. Narendra Gupta with like-minded associates and registered under the Societies Act. In 1979, Narendra started work in Devgarh – one of the remotest  and most backward tribal areas of Rajasthan, by setting up a dispensary in the crumbling palace building of Devgarh and then in a room in a Jain temple in the village. 

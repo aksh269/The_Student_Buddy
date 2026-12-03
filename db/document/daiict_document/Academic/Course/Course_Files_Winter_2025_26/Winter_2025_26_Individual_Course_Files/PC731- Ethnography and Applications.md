@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Des CD"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 # **Course PC 731 Ethnography and Applications 3-0-0-3** 
 
 # **Course Instructor - Vishvajit Pandya** 

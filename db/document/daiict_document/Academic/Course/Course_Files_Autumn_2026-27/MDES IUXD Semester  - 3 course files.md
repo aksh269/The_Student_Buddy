@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Des IUxD"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 # **Masters of Design in Intelligent User Experience Design – Mdes (IUxD)** 
 
 **Semester -3** 

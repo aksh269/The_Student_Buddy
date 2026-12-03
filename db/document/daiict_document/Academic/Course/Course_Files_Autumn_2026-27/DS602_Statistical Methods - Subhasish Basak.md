@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 |**Course Title**|Statistical Methods (|Lab:python)||
 |---|---|---|---|
 |Course Code|DS602|Credit Structure|3-0-2-4|

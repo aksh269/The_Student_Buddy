@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT; B.Tech EVD; M.Tech ICT"
+level: "UG; PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 |**Course Title**|Real Time Embedded Software|
 |---|---|
 |Course Code|IE420/EL420/EL518<br>Credit Structure<br>3-0-2-4|

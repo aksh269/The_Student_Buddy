@@ -2,9 +2,15 @@
 title: "Placement Cell Overview and Policies"
 category: "Placement Cell"
 url: "placement_cell.md"
-
+doc_type: "placements"
+programme: "B.Tech ICT; B.Tech Honours; B.Tech MnC; B.Tech EVD; M.Tech ICT"
+level: "UG; PG"
+admission_category: "ALL"
+academic_year: "2023-2024"
+effective_from: "2023-2024"
+canonical: "true"
+supersedes: ""
 ---
-
 # DAU Placement Cell 
 
 ## Placement Office Directory

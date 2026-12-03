@@ -1,0 +1,178 @@
+version: 1
+max_clarification_turns: 2
+
+universal_no_clarify:
+  pattern: '\b(?:bonafide|id\s+card|hostel\s+(?:room|maintenance|complaint|allocation)|wifi|wi-?fi|library\s+(?:timings?|hours?)|transcript|fee\s+(?:payment\s+)?receipt|correct\s+my\s+name|name\s+is\s+spelled|ragging|vehicle\s+rules?|code\s+of\s+conduct|creche|visitor|director|dean|registrar|sports\s+(?:playing\s+)?facilit|payment\s+gateway|rechecking|re-?evaluation|dual\s+degree|food\s+court|naac|escalat)\b'
+
+word_ambiguities:
+  gate:
+    pattern: '\bgate\s+(?:timings?|hours?|schedule|open|close)\b'
+    question: "Did you mean the campus main gate or the GATE exam?"
+    options:
+      - "Campus main gate timings / entry rules"
+      - "GATE exam schedule & M.Tech GATE admission dates"
+      - "Other"
+
+  fees_type:
+    pattern: '\b(?:what\s+(?:is|are)\s+the\s+)?fees?\b'
+    exclude_pattern: '\b(?:tuition|hostel|exam|admission|application|semester|refund|late|concession|receipt|copy|extra|applicable|paid|payment|portal|document|trust|compare)\b'
+    question: "Which type of fee are you asking about?"
+    options:
+      - "Tuition / semester fee"
+      - "Hostel & mess fee"
+      - "Admission / application fee"
+      - "Exam / late registration / document fee"
+      - "Other"
+
+  scholarship_scope:
+    pattern: '\bscholarships?\b'
+    exclude_pattern: '\b(?:b\.?\s*tech|ug|pg|m\.?\s*sc|m\.?\s*tech|m\.?\s*des|bs[\s-]*ms|phd|hest|cybage|jhulelal|satnaam|mysy|fellowship|dafs|merit|whom|which\s+department|documents?\s+needed|simultaneously|government|compare|cgpa|income)\b'
+    question: "Which scholarship level are you asking about?"
+    options:
+      - "UG (B.Tech / BS-MS) scholarships & fellowships"
+      - "PG (M.Sc. / M.Tech / M.Des) scholarships"
+      - "Government / external scholarships (MYSY, Cybage, HEST)"
+      - "Other"
+
+  hostel_bare:
+    pattern: '^\s*(?:hostel|hostels|hostel\s+details?)\s*\??\s*$'
+    question: "What would you like to know about the hostels?"
+    options:
+      - "Hostel rules & regulations"
+      - "Hostel & mess fees"
+      - "Hostel allocation / room complaint"
+      - "Other"
+
+  contact_bare:
+    pattern: '^\s*(?:contact|contacts|contact\s+details?|whom\s+to\s+contact)\s*\??\s*$'
+    question: "Which office or department do you need contact details for?"
+    options:
+      - "Admissions office"
+      - "Academic / Registrar / Document Service"
+      - "Hostel / Warden / Maintenance"
+      - "Placement Cell"
+      - "Other"
+
+  placements_bare:
+    pattern: '^\s*(?:placements?|placement\s+details?)\s*\??\s*$'
+    question: "What would you like to know about placements?"
+    options:
+      - "Placement statistics & packages"
+      - "Placement eligibility & one-student-one-job rules"
+      - "Placement cell team & top recruiters"
+      - "Other"
+
+  policy_bare:
+    pattern: '^\s*(?:what\s+is\s+the\s+policy|policy|tell\s+me\s+about\s+the\s+course)\s*\??\s*$'
+    question: "Which policy or course are you asking about?"
+    options:
+      - "Course & grading / attendance policy"
+      - "Hostel or student leave policy"
+      - "Placement policy"
+      - "Specific programme curriculum"
+      - "Other"
+
+intents:
+  curriculum:
+    doc_type: "programme_overview"
+    pattern: '\b(?:curricul[ua]m|syllabus|course\s+structure|semester\s+\d+\s+subjects?|sem\s+\d+\s+subjects?|subjects?\s+in\s+(?:sem|semester)\s+\d+)\b'
+    exclude_pattern: '\b(?:[A-Z]{2,4}[- ]?\d{3})\b'
+    required_slots: ["programme"]
+    question: "Which programme's curriculum/syllabus do you need?"
+
+  courses_offered:
+    doc_type: "programme_overview"
+    pattern: '\bwhat\s+courses\s+are\s+offered\b'
+    required_slots: ["level"]
+    question: "Which programme level are you interested in?"
+    options:
+      - "UG (B.Tech / BS-MS)"
+      - "PG (M.Sc. / M.Tech / M.Des)"
+      - "PhD"
+      - "All programmes"
+
+  fees:
+    doc_type: "admissions"
+    pattern: '\bfee\s+structure\b'
+    exclude_pattern: '\b(?:compare|trust|older|two\s+different|three\s+different)\b'
+    required_slots: ["programme", "academic_year"]
+    question: "Which programme and batch/year are you asking the fee structure for?"
+
+  hostel_fee_conflict:
+    doc_type: "admissions"
+    pattern: '\bthree\s+different\s+hostel\s+fee\b|\bwhich\s+(?:hostel\s+fee|amount)\s+is\s+correct\b'
+    required_slots: ["programme", "academic_year"]
+    question: "Which programme and admission year are you checking the hostel fee for?"
+
+  admissions:
+    doc_type: "admissions"
+    pattern: '\b(?:eligibility(?:\s+criteria)?|admission\s+process|how\s+to\s+get\s+admission|seats?(?:\s+offered|\s+available)?)\b'
+    exclude_pattern: '\b(?:placement|company|scholarship|fellowship|backlog|cgpa|compare|more\s+seats|all\s+india.*gujarat)\b'
+    required_slots: ["programme"]
+    question: "Which programme are you asking about?"
+
+  exam_dates_timetable:
+    doc_type: "notice"
+    pattern: '\b(?:exam\s+dates?|exam\s+schedule|timetable|time\s+table)\b'
+    exclude_pattern: '\b(?:problem\s+with\s+my\s+examination\s+timetable|whom\s+should\s+i)\b'
+    required_slots: ["programme"]
+    question: "Which programme or semester exam schedule/timetable do you mean?"
+
+  masters_policy:
+    doc_type: "policy"
+    pattern: '\b(?:masters?|postgraduate|pg)\b.*\b(?:course\s+policy|rules?|curriculum|grading)\b|\b(?:course\s+policy|rules?)\b.*\b(?:masters?|pg)\b'
+    required_slots: ["programme"]
+    question: "Which masters programme do you mean?"
+
+  course_policy:
+    doc_type: "policy"
+    pattern: '\b(?:course\s+policy|academic\s+rules?|grading\s+policy|backlog\s+rules?|unable\s+to\s+register|fail\s+in\s+a\s+subject)\b'
+    exclude_pattern: '\b(?:placement|cgpa\s+of|step-by-step\s+plan)\b'
+    required_slots: ["level"]
+    question: "Which programme level does your academic/course policy question apply to?"
+    options:
+      - "UG (B.Tech / BS-MS)"
+      - "PG (M.Sc. / M.Tech / M.Des)"
+      - "PhD"
+      - "Other"
+
+  electives_branch:
+    doc_type: "programme_overview"
+    pattern: '\belectives\s+offered\b.*\b(?:final\s+semester|b\.?\s*tech)\b'
+    exclude_pattern: '\b(?:mnc|evd|cs\s*&\s*ai|ict|honours)\b'
+    required_slots: ["programme"]
+    question: "Which B.Tech branch are you asking about?"
+    options:
+      - "B.Tech ICT"
+      - "B.Tech MnC"
+      - "B.Tech EVD"
+      - "B.Tech CS&AI"
+      - "Other"
+
+  masters_policy:
+    doc_type: "policy"
+    pattern: '\b(?:masters?|postgraduate|pg)\b.*\b(?:course\s+policy|rules?|curriculum|grading)\b|\b(?:course\s+policy|rules?)\b.*\b(?:masters?|pg)\b'
+    required_slots: ["programme"]
+    question: "Which masters programme do you mean?"
+
+  academic_calendar:
+    doc_type: "notice"
+    pattern: '\bacademic\s+calendar\b'
+    required_slots: ["academic_year"]
+    question: "Which academic year or semester calendar do you need?"
+    options:
+      - "Autumn 2026-27"
+      - "Winter 2025-26"
+      - "Summer 2026"
+      - "Other"
+
+  multi_programme_slash:
+    doc_type: "programme_overview"
+    pattern: '\bcurriculum\b.*\/'
+    required_slots: ["programme_choice"]
+    question: "Which single programme curriculum would you like first?"
+    options:
+      - "B.Tech MnC"
+      - "B.Tech ICT"
+      - "M.Sc. IT"
+      - "Other"

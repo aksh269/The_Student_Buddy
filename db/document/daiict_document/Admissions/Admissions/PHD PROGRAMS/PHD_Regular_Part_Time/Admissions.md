@@ -1,3 +1,14 @@
+---
+doc_type: "admissions"
+programme: "M.Sc. DS; M.Tech ICT; PhD"
+level: "PG; PhD"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "false"
+supersedes: ""
+---
+
 # PHD_Regular_Part_Time
 
 Ph.D. Admissions

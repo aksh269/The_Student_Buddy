@@ -1,3 +1,14 @@
+---
+doc_type: "faculty_directory"
+programme: "PhD"
+level: "PhD"
+admission_category: "ALL"
+academic_year: "2026-05"
+effective_from: "2026-05"
+canonical: "true"
+supersedes: ""
+---
+
 ﻿---
 title: "S. Lakshmivarahan"
 url: "https://www.daiict.ac.in/adjunct-faculty-international/s-lakshmivarahan"

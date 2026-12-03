@@ -2,9 +2,15 @@
 title: "Srimanta Mandal"
 url: "https://www.daiict.ac.in/faculty/srimanta-mandal"
 category: "Faculty"
-
+doc_type: "faculty_directory"
+programme: "PhD"
+level: "PhD"
+admission_category: "ALL"
+academic_year: "2022"
+effective_from: "2022"
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 Profile of Srimanta Mandal

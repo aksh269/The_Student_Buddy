@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 **Course Title** Digital Logic and Computer Organization **Credit Structure** 3-0-2-4 **Course Code** IC121 **Program** B.Tech. (ICT) **Category** Core 
 
 # **Course Objective** 

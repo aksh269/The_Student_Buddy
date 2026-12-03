@@ -2,9 +2,15 @@
 title: "Amit Mankodi"
 url: "https://www.daiict.ac.in/faculty/amit-mankodi"
 category: "Faculty"
-
+doc_type: "faculty_directory"
+programme: "PhD"
+level: "PhD"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 Profile of Amit Mankodi

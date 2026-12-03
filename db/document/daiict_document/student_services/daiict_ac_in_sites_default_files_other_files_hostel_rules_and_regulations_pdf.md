@@ -5,8 +5,15 @@ category: "student_services"
 
 source_type: PDF
 pdf_name: "hall of residence"
+doc_type: "policy"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "false"
+supersedes: ""
 ---
-
 # hall of residence
 
 ## Overview

@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 # **PRINCIPLES OF INTERACTION DESIGN** 
 
 **(Interactive Spaces and New Media)** M.Des Semester II, DA-IICT Course Code : PC752 

@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "M.Tech ICT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2022-23"
+effective_from: "2022-23"
+canonical: "true"
+supersedes: ""
+---
+
 **==> picture [98 x 85] intentionally omitted <==**
 
 ## **Academic Requirements for the M Tech (EC) Program with specialization in Wireless Communication and Embedded Systems** 

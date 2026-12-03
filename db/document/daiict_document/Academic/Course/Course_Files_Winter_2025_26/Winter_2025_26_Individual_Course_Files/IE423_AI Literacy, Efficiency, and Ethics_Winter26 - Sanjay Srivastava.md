@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Tech ICT; PhD"
+level: "PG; PhD"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 # **Course Title - AI Literacy, Efficiency, and Ethics** 
 
 Course Code: **IE423** 

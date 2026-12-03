@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech MnC; M.Sc. DS"
+level: "UG; PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 # **<u>Advanced Matrix Theory (SC 404)</u>** 
 
 **Course Placement** : It is an elective course for BTech MnC, ICT and CS program. 

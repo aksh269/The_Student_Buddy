@@ -1,3 +1,14 @@
+---
+doc_type: "admissions"
+programme: "B.Tech Honours; B.Tech MnC; B.Tech EVD"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "false"
+supersedes: ""
+---
+
 # BTech FAQ
 
 What is the last date for submission of online applications?

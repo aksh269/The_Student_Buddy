@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 # **<u>IT1001 – Introduction to Programming in C</u>** 
 
 **Course Placement:** It is a core course for first-year students in the B.S.-M.S. dual degree program. 

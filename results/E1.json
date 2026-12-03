@@ -1,0 +1,2420 @@
+{
+  "experiment_id": "E1",
+  "description": "Dense retrieval only (BAAI/bge-m3)",
+  "num_queries": 132,
+  "num_answerable_evaluated": 117,
+  "k": 5,
+  "hit_at_k": 0.8718,
+  "hit_at_k_ci95": [
+    0.812,
+    0.9316
+  ],
+  "recall_at_k": 0.4214,
+  "recall_at_k_ci95": [
+    0.3752,
+    0.4648
+  ],
+  "mrr": 0.7852,
+  "mrr_ci95": [
+    0.7144,
+    0.849
+  ],
+  "ndcg_at_k": 0.6302,
+  "ndcg_at_k_ci95": [
+    0.5547,
+    0.7027
+  ],
+  "clarification_ask_rate": 0.0,
+  "clarification_precision": 0.0,
+  "clarification_recall": 0.0,
+  "clarification_false_ask_rate": 0.0,
+  "rerank_applied_count": 0,
+  "latency_p50_ms": 535.02,
+  "latency_p95_ms": 602.71,
+  "config": {
+    "description": "Dense retrieval only (BAAI/bge-m3)",
+    "mode": "dense",
+    "rerank": false,
+    "top_k": 5,
+    "use_metadata_filters": false,
+    "clarify_gate": false
+  },
+  "per_query": [
+    {
+      "id": "Q1",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 633.12,
+      "rerank_applied": false,
+      "top_sources": [
+        "placements/placement_cell.md",
+        "programs_of_study/undergraduate_programs/undergraduate_programs.md",
+        "programs_of_study/undergraduate_programs/undergraduate_programs.md",
+        "programs_of_study/doctoral_program/doctoral_program.md",
+        "student_services/contact/location_contact_v2.md"
+      ],
+      "hit": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "id": "Q2",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 507.04,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic/academic requirement/Ar_BTech(MnC)_wef_2021-22.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_Honours_ICT/BTech_FAQ.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.6366824387328317
+    },
+    {
+      "id": "Q3",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 529.37,
+      "rerank_applied": false,
+      "top_sources": [
+        "faculty/faculty_contract_v2.md",
+        "programs_of_study/dual_degree_programs/bs_ms_in_data_science_and_artificial_intelligence.md",
+        "programs_of_study/dual_degree_programs/bs_ms_in_information_technology.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/NRI_Foreign.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.6,
+      "mrr": 1.0,
+      "ndcg": 0.6164336326286644
+    },
+    {
+      "id": "Q4",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 523.29,
+      "rerank_applied": false,
+      "top_sources": [
+        "administration/daiict_ac_in_sites_default_files_other_files_plagiarism_prevention_framework_rev.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_Honours_ICT/BTech_FAQ.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.6366824387328317
+    },
+    {
+      "id": "Q5",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 524.23,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic/Registration and  Fees Payment Notice Winter 2025-26.md",
+        "programs_of_study/undergraduate_programs/b_tech_evd.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/BTech_FAQ.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.5855700749881525
+    },
+    {
+      "id": "Q6",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 509.58,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_Honours_ICT/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ICT/NRI_Foreign.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.21398626473452756
+    },
+    {
+      "id": "Q7",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 511.62,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic/academic requirement/Ar_BTech(EVD)_wef_2023-24.md",
+        "Academic/academic requirement/Ar_BTech(ICT)2021_wef Aut2021-22.md",
+        "Academic/academic requirement/Ar_BTech(MnC)_wef_2021-22.md",
+        "Academic/academic requirement/Ar_Ph D Program_-HSS&Design_wef 2024-25 as of July 2024.md",
+        "Academic/academic requirement/Ar_Ph D Program_-HSS&Design_wef 2024-25 as of July 2024.md"
+      ],
+      "hit": null,
+      "recall": null,
+      "mrr": null,
+      "ndcg": null
+    },
+    {
+      "id": "Q8",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 520.52,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic/academic requirement/Ar_Ph D Program_-HSS&Design_wef 2024-25 as of July 2024.md",
+        "Academic Rules-Guidelines/Examinations Related/Guidelines of Exams Malpractices.md",
+        "Academic/academic requirement/Ar_BTech(MnC)_wef_2021-22.md",
+        "Academic/academic requirement/Ar_BTech(EVD)_wef_2023-24.md",
+        "Academic/academic requirement/Ar_BTech(ICT)2021_wef Aut2021-22.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.8,
+      "mrr": 1.0,
+      "ndcg": 0.8687949224876582
+    },
+    {
+      "id": "Q9",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 505.19,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/daiict_ac_in_sites_default_files_other_files_student_leave_policy_wef_ay2021_22_.md",
+        "Academic/UG Internships/Rural-Internship/Student-Information-Packet/Supervisor_Evaluation_Report.md",
+        "Academic Rules-Guidelines/Student Leave Policy insem and end sem exam AY2021-22.md",
+        "student_services/rules/student_leave_policy.md",
+        "student_services/rules/student_leave_policy.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.4,
+      "mrr": 1.0,
+      "ndcg": 0.5087403079104241
+    },
+    {
+      "id": "Q10",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 524.83,
+      "rerank_applied": false,
+      "top_sources": [
+        "website/daiict_ac_in_mtech_ict_all_india_category.md",
+        "website/daiict_ac_in_mtech_ict_all_india_category.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MTech_ICT/All_India_Category.md",
+        "website/daiict_ac_in_mtech_ict_all_india_category.md",
+        "website/daiict_ac_in_mtech_ict_all_india_category.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg": 1.3836491390379002
+    },
+    {
+      "id": "Q11",
+      "category": "Events & Clubs",
+      "clarification_asked": false,
+      "latency_ms": 596.07,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/dean_students_tab.md",
+        "student_services/committees/ieee_student_branch_members.md",
+        "administration/daiict_ac_in_sites_default_files_other_files_plagiarism_prevention_framework_rev.md",
+        "student_services/contact/location_contact_v2.md",
+        "student_services/social_media/instagram_page.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.6131471927654584
+    },
+    {
+      "id": "Q12",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 578.74,
+      "rerank_applied": false,
+      "top_sources": [
+        "scholarships DAIICT 2026/M.Sc._(DS)_Scholarships.md",
+        "programs_of_study/doctoral_program/doctoral_program.md",
+        "programs_of_study/doctoral_program/doctoral_program.md",
+        "placements/placement_cell.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.5413996682199069
+    },
+    {
+      "id": "Q13",
+      "category": "Placements",
+      "clarification_asked": false,
+      "latency_ms": 515.36,
+      "rerank_applied": false,
+      "top_sources": [
+        "placements/placement_cell.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/Gujarat.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ICT/Gujarat.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ECE/Gujarat.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/All_India.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.5413996682199069
+    },
+    {
+      "id": "Q14",
+      "category": "Hostel & Campus",
+      "clarification_asked": false,
+      "latency_ms": 561.19,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/rules/hostel_rules_and_regulations.md",
+        "student_services/daiict_ac_in_sites_default_files_other_files_hostel_rules_and_regulations_pdf.md",
+        "Academic Rules-Guidelines/DA-IICT_Vehicle Rules for Student.md",
+        "student_services/rules/hostel_rules_and_regulations_v2.md",
+        "Academic Rules-Guidelines/DA-IICT_Vehicle Rules for Student.md"
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.1510196182278052
+    },
+    {
+      "id": "Q15",
+      "category": "Hostel & Campus",
+      "clarification_asked": false,
+      "latency_ms": 526.25,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/rules/hostel_rules_and_regulations.md",
+        "student_services/daiict_ac_in_sites_default_files_other_files_hostel_rules_and_regulations_pdf.md",
+        "student_services/dean_students.md",
+        "student_services/rules/hostel_rules_and_regulations.md",
+        "student_services/daiict_ac_in_sites_default_files_other_files_hostel_rules_and_regulations_pdf.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.4,
+      "mrr": 1.0,
+      "ndcg": 0.830419897363192
+    },
+    {
+      "id": "Q16",
+      "category": "Hostel & Campus",
+      "clarification_asked": false,
+      "latency_ms": 553.36,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/daiict_ac_in_sites_default_files_other_files_hostel_rules_and_regulations_pdf.md",
+        "student_services/rules/hostel_rules_and_regulations.md",
+        "student_services/rules/hostel_rules_and_regulations.md",
+        "student_services/rules/hostel_rules_and_regulations.md",
+        "student_services/daiict_ac_in_sites_default_files_other_files_hostel_rules_and_regulations_pdf.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 1.1510196182278052
+    },
+    {
+      "id": "Q17",
+      "category": "Hostel & Campus",
+      "clarification_asked": false,
+      "latency_ms": 530.31,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/daiict_ac_in_sites_default_files_other_files_hostel_rules_and_regulations_pdf.md",
+        "student_services/dean_students.md",
+        "student_services/rules/hostel_rules_and_regulations.md",
+        "student_services/dean_students_tab.md",
+        "student_services/rules/hostel_rules_and_regulations.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.75,
+      "mrr": 1.0,
+      "ndcg": 0.9828920819566879
+    },
+    {
+      "id": "Q18",
+      "category": "Hostel & Campus",
+      "clarification_asked": false,
+      "latency_ms": 533.28,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/rules/hostel_rules_and_regulations.md",
+        "student_services/daiict_ac_in_sites_default_files_other_files_hostel_rules_and_regulations_pdf.md",
+        "student_services/rules/hostel_rules_and_regulations.md",
+        "student_services/daiict_ac_in_sites_default_files_other_files_hostel_rules_and_regulations_pdf.md",
+        "student_services/dean_students_tab.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.6,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "id": "Q19",
+      "category": "Faculty & Admin",
+      "clarification_asked": false,
+      "latency_ms": 516.35,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/medical_assistance_sop.md",
+        "faculty/adjunct/adjunct_faculty.md",
+        "faculty/staff_list.md",
+        "faculty/staff_list.md",
+        "faculty/regular/faculty_list.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.75369761125927
+    },
+    {
+      "id": "Q20",
+      "category": "Faculty & Admin",
+      "clarification_asked": false,
+      "latency_ms": 526.55,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/alumni/alumni.md",
+        "administration/daiict_ac_in_sites_default_files_other_files_plagiarism_prevention_framework_rev.md",
+        "student_services/committees/ieee_student_branch_members.md",
+        "Announcement/ICT Policy/printing policy and all ict.md",
+        "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.4,
+      "mrr": 0.5,
+      "ndcg": 0.36005461457723403
+    },
+    {
+      "id": "Q21",
+      "category": "Faculty & Admin",
+      "clarification_asked": false,
+      "latency_ms": 535.14,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/dean_students_v2.md",
+        "student_services/alumni/alumni.md",
+        "student_services/committees/ieee_student_branch_members.md",
+        "administration/daiict_ac_in_sites_default_files_other_files_plagiarism_prevention_framework_rev.md",
+        "programs_of_study/undergraduate_programs/undergraduate_programs.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.25,
+      "mrr": 0.25,
+      "ndcg": 0.16812753627111746
+    },
+    {
+      "id": "Q22",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 536.03,
+      "rerank_applied": false,
+      "top_sources": [
+        "programs_of_study/undergraduate_programs/b_tech_mnc.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_Honours_ICT/NRI_Foreign.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.6366824387328317
+    },
+    {
+      "id": "Q23",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 543.42,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md",
+        "programs_of_study/postgraduate_programs/m_sc_data_science.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md",
+        "programs_of_study/postgraduate_programs/m_sc_data_science.md",
+        "programs_of_study/postgraduate_programs/m_sc_data_science.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.25,
+      "mrr": 1.0,
+      "ndcg": 0.5855700749881525
+    },
+    {
+      "id": "Q24",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 517.18,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_Honours_ICT/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ICT/NRI_Foreign.md"
+      ],
+      "hit": null,
+      "recall": null,
+      "mrr": null,
+      "ndcg": null
+    },
+    {
+      "id": "Q25",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 535.26,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic/academic requirement/Ar_MDes(IUxD)_wef 2025-26  .md",
+        "Academic/academic requirement/Ar_M Sc (IT)_wef 2023-24 as of August 2023.md",
+        "Academic/academic requirement/Ar_PG Programs_updated as of August 2016.md",
+        "Academic/academic requirement/Ar_M Sc (AA)_wef 2022-23.md",
+        "Academic/academic requirement/Ar_M Tech_(ICT)_Program_wef 2022-23.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.2,
+      "mrr": 1.0,
+      "ndcg": 0.3391602052736161
+    },
+    {
+      "id": "Q26",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 509.59,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic/Course/Course_Files_Winter_2025_26/Winter_2025_26_Individual_Course_Files/EL469-VLSI_TECHNOLOGY_WINTER2025 26 - Harpreet Singh Jattana.md",
+        "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "programs_of_study/undergraduate_programs/b_tech_honours_in_ict_with_minor_in_computational_science.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/BTech_FAQ.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.21398626473452756
+    },
+    {
+      "id": "Q27",
+      "category": "Placements",
+      "clarification_asked": false,
+      "latency_ms": 562.37,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/dean_students.md",
+        "student_services/dean_students_tab.md",
+        "student_services/dean_students_tab.md",
+        "placements/placement_cell.md",
+        "placements/daiict_ac_in_sites_default_files_other_files_piaac_2025_pdf.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.75,
+      "mrr": 1.0,
+      "ndcg": 0.9828920819566879
+    },
+    {
+      "id": "Q28",
+      "category": "General",
+      "clarification_asked": false,
+      "latency_ms": 538.71,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/dean_students_tab.md",
+        "student_services/dean_students_tab.md",
+        "student_services/committees/ieee_student_branch_members.md",
+        "student_services/dean_students_v2.md",
+        "Academic Rules-Guidelines/International Students_Rules and Guidelines.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.8048099750039491
+    },
+    {
+      "id": "Q29",
+      "category": "Hostel & Campus",
+      "clarification_asked": false,
+      "latency_ms": 541.3,
+      "rerank_applied": false,
+      "top_sources": [
+        "administration/daiict_ac_in_sites_default_files_other_files_plagiarism_prevention_framework_rev.md",
+        "student_services/contact/location_contact_v2.md",
+        "student_services/committees/ieee_student_branch_members.md",
+        "student_services/placements.md",
+        "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md"
+      ],
+      "hit": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "id": "Q30",
+      "category": "Hostel & Campus",
+      "clarification_asked": false,
+      "latency_ms": 524.56,
+      "rerank_applied": false,
+      "top_sources": [
+        "administration/daiict_ac_in_sites_default_files_other_files_plagiarism_prevention_framework_rev.md",
+        "student_services/alumni/alumni.md",
+        "student_services/contact/location_contact_v2.md",
+        "placements/placement_cell.md",
+        "student_services/committees/ieee_student_branch_members.md"
+      ],
+      "hit": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "id": "Q31",
+      "category": "Placements",
+      "clarification_asked": false,
+      "latency_ms": 527.65,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/placements.md",
+        "student_services/placements.md",
+        "placements/placement_cell.md",
+        "student_services/placements.md",
+        "placements/placement_cell.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 1.1510196182278052
+    },
+    {
+      "id": "Q32",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 542.31,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/holiday_list_2026.md",
+        "student_services/rules/student_leave_policy.md",
+        "student_services/placements.md",
+        "faculty/regular/faculty_manish_chaturvedi.md",
+        "placements/placement_cell.md"
+      ],
+      "hit": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "id": "Q33",
+      "category": "General",
+      "clarification_asked": false,
+      "latency_ms": 538.69,
+      "rerank_applied": false,
+      "top_sources": [
+        "Announcement/ICT Policy/printing policy and all ict.md",
+        "student_services/committees/ieee_student_branch_members.md",
+        "student_services/dean_students_tab.md",
+        "Announcement/ICT Policy/printing policy and all ict.md",
+        "student_services/alumni/alumni.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.7095272044910244
+    },
+    {
+      "id": "Q34",
+      "category": "General",
+      "clarification_asked": false,
+      "latency_ms": 562.33,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/alumni/alumni.md",
+        "administration/daiict_ac_in_sites_default_files_other_files_plagiarism_prevention_framework_rev.md",
+        "student_services/committees/ieee_student_branch_members.md",
+        "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md",
+        "student_services/contact/location_contact_v2.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.21398626473452756
+    },
+    {
+      "id": "Q35",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 535.34,
+      "rerank_applied": false,
+      "top_sources": [
+        "programs_of_study/doctoral_program/doctoral_program.md",
+        "programs_of_study/doctoral_program/doctoral_program.md",
+        "Admissions/Admissions/PHD PROGRAMS/PHD_Regular_Part_Time/Admissions.md",
+        "student_services/placements.md",
+        "administration/daiict_ac_in_sites_default_files_other_files_plagiarism_prevention_framework_rev.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "id": "Q36",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 515.87,
+      "rerank_applied": false,
+      "top_sources": [
+        "placements/placement_cell.md",
+        "programs_of_study/doctoral_program/doctoral_program.md",
+        "programs_of_study/doctoral_program/doctoral_program.md",
+        "student_services/contact/location_contact_v2.md",
+        "student_services/placements.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.38356636737133565
+    },
+    {
+      "id": "Q37",
+      "category": "Hostel & Campus",
+      "clarification_asked": false,
+      "latency_ms": 531.28,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/committees/ieee_student_branch_members.md",
+        "administration/daiict_ac_in_sites_default_files_other_files_plagiarism_prevention_framework_rev.md",
+        "placements/placement_cell.md",
+        "programs_of_study/undergraduate_programs/undergraduate_programs.md",
+        "programs_of_study/undergraduate_programs/undergraduate_programs.md"
+      ],
+      "hit": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "id": "Q38",
+      "category": "General",
+      "clarification_asked": false,
+      "latency_ms": 543.83,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/dean_students_tab.md",
+        "student_services/committees/ieee_student_branch_members.md",
+        "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md",
+        "administration/daiict_ac_in_sites_default_files_other_files_plagiarism_prevention_framework_rev.md",
+        "student_services/alumni/alumni.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.75,
+      "mrr": 1.0,
+      "ndcg": 0.75369761125927
+    },
+    {
+      "id": "Q39",
+      "category": "General",
+      "clarification_asked": false,
+      "latency_ms": 536.98,
+      "rerank_applied": false,
+      "top_sources": [
+        "faculty/staff_list.md",
+        "student_services/dean_students_tab.md",
+        "student_services/dean_students.md",
+        "student_services/social_media/twitter_page.md",
+        "student_services/contact/location_contact.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.4,
+      "mrr": 0.5,
+      "ndcg": 0.38356636737133565
+    },
+    {
+      "id": "Q40",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 504.41,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic Rules-Guidelines/Examinations Related/Guidelines of Exams Malpractices.md",
+        "Academic Rules-Guidelines/Examinations Related/Examination Rules for Students.md",
+        "Academic Rules-Guidelines/Examinations Related/Guidelines of Exams Malpractices.md",
+        "student_services/rules/examination_rules.md",
+        "Academic/academic requirement/Ar_PG Programs_updated as of August 2016.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.8,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "id": "Q41",
+      "category": "Faculty & Admin",
+      "clarification_asked": false,
+      "latency_ms": 529.48,
+      "rerank_applied": false,
+      "top_sources": [
+        "faculty/faculty_tenure_v2.md",
+        "faculty/teaching_fellows.md",
+        "faculty/distinguished/distinguished_professor.md",
+        "faculty/adjunct/adjunct_faculty.md",
+        "programs_of_study/doctoral_program/doctoral_program.md"
+      ],
+      "hit": null,
+      "recall": null,
+      "mrr": null,
+      "ndcg": null
+    },
+    {
+      "id": "Q42",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 561.45,
+      "rerank_applied": false,
+      "top_sources": [
+        "website/daiict_ac_in_mtech_ict_all_india_category.md",
+        "website/daiict_ac_in_mtech_ict_all_india_category.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_IT/Admissions.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/All_India.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/All_India.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "id": "Q43",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 539.74,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_Honours_ICT/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ICT/BTech_FAQ.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg": 0.46927872602275644
+    },
+    {
+      "id": "Q44",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 549.89,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/daiict_ac_in_sites_default_files_other_files_student_leave_policy_wef_ay2021_22_.md",
+        "Academic Rules-Guidelines/Student Leave Policy insem and end sem exam AY2021-22.md",
+        "student_services/rules/student_leave_policy.md",
+        "Academic/UG Internships/Rural-Internship/Student-Information-Packet/FAQ.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_IT/Admissions.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.6,
+      "mrr": 1.0,
+      "ndcg": 0.7227265726449519
+    },
+    {
+      "id": "Q45",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 527.21,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic/Course/Course_Files_Autumn_2026-27/IT314 Software Engineering-Autumn 2026-27 - Saurabh Tiwari.md",
+        "Academic/Course/Course_Files_Autumn_2026-27/PC512_Technical Writing and Communication Skills_Autumn2026 - Purbasha Das.md",
+        "Academic/Course/Course_Files_Autumn_2026-27/IT314 Software Engineering-Autumn 2026-27 - Saurabh Tiwari.md",
+        "Academic/M.Sc-DS-Project-Guidelines.md",
+        "Academic Rules-Guidelines/Project-Thesis Guidelines/M.Sc-DS-Project-Guidelines.md"
+      ],
+      "hit": null,
+      "recall": null,
+      "mrr": null,
+      "ndcg": null
+    },
+    {
+      "id": "Q46",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 516.77,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic/Registration and  Fees Payment Notice Winter 2025-26.md",
+        "Academic/academic requirement/Ar_MTech(CS&ML)_Program_wef 2021-22.md",
+        "Academic/Registration Notice Summer 2025-26.md",
+        "Academic/academic requirement/Ar_PG Programs_updated as of August 2016.md",
+        "Academic/academic requirement/Ar_M Tech_(EC)_Program_wef 2022-23.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.4,
+      "mrr": 0.5,
+      "ndcg": 0.36005461457723403
+    },
+    {
+      "id": "Q47",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 501.07,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic/academic requirement/Ar_BTech(EVD)_wef_2023-24.md",
+        "Academic/academic requirement/Ar_BTech(ICT)2021_wef Aut2021-22.md",
+        "Academic/academic requirement/Ar_MTech(CS&ML)_Program_wef 2021-22.md",
+        "Academic/academic requirement/Ar_BTech(MnC)_wef_2021-22.md",
+        "Academic/academic requirement/Ar_Ph D Program_EnggScience_wef 2024-25 as of July 2024.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.6,
+      "mrr": 1.0,
+      "ndcg": 0.6548086577531307
+    },
+    {
+      "id": "Q48",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 498.47,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/All_India.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/All_India.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/All_India.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_Honours_ICT/All_India.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ICT/All_India.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.25,
+      "mrr": 1.0,
+      "ndcg": 0.3903800499921017
+    },
+    {
+      "id": "Q49",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 501.67,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/daiict_ac_in_sites_default_files_other_files_student_leave_policy_wef_ay2021_22_.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "Academic Rules-Guidelines/Student Leave Policy insem and end sem exam AY2021-22.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md",
+        "programs_of_study/dual_degree_programs/bs_ms_in_data_science_and_artificial_intelligence.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.2,
+      "mrr": 0.2,
+      "ndcg": 0.13120507751234178
+    },
+    {
+      "id": "Q50",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 497.63,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic Rules-Guidelines/International Students_Rules and Guidelines.md",
+        "Announcement/Student ID Card Procedure.md",
+        "Announcement/Student ID Card Procedure.md",
+        "Academic Rules-Guidelines/Examinations Related/Rules &Guidelines for Conducting written examination for Person with Benchmark Disabilities.md",
+        "Academic/M.Sc-DS-Project-Guidelines.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.2,
+      "mrr": 1.0,
+      "ndcg": 0.3391602052736161
+    },
+    {
+      "id": "Q51",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 489.8,
+      "rerank_applied": false,
+      "top_sources": [
+        "programs_of_study/undergraduate_programs/b_tech_honours_in_ict_with_minor_in_computational_science.md",
+        "programs_of_study/undergraduate_programs/b_tech_evd.md",
+        "programs_of_study/undergraduate_programs/b_tech_mnc.md",
+        "programs_of_study/postgraduate_programs/m_des_intelligent_user_experience_design.md",
+        "programs_of_study/postgraduate_programs/m_des_communication_design.md"
+      ],
+      "hit": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "id": "Q52",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 501.05,
+      "rerank_applied": false,
+      "top_sources": [
+        "programs_of_study/dual_degree_programs/bs_ms_in_data_science_and_artificial_intelligence.md",
+        "Admissions/Admissions/DUAL PROGRAMS/BS_MS_AI/Admissions.md",
+        "programs_of_study/dual_degree_programs/bs_ms_in_information_technology.md",
+        "Admissions/Admissions/DUAL PROGRAMS/BS_MS_IT/Admissions.md",
+        "scholarships DAIICT 2026/HEST_Scholarships_for_B.Tech..md"
+      ],
+      "hit": 1.0,
+      "recall": 0.25,
+      "mrr": 1.0,
+      "ndcg": 0.3903800499921017
+    },
+    {
+      "id": "Q53",
+      "category": "General",
+      "clarification_asked": false,
+      "latency_ms": 528.55,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic/Student Document Service.md",
+        "Academic Rules-Guidelines/International Students_Rules and Guidelines.md",
+        "Academic Rules-Guidelines/International Students_Rules and Guidelines.md",
+        "Announcement/Student ID Card Procedure.md",
+        "Announcement/Student ID Card Procedure.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.4,
+      "mrr": 1.0,
+      "ndcg": 0.7227265726449519
+    },
+    {
+      "id": "Q54",
+      "category": "General",
+      "clarification_asked": false,
+      "latency_ms": 524.65,
+      "rerank_applied": false,
+      "top_sources": [
+        "administration/daiict_ac_in_alumni_data_privacy_policy.md",
+        "faculty/staff_list.md",
+        "administration/daiict_ac_in_sites_default_files_other_files_public_self_disclosure_2025_pdf.md",
+        "faculty/staff_list.md",
+        "student_services/dean_students.md"
+      ],
+      "hit": null,
+      "recall": null,
+      "mrr": null,
+      "ndcg": null
+    },
+    {
+      "id": "Q55",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 534.9,
+      "rerank_applied": false,
+      "top_sources": [
+        "Announcement/Fees-Payment/Student%20Login%20Details.md",
+        "Announcement/Fees-Payment/How_To_Pay_fees_Autumn_2025-26_onwards.md",
+        "Academic/Registration and  Fees Payment Notice Winter 2025-26.md",
+        "Announcement/Fees-Payment/How_To_Pay_fees_Autumn_2025-26_onwards.md",
+        "Academic/Registration Notice Summer 2025-26.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.75,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "id": "Q56",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 522.04,
+      "rerank_applied": false,
+      "top_sources": [
+        "scholarships DAIICT 2026/UGPG_Cybage_Khushboo_Scholarships.md",
+        "programs_of_study/dual_degree_programs/bs_ms_in_data_science_and_artificial_intelligence.md",
+        "programs_of_study/dual_degree_programs/bs_ms_in_information_technology.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/Gujarat.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/Gujarat.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.21398626473452756
+    },
+    {
+      "id": "Q57",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 519.39,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/rules/student_leave_policy.md",
+        "Academic/UG Internships/Industrial-Internship/Summer 2005/Ind_Int_S05_Orientation.md",
+        "Academic/Student Document Service.md",
+        "student_services/alumni/alumni_document_service.md",
+        "student_services/alumni/alumni_document_service.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.2,
+      "mrr": 1.0,
+      "ndcg": 0.3391602052736161
+    },
+    {
+      "id": "Q58",
+      "category": "Hostel & Campus",
+      "clarification_asked": false,
+      "latency_ms": 511.3,
+      "rerank_applied": false,
+      "top_sources": [
+        "Announcement/IT Resouce Guide/Rc access instruction.md",
+        "student_services/rules/UGC-Regulations-for-Curbing-Ragging.md",
+        "Announcement/ICT Policy/printing policy and all ict.md",
+        "student_services/contact/emergency_contact_details.md",
+        "Academic/Course/Course_Files_Autumn_2026-27/IT305_Computer Networks_Autumn2026 - manish chaturvedi.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.6,
+      "mrr": 1.0,
+      "ndcg": 0.6992148198508501
+    },
+    {
+      "id": "Q59",
+      "category": "General",
+      "clarification_asked": false,
+      "latency_ms": 519.98,
+      "rerank_applied": false,
+      "top_sources": [
+        "Announcement/Student ID Card Procedure.md",
+        "Announcement/Student ID Card Procedure.md",
+        "Academic Rules-Guidelines/International Students_Rules and Guidelines.md",
+        "Announcement/Student ID Card Procedure.md",
+        "Announcement/Fees-Payment/How_To_Pay_fees_Autumn_2025-26_onwards.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg": 1.2021073465005474
+    },
+    {
+      "id": "Q60",
+      "category": "General",
+      "clarification_asked": false,
+      "latency_ms": 521.46,
+      "rerank_applied": false,
+      "top_sources": [
+        "administration/daiict_ac_in_table_1_grievance_redressal_authority_students.md",
+        "student_services/rules/hostel_rules_and_regulations.md",
+        "administration/daiict_ac_in_table_1_grievance_redressal_authority_students.md",
+        "student_services/daiict_ac_in_sites_default_files_other_files_hostel_rules_and_regulations_pdf.md",
+        "administration/daiict_ac_in_nep_2020.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.8318724637288826
+    },
+    {
+      "id": "Q61",
+      "category": "Hostel & Campus",
+      "clarification_asked": false,
+      "latency_ms": 507.63,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/rules/UGC-Regulations-for-Curbing-Ragging.md",
+        "administration/daiict_ac_in_sites_default_files_other_files_da_iict_vehicle_rules_for_students_.md",
+        "administration/daiict_ac_in_sites_default_files_other_files_public_self_disclosure_2025_pdf.md",
+        "student_services/rules/UGC-Regulations-for-Curbing-Ragging.md",
+        "student_services/committees/grievance_redressal_cell_v2.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.6666666666666666,
+      "mrr": 0.5,
+      "ndcg": 0.5307212739772434
+    },
+    {
+      "id": "Q62",
+      "category": "General",
+      "clarification_asked": false,
+      "latency_ms": 510.9,
+      "rerank_applied": false,
+      "top_sources": [
+        "administration/daiict_ac_in_table_1_grievance_redressal_authority_students.md",
+        "administration/daiict_ac_in_table_1_grievance_redressal_authority_students.md",
+        "administration/daiict_ac_in_table_1_grievance_redressal_authority_students.md",
+        "administration/daiict_ac_in_nep_2020.md",
+        "administration/daiict_ac_in_table_2_grievance_redressal_authority_faculty.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "id": "Q69",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 612.79,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic/academic requirement/Ar_PG Programs_updated as of August 2016.md",
+        "Academic/Course/Course_Files_Autumn_2026-27/MA1002_LinearAlgebra_Autumn26 - Abhishek Tilva.md",
+        "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "Academic/Course/Course_Files_Winter_2025_26/Winter_2025_26_Individual_Course_Files/SC409_Introduction_To_Financial_Mathematics_Winter26 - Abhishek Tilva.md",
+        "Academic/academic requirement/Ar_Ph D Program_-HSS&Design_wef 2024-25 as of July 2024.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.2,
+      "mrr": 0.3333333333333333,
+      "ndcg": 0.16958010263680806
+    },
+    {
+      "id": "Q70",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 560.22,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic/academic requirement/Ar_BTech(ICT)2021_wef Aut2021-22.md",
+        "Academic/academic requirement/Ar_BTech(MnC)_wef_2021-22.md",
+        "Academic/academic requirement/Ar_BTech(EVD)_wef_2023-24.md",
+        "Academic/academic requirement/Ar_BTech(ICT_CS)2021_wef Aut 2021-22.md",
+        "Academic/academic requirement/Ar_BTech(EVD)_wef_2023-24.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.4,
+      "mrr": 1.0,
+      "ndcg": 0.639945385422766
+    },
+    {
+      "id": "Q71",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 602.34,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/daiict_ac_in_sites_default_files_other_files_student_leave_policy_wef_ay2021_22_.md",
+        "Academic Rules-Guidelines/Student Leave Policy insem and end sem exam AY2021-22.md",
+        "Academic/academic requirement/Ar_Ph D Program_-HSS&Design_wef 2024-25 as of July 2024.md",
+        "student_services/rules/student_leave_policy.md",
+        "Academic/Course/Course_Files_Winter_2025_26/Winter_2025_26_Individual_Course_Files/IT628_System Programming.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.4,
+      "mrr": 1.0,
+      "ndcg": 0.5531464700081437
+    },
+    {
+      "id": "Q72",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 587.34,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/rules/student_leave_policy.md",
+        "Academic Rules-Guidelines/Student Leave Policy insem and end sem exam AY2021-22.md",
+        "student_services/daiict_ac_in_sites_default_files_other_files_student_leave_policy_wef_ay2021_22_.md",
+        "Academic/Course/Course_Files_Autumn_2026-27/IE402_Optimization - Nabin Sahu.md",
+        "Academic/UG Internships/Rural-Internship/Student-Information-Packet/FAQ.md"
+      ],
+      "hit": null,
+      "recall": null,
+      "mrr": null,
+      "ndcg": null
+    },
+    {
+      "id": "Q73",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 548.11,
+      "rerank_applied": false,
+      "top_sources": [
+        "Announcement/Medical Insurance_Students/GROUP MEDICLAIM INSURANCE POLICY CLAIM FORM.md",
+        "student_services/rules/student_leave_policy.md",
+        "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md",
+        "student_services/daiict_ac_in_sites_default_files_other_files_student_leave_policy_wef_ay2021_22_.md",
+        "Academic Rules-Guidelines/Student Leave Policy insem and end sem exam AY2021-22.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.8,
+      "mrr": 1.0,
+      "ndcg": 0.830419897363192
+    },
+    {
+      "id": "Q74",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 594.03,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic/academic requirement/Ar_MDes(IUxD)_wef 2025-26  .md",
+        "Academic/academic requirement/Ar_M Sc (IT)_wef 2023-24 as of August 2023.md",
+        "Academic/academic requirement/Ar_M Sc (AA)_wef 2022-23.md",
+        "Academic/academic requirement/Ar_M Tech_(ICT)_Program_wef 2022-23.md",
+        "Academic/academic requirement/Ar_M Tech_(ICT)_Program_wef 2022-23 (1).md"
+      ],
+      "hit": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "id": "Q75",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 634.19,
+      "rerank_applied": false,
+      "top_sources": [
+        "administration/daiict_ac_in_nep_2020.md",
+        "scholarships DAIICT 2026/B.Tech._Merit_and_Merit-cum-Means_Scholarships.md",
+        "scholarships DAIICT 2026/BS-MS_Scholarships.md",
+        "scholarships DAIICT 2026/The_Satnaam_WaheGuruji_Scholarships_for_B.Tech._Students.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/NRI_Foreign.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.8,
+      "mrr": 1.0,
+      "ndcg": 0.8687949224876582
+    },
+    {
+      "id": "Q76",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 599.11,
+      "rerank_applied": false,
+      "top_sources": [
+        "website/daiict_ac_in_mtech_ict_all_india_category.md",
+        "website/daiict_ac_in_mtech_ict_all_india_category.md",
+        "programs_of_study/dual_degree_programs/bs_ms_in_data_science_and_artificial_intelligence.md",
+        "programs_of_study/dual_degree_programs/bs_ms_in_information_technology.md",
+        "programs_of_study/postgraduate_programs/m_sc_data_science.md"
+      ],
+      "hit": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "id": "Q77",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 524.78,
+      "rerank_applied": false,
+      "top_sources": [
+        "scholarships DAIICT 2026/B.Tech._Merit_and_Merit-cum-Means_Scholarships.md",
+        "scholarships DAIICT 2026/M.Sc._(DS)_Scholarships.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/All_India.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/All_India.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/All_India.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.2,
+      "mrr": 1.0,
+      "ndcg": 0.3391602052736161
+    },
+    {
+      "id": "Q78",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 597.92,
+      "rerank_applied": false,
+      "top_sources": [
+        "Announcement/Fees-Payment/Student%20Login%20Details.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/All_India.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/All_India.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/All_India.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_Honours_ICT/All_India.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.4,
+      "mrr": 1.0,
+      "ndcg": 0.5531464700081437
+    },
+    {
+      "id": "Q79",
+      "category": "Hostel & Campus",
+      "clarification_asked": false,
+      "latency_ms": 591.69,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/rules/hostel_rules_and_regulations_v2.md",
+        "Academic/UG Internships/Rural-Internship/Student-Information-Packet/FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/NRI_Foreign.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.4,
+      "mrr": 1.0,
+      "ndcg": 0.5531464700081437
+    },
+    {
+      "id": "Q80",
+      "category": "Hostel & Campus",
+      "clarification_asked": false,
+      "latency_ms": 549.75,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/daiict_ac_in_sites_default_files_other_files_hostel_rules_and_regulations_pdf.md",
+        "student_services/rules/hostel_rules_and_regulations.md",
+        "student_services/rules/hostel_rules_and_regulations.md",
+        "student_services/daiict_ac_in_sites_default_files_other_files_hostel_rules_and_regulations_pdf.md",
+        "administration/daiict_ac_in_sites_default_files_other_files_dau_policy_against_sexual_harassmen.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg": 1.2021073465005474
+    },
+    {
+      "id": "Q81",
+      "category": "Hostel & Campus",
+      "clarification_asked": false,
+      "latency_ms": 538.36,
+      "rerank_applied": false,
+      "top_sources": [
+        "administration/daiict_ac_in_sites_default_files_other_files_travel_policy_pdf.md",
+        "student_services/rules/hostel_rules_and_regulations_v2.md",
+        "Academic/UG Internships/Rural-Internship/Student-Information-Packet/FAQ.md",
+        "scholarships DAIICT 2026/BS-MS_Institute_Fellowships.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MTech_ICT/All_India_Category.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.4,
+      "mrr": 1.0,
+      "ndcg": 0.5531464700081437
+    },
+    {
+      "id": "Q82",
+      "category": "Hostel & Campus",
+      "clarification_asked": false,
+      "latency_ms": 581.04,
+      "rerank_applied": false,
+      "top_sources": [
+        "administration/daiict_ac_in_sites_default_files_other_files_plagiarism_prevention_framework_rev.md",
+        "student_services/rules/vehicle_rules_for_students.md",
+        "administration/daiict_ac_in_sites_default_files_other_files_general_service_condition_employee_.md",
+        "Academic/UG Internships/Guidlines/Introduction for Summer Research Internship 2005.md",
+        "student_services/social_media/instagram_page.md"
+      ],
+      "hit": null,
+      "recall": null,
+      "mrr": null,
+      "ndcg": null
+    },
+    {
+      "id": "Q83",
+      "category": "Hostel & Campus",
+      "clarification_asked": false,
+      "latency_ms": 542.29,
+      "rerank_applied": false,
+      "top_sources": [
+        "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md",
+        "Announcement/Procedure Medical Emergency_2012feb.md",
+        "Admissions/Admissions/DUAL PROGRAMS/BS_MS_AI/Admissions.md",
+        "Admissions/Admissions/DUAL PROGRAMS/BS_MS_IT/Admissions.md",
+        "Announcement/ICT Policy/printing policy and all ict.md"
+      ],
+      "hit": null,
+      "recall": null,
+      "mrr": null,
+      "ndcg": null
+    },
+    {
+      "id": "Q84",
+      "category": "Placements",
+      "clarification_asked": false,
+      "latency_ms": 582.36,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic/academic requirement/Ar_BTech(MnC)_wef_2021-22.md",
+        "Academic/academic requirement/Ar_BTech(ICT)2021_wef Aut2021-22.md",
+        "Academic/academic requirement/Ar_BTech(EVD)_wef_2023-24.md",
+        "Academic/academic requirement/Ar_BTech(MnC)_wef_2021-22.md",
+        "Academic/academic requirement/Ar_BTech(EVD)_wef_2023-24.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.2,
+      "mrr": 1.0,
+      "ndcg": 0.48522855511632257
+    },
+    {
+      "id": "Q85",
+      "category": "Placements",
+      "clarification_asked": false,
+      "latency_ms": 564.53,
+      "rerank_applied": false,
+      "top_sources": [
+        "administration/daiict_ac_in_sites_default_files_other_files_dau_pg_placement_report_2023_2024_p.md",
+        "placements/placement_statistics_2025_26_v2.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/Gujarat.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/Gujarat.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/Gujarat.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.6366824387328317
+    },
+    {
+      "id": "Q86",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 602.71,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic/academic requirement/Ar_BTech(EVD)_wef_2023-24.md",
+        "Academic/academic requirement/Ar_BTech(ICT_CS)2021_wef Aut 2021-22.md",
+        "Academic/academic requirement/Ar_BTech(ICT)2021_wef Aut2021-22.md",
+        "programs_of_study/undergraduate_programs/b_tech_evd.md",
+        "Academic/academic requirement/Ar_BTech(EVD)_wef_2023-24.md"
+      ],
+      "hit": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "id": "Q87",
+      "category": "Placements",
+      "clarification_asked": false,
+      "latency_ms": 592.36,
+      "rerank_applied": false,
+      "top_sources": [
+        "placements/daiict_ac_in_sites_default_files_other_files_placement_brochure_2025_26_pdf.md",
+        "placements/placement_statistics_2025_26_v2.md",
+        "placements/offer_rejection_policy_v2.md",
+        "placements/daiict_ac_in_sites_default_files_other_files_placement_brochure_2025_26_pdf.md",
+        "placements/placement_switching_mechanics_v2.md"
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.1510196182278052
+    },
+    {
+      "id": "Q88",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 594.31,
+      "rerank_applied": false,
+      "top_sources": [
+        "programs_of_study/doctoral_program/doctoral_program.md",
+        "programs_of_study/doctoral_program/doctoral_program.md",
+        "administration/daiict_ac_in_sites_default_files_other_files_plagiarism_prevention_framework_rev.md",
+        "Admissions/Admissions/PHD PROGRAMS/PHD_Regular_Part_Time/Admissions.md",
+        "student_services/social_media/twitter_page.md"
+      ],
+      "hit": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "id": "Q89",
+      "category": "General",
+      "clarification_asked": false,
+      "latency_ms": 591.98,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/rules/UGC-Regulations-for-Curbing-Ragging.md",
+        "Academic Rules-Guidelines/International Students_Rules and Guidelines.md",
+        "Academic/Student Document Service.md",
+        "Academic/academic requirement/Ar_M Sc (IT)_wef 2023-24 as of August 2023.md",
+        "Academic/academic requirement/Ar_MDes(IUxD)_wef 2025-26  .md"
+      ],
+      "hit": 1.0,
+      "recall": 0.2,
+      "mrr": 1.0,
+      "ndcg": 0.3391602052736161
+    },
+    {
+      "id": "Q90",
+      "category": "General",
+      "clarification_asked": false,
+      "latency_ms": 582.4,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic/Student Document Service.md",
+        "Academic Rules-Guidelines/CERTIFICATE OF ACADEMIC ACCOMPLISHMENT ELIGIBILITY AND PROCEDURE who are not  able  to  complete  the  degree  requirements.md",
+        "Academic/Student Document Service.md",
+        "Academic Rules-Guidelines/International Students_Rules and Guidelines.md",
+        "Academic Rules-Guidelines/CERTIFICATE OF ACADEMIC ACCOMPLISHMENT ELIGIBILITY AND PROCEDURE who are not  able  to  complete  the  degree  requirements.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg": 0.7039180890341347
+    },
+    {
+      "id": "Q91",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 581.69,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic/Academic_issue_resolution_Procedure-2.pdf",
+        "administration/daiict_ac_in_table_1_grievance_redressal_authority_students.md",
+        "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md",
+        "student_services/daiict_ac_in_sites_default_files_other_files_hostel_rules_and_regulations_pdf.md",
+        "Academic Rules-Guidelines/Examinations Related/Guidelines of Exams Malpractices.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.75,
+      "mrr": 1.0,
+      "ndcg": 0.8048099750039491
+    },
+    {
+      "id": "Q92",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 546.42,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic/Student Document Service.md",
+        "administration/daiict_ac_in_nep_2020.md",
+        "Announcement/Student ID Card Procedure.md",
+        "administration/daiict_ac_in_alumni_data_privacy_policy.md",
+        "student_services/alumni/alumni_document_service.md"
+      ],
+      "hit": null,
+      "recall": null,
+      "mrr": null,
+      "ndcg": null
+    },
+    {
+      "id": "Q93",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 595.62,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/daiict_ac_in_sites_default_files_other_files_student_leave_policy_wef_ay2021_22_.md",
+        "Academic Rules-Guidelines/Student Leave Policy insem and end sem exam AY2021-22.md",
+        "Academic/academic requirement/Ar_BTech(EVD)_wef_2023-24.md",
+        "Academic/academic requirement/Ar_BTech(ICT)2021_wef Aut2021-22.md",
+        "Academic/academic requirement/Ar_BTech(MnC)_wef_2021-22.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.8,
+      "mrr": 1.0,
+      "ndcg": 0.8539316501572937
+    },
+    {
+      "id": "Q94",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 600.83,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/All_India.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/All_India.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/All_India.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_Honours_ICT/All_India.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ICT/All_India.md"
+      ],
+      "hit": null,
+      "recall": null,
+      "mrr": null,
+      "ndcg": null
+    },
+    {
+      "id": "Q95",
+      "category": "General",
+      "clarification_asked": false,
+      "latency_ms": 526.18,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/dean_students.md",
+        "student_services/dean_students_tab.md",
+        "student_services/dean_students_v2.md",
+        "faculty/boards_of_studies_v2.md",
+        "student_services/dean_students.md"
+      ],
+      "hit": null,
+      "recall": null,
+      "mrr": null,
+      "ndcg": null
+    },
+    {
+      "id": "Q96",
+      "category": "General",
+      "clarification_asked": false,
+      "latency_ms": 582.63,
+      "rerank_applied": false,
+      "top_sources": [
+        "administration/daiict_ac_in_sites_default_files_other_files_plagiarism_prevention_framework_rev.md",
+        "Announcement/ICT Policy/printing policy and all ict.md",
+        "administration/daiict_ac_in_sites_default_files_other_files_general_service_condition_employee_.md",
+        "faculty/faculty_tenure_v2.md",
+        "administration/daiict_ac_in_sites_default_files_other_files_general_service_condition_employee_.md"
+      ],
+      "hit": null,
+      "recall": null,
+      "mrr": null,
+      "ndcg": null
+    },
+    {
+      "id": "Q97",
+      "category": "Hostel & Campus",
+      "clarification_asked": false,
+      "latency_ms": 602.93,
+      "rerank_applied": false,
+      "top_sources": [
+        "programs_of_study/postgraduate_programs/m_sc_data_science.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_Honours_ICT/NRI_Foreign.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.2,
+      "mrr": 1.0,
+      "ndcg": 0.3391602052736161
+    },
+    {
+      "id": "Q98",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 808.4,
+      "rerank_applied": false,
+      "top_sources": [
+        "scholarships DAIICT 2026/The_Satnaam_WaheGuruji_Scholarships_for_B.Tech._Students.md",
+        "scholarships DAIICT 2026/M.Sc._(IT)_Scholarships.md",
+        "scholarships DAIICT 2026/B.Tech._Merit_and_Merit-cum-Means_Scholarships.md",
+        "scholarships DAIICT 2026/BS-MS_Scholarships.md",
+        "Academic/academic requirement/Ar_BTech(EVD)_wef_2023-24.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.6,
+      "mrr": 1.0,
+      "ndcg": 0.6992148198508501
+    },
+    {
+      "id": "Q99",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 569.28,
+      "rerank_applied": false,
+      "top_sources": [
+        "faculty/teaching_fellows.md",
+        "website/daiict_ac_in_mtech_ict_all_india_category.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/All_India.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/All_India.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/All_India.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.4,
+      "mrr": 0.5,
+      "ndcg": 0.36005461457723403
+    },
+    {
+      "id": "Q100",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 537.94,
+      "rerank_applied": false,
+      "top_sources": [
+        "scholarships DAIICT 2026/BS-MS_Institute_Fellowships.md",
+        "scholarships DAIICT 2026/B.Tech._DAFS_Merit_Scholarships.md",
+        "scholarships DAIICT 2026/B.Tech._Institute_Fellowships.md",
+        "scholarships DAIICT 2026/BS-MS_Institute_Fellowships.md",
+        "scholarships DAIICT 2026/B.Tech._Institute_Fellowships.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.75,
+      "mrr": 1.0,
+      "ndcg": 1.1510196182278052
+    },
+    {
+      "id": "Q101",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 512.61,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/committees/ieee_student_branch_members.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_Honours_ICT/BTech_FAQ.md"
+      ],
+      "hit": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "id": "Q102",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 527.83,
+      "rerank_applied": false,
+      "top_sources": [
+        "scholarships DAIICT 2026/B.Tech._Institute_Fellowships.md",
+        "scholarships DAIICT 2026/BS-MS_Institute_Fellowships.md",
+        "scholarships DAIICT 2026/BS-MS_Institute_Fellowships.md",
+        "administration/daiict_ac_in_sites_default_files_other_files_teaching_fellow_policy_pdf.md",
+        "scholarships DAIICT 2026/UGPG_Cybage_Khushboo_Scholarships.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.8318724637288826
+    },
+    {
+      "id": "Q103",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 535.91,
+      "rerank_applied": false,
+      "top_sources": [
+        "scholarships DAIICT 2026/UGPG_Cybage_Khushboo_Scholarships.md",
+        "scholarships DAIICT 2026/UGPG_Cybage_Khushboo_Scholarships.md",
+        "scholarships DAIICT 2026/UGPG_Cybage_Khushboo_Scholarships.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MTech_ICT/All_India_Category.md",
+        "scholarships DAIICT 2026/UGPG_Cybage_Khushboo_Scholarships.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.2,
+      "mrr": 1.0,
+      "ndcg": 0.8539316501572937
+    },
+    {
+      "id": "Q104",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 515.44,
+      "rerank_applied": false,
+      "top_sources": [
+        "scholarships DAIICT 2026/UGPG_Cybage_Khushboo_Scholarships.md",
+        "scholarships DAIICT 2026/HEST_Scholarships_for_B.Tech..md",
+        "scholarships DAIICT 2026/UGPG_Cybage_Khushboo_Scholarships.md",
+        "scholarships DAIICT 2026/HEST_Scholarships_for_B.Tech..md",
+        "scholarships DAIICT 2026/UGPG_Cybage_Khushboo_Scholarships.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg": 1.3836491390379002
+    },
+    {
+      "id": "Q105",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 516.17,
+      "rerank_applied": false,
+      "top_sources": [
+        "scholarships DAIICT 2026/HEST_Scholarships_for_B.Tech..md",
+        "scholarships DAIICT 2026/HEST_Scholarships_for_B.Tech..md",
+        "scholarships DAIICT 2026/HEST_Scholarships_for_B.Tech..md",
+        "Academic/academic requirement/Ar_Ph D Program_-HSS&Design_wef 2024-25 as of July 2024.md",
+        "scholarships DAIICT 2026/HEST_Scholarships_for_B.Tech..md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 1.1510196182278052
+    },
+    {
+      "id": "Q106",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 523.13,
+      "rerank_applied": false,
+      "top_sources": [
+        "scholarships DAIICT 2026/Jai_Jhulelal_Scholarships_for_B.Tech._Students.md",
+        "scholarships DAIICT 2026/Jai_Jhulelal_Scholarships_for_B.Tech._Students.md",
+        "scholarships DAIICT 2026/B.Tech._Institute_Fellowships.md",
+        "administration/daiict_ac_in_nep_2020.md",
+        "scholarships DAIICT 2026/UGPG_Cybage_Khushboo_Scholarships.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.8048099750039491
+    },
+    {
+      "id": "Q107",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 524.61,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic Rules-Guidelines/International Students_Rules and Guidelines.md",
+        "scholarships DAIICT 2026/B.Tech._DAFS_Merit_Scholarships.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/BTech_FAQ.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.21398626473452756
+    },
+    {
+      "id": "Q108",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 508.65,
+      "rerank_applied": false,
+      "top_sources": [
+        "scholarships DAIICT 2026/B.Tech._DAFS_Merit_Scholarships.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_Honours_ICT/BTech_FAQ.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.4,
+      "mrr": 1.0,
+      "ndcg": 0.5531464700081437
+    },
+    {
+      "id": "Q109",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 511.87,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_Honours_ICT/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ICT/NRI_Foreign.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.25,
+      "mrr": 1.0,
+      "ndcg": 0.3903800499921017
+    },
+    {
+      "id": "Q110",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 594.98,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/All_India.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/All_India.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/All_India.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_Honours_ICT/All_India.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ICT/All_India.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.25,
+      "mrr": 0.5,
+      "ndcg": 0.24630238874073
+    },
+    {
+      "id": "Q111",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 531.83,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_Honours_ICT/NRI_Foreign.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ICT/NRI_Foreign.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.25,
+      "mrr": 1.0,
+      "ndcg": 0.3903800499921017
+    },
+    {
+      "id": "Q112",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 602.81,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/placements.md",
+        "Admissions/Admissions/PHD PROGRAMS/PHD_Regular_Part_Time/Admissions.md",
+        "programs_of_study/doctoral_program/doctoral_program.md",
+        "programs_of_study/doctoral_program/doctoral_program.md",
+        "administration/daiict_ac_in_sites_default_files_other_files_plagiarism_prevention_framework_rev.md"
+      ],
+      "hit": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "id": "Q113",
+      "category": "Hostel & Campus",
+      "clarification_asked": false,
+      "latency_ms": 516.7,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_Honours_ICT/Gujarat.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_Honours_ICT/BTech_FAQ.md"
+      ],
+      "hit": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "id": "Q114",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 509.05,
+      "rerank_applied": false,
+      "top_sources": [
+        "programs_of_study/dual_degree_programs/bs_ms_in_information_technology.md",
+        "Admissions/Admissions/DUAL PROGRAMS/BS_MS_IT/Admissions.md",
+        "programs_of_study/dual_degree_programs/bs_ms_in_information_technology.md",
+        "programs_of_study/dual_degree_programs/bs_ms_in_information_technology.md",
+        "Admissions/Admissions/DUAL PROGRAMS/BS_MS_IT/Admissions.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg": 1.3836491390379002
+    },
+    {
+      "id": "Q115",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 526.16,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/DUAL PROGRAMS/BS_MS_AI/Admissions.md",
+        "Admissions/Admissions/DUAL PROGRAMS/BS_MS_IT/Admissions.md",
+        "programs_of_study/dual_degree_programs/bs_ms_in_data_science_and_artificial_intelligence.md",
+        "programs_of_study/dual_degree_programs/bs_ms_in_information_technology.md",
+        "scholarships DAIICT 2026/BS-MS_Scholarships.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.5855700749881525
+    },
+    {
+      "id": "Q116",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 536.35,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_Honours_ICT/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ICT/BTech_FAQ.md"
+      ],
+      "hit": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "id": "Q117",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 529.17,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_IT/Admissions.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_IT/Admissions.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MTech_ICT/All_India_Category.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_IT/Admissions.md",
+        "website/daiict_ac_in_mtech_ict_all_india_category.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 1.264068122572591
+    },
+    {
+      "id": "Q118",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 572.36,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "programs_of_study/postgraduate_programs/m_sc_agriculture_analytics.md",
+        "programs_of_study/postgraduate_programs/m_sc_agriculture_analytics.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 1.1510196182278052
+    },
+    {
+      "id": "Q119",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 510.44,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic/academic requirement/Ar_M Sc (AA)_wef 2022-23.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "programs_of_study/postgraduate_programs/m_sc_agriculture_analytics.md",
+        "programs_of_study/postgraduate_programs/m_sc_agriculture_analytics.md",
+        "programs_of_study/postgraduate_programs/m_sc_agriculture_analytics.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 0.5,
+      "ndcg": 0.7606395682357036
+    },
+    {
+      "id": "Q120",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 585.25,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "scholarships DAIICT 2026/M.Sc._(AA)_Scholarships.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.4,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "id": "Q121",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 516.96,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "Academic/academic requirement/Ar_M Sc (AA)_wef 2022-23.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg": 1.1490097760265219
+    },
+    {
+      "id": "Q122",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 566.1,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md",
+        "Academic/academic requirement/Ar_MSc(DS)_wef_2024-25 as of October 2024.md",
+        "programs_of_study/postgraduate_programs/m_sc_data_science.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "id": "Q123",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 528.86,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md",
+        "programs_of_study/postgraduate_programs/m_sc_data_science.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 1.1510196182278052
+    },
+    {
+      "id": "Q124",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 493.87,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MDES_IUXD/Admissions.md",
+        "programs_of_study/postgraduate_programs/m_des_communication_design.md",
+        "scholarships DAIICT 2026/M.Des._Scholarships.md",
+        "programs_of_study/postgraduate_programs/m_des_intelligent_user_experience_design.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MDES_IUXD/Admissions.md"
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.1510196182278052
+    },
+    {
+      "id": "Q125",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 538.23,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MDES_IUXD/Admissions.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MDES_IUXD/Admissions.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MDES_IUXD/Admissions.md",
+        "programs_of_study/postgraduate_programs/m_des_intelligent_user_experience_design.md",
+        "programs_of_study/postgraduate_programs/m_des_intelligent_user_experience_design.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg": 1.3836491390379002
+    },
+    {
+      "id": "Q126",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 527.83,
+      "rerank_applied": false,
+      "top_sources": [
+        "website/daiict_ac_in_mtech_ict_all_india_category.md",
+        "website/daiict_ac_in_mtech_ict_all_india_category.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/BTech_FAQ.md",
+        "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_MnC/BTech_FAQ.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg": 0.7653606369886217
+    },
+    {
+      "id": "Q127",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 549.58,
+      "rerank_applied": false,
+      "top_sources": [
+        "website/daiict_ac_in_mtech_ict_all_india_category.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MTech_ICT/All_India_Category.md",
+        "website/daiict_ac_in_mtech_ict_all_india_category.md",
+        "administration/daiict_ac_in_sites_default_files_other_files_teaching_assistantship_policy_2025_.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MTech_ICT/All_India_Category.md"
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.3836491390379002
+    },
+    {
+      "id": "Q128",
+      "category": "Admissions",
+      "clarification_asked": false,
+      "latency_ms": 540.61,
+      "rerank_applied": false,
+      "top_sources": [
+        "website/daiict_ac_in_mtech_ict_all_india_category.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MTech_ICT/All_India_Category.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MTech_ICT/All_India_Category.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MTech_ICT/All_India_Category.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MTech_ICT/All_India_Category.md"
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.8078394317246163
+    },
+    {
+      "id": "Q129",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 565.11,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_IT/Admissions.md",
+        "website/daiict_ac_in_mtech_ict_all_india_category.md",
+        "programs_of_study/postgraduate_programs/postgraduate_programs.md",
+        "programs_of_study/postgraduate_programs/postgraduate_programs.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.25,
+      "mrr": 0.25,
+      "ndcg": 0.3191471544989227
+    },
+    {
+      "id": "Q130",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 544.74,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "programs_of_study/postgraduate_programs/m_sc_agriculture_analytics.md",
+        "programs_of_study/postgraduate_programs/m_sc_agriculture_analytics.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_IT/Admissions.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "id": "Q131",
+      "category": "Hostel & Campus",
+      "clarification_asked": false,
+      "latency_ms": 495.04,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/dean_students_tab.md",
+        "student_services/dean_students.md",
+        "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md",
+        "student_services/dean_students.md",
+        "student_services/dean_students_v2.md"
+      ],
+      "hit": null,
+      "recall": null,
+      "mrr": null,
+      "ndcg": null
+    },
+    {
+      "id": "Q132",
+      "category": "General",
+      "clarification_asked": false,
+      "latency_ms": 521.49,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/placements.md",
+        "student_services/rules/student_leave_policy.md",
+        "student_services/committees/entrepreneurship_cell.md",
+        "Announcement/ICT Policy/printing policy and all ict.md",
+        "Announcement/ICT Policy/printing policy and all ict.md"
+      ],
+      "hit": null,
+      "recall": null,
+      "mrr": null,
+      "ndcg": null
+    },
+    {
+      "id": "Q133",
+      "category": "Fees & Scholarships",
+      "clarification_asked": false,
+      "latency_ms": 558.99,
+      "rerank_applied": false,
+      "top_sources": [
+        "Academic/UG Internships/Guidlines/Summer Research Internship 2005_Methodology.md",
+        "student_services/placements.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MTech_ICT/All_India_Category.md",
+        "student_services/rules/student_leave_policy.md",
+        "Academic/UG Internships/Rural-Internship/Student-Information-Packet/Request_Letter.md"
+      ],
+      "hit": null,
+      "recall": null,
+      "mrr": null,
+      "ndcg": null
+    },
+    {
+      "id": "Q134",
+      "category": "Faculty & Admin",
+      "clarification_asked": false,
+      "latency_ms": 513.93,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/placements.md",
+        "student_services/alumni/alumni.md",
+        "faculty/regular/faculty_sandeep_sharma.md",
+        "student_services/contact/location_contact_v2.md",
+        "student_services/contact/location_contact_v2.md"
+      ],
+      "hit": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "id": "Q135",
+      "category": "Faculty & Admin",
+      "clarification_asked": false,
+      "latency_ms": 556.74,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/dean_students_v2.md",
+        "faculty/regular/faculty_manish_chaturvedi.md",
+        "student_services/dean_students_tab.md",
+        "student_services/placements.md",
+        "student_services/alumni/alumni.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.4,
+      "mrr": 1.0,
+      "ndcg": 0.5087403079104241
+    },
+    {
+      "id": "Q136",
+      "category": "General",
+      "clarification_asked": false,
+      "latency_ms": 511.21,
+      "rerank_applied": false,
+      "top_sources": [
+        "student_services/alumni/alumni.md",
+        "placements/placement_cell.md",
+        "student_services/committees/ieee_student_branch_members.md",
+        "placements/daiict_ac_in_sites_default_files_other_files_placement_brochure_2025_26_pdf.md",
+        "programs_of_study/undergraduate_programs/undergraduate_programs.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.25,
+      "mrr": 0.3333333333333333,
+      "ndcg": 0.19519002499605084
+    },
+    {
+      "id": "Q137",
+      "category": "Academics & Exams",
+      "clarification_asked": false,
+      "latency_ms": 538.3,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MTech_ICT/All_India_Category.md",
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MDES_IUXD/Admissions.md",
+        "website/daiict_ac_in_mtech_ict_all_india_category.md",
+        "placements/placement_cell.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.75,
+      "mrr": 1.0,
+      "ndcg": 0.8318724637288826
+    },
+    {
+      "id": "Q138",
+      "category": "Hostel & Campus",
+      "clarification_asked": false,
+      "latency_ms": 503.31,
+      "rerank_applied": false,
+      "top_sources": [
+        "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_IT/Admissions.md",
+        "Academic/Registration and  Fees Payment Notice Winter 2025-26.md",
+        "student_services/dean_students.md",
+        "Academic Rules-Guidelines/International Students_Rules and Guidelines.md",
+        "student_services/dean_students_tab.md"
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.6366824387328317
+    }
+  ]
+}

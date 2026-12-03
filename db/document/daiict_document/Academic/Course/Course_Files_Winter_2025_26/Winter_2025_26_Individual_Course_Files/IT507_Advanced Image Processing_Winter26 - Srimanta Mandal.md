@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2025-2026"
+effective_from: "2025-2026"
+canonical: "true"
+supersedes: ""
+---
+
 
 
 # **<u>IT 507—Advanced Image Processing (3-0-2-4)</u>** 

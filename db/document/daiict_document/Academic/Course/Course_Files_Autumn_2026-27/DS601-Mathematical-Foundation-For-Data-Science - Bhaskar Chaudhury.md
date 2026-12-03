@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Sc. DS"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 |**Course Title**|**Mat**<br>Course Instructor:|**hematical Found**<br>Prof. Bhaskar Ch|**ation for Data Science**<br>audhury|
 |---|---|---|---|
 |Course Code|DS601|Credit<br>Structure|3-1-0-4|

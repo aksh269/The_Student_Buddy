@@ -13,8 +13,15 @@ gap_fixes:
   - "Q234 – Freshers Weekend explained"
   - "Q237 – i.Fest and organizing club"
   - "Q216 – Anti-ragging information location"
+doc_type: "student_services"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Dean (Students) – Dhirubhai Ambani University (DAU)
 
 ## Overview

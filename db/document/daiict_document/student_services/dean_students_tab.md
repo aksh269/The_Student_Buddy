@@ -2,9 +2,15 @@
 title: "Students"
 url: "https://www.daiict.ac.in/dean-students#tab-2"
 category: "Student_services"
-
+doc_type: "student_services"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "false"
+supersedes: ""
 ---
-
 # Overview
 
 # Main Content

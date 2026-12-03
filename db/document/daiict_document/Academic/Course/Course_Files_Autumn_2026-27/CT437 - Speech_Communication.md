@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech EVD; M.Sc. DS; M.Tech ICT; PhD"
+level: "UG; PG; PhD"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 # **<u>Speech Communication (BTech =>CT 437/ PhD/MTech => CT 540)</u>** 
 
 # **Course Title:   Speech Communication** 

@@ -2,9 +2,15 @@
 title: "People / Alumini"
 url: "https://www.daiict.ac.in/alumni"
 category: "Student_services"
-
+doc_type: "student_services"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2025–26"
+effective_from: "2025–26"
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 **DAU Silver Jubilee Celebrations and Alumni Reunion** | **The Distinguished Alumni Awards 2025–26**

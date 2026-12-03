@@ -2,9 +2,15 @@
 title: "Students / Curbing Ragging"
 url: "https://www.daiict.ac.in/curbing-ragging"
 category: "Student_services"
-
+doc_type: "policy"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 Ragging of any nature is strictly prohibited. Ragging is a punishable offence under Central Government Act.

@@ -4,8 +4,15 @@ url: "https://www.daiict.ac.in/bs-ms-data-science-artificial-intelligence"
 category: "Programs_of_Study"
 subcategory: "Dual Degree Programs"
 page_type: "Program Page"
+doc_type: "programme_overview"
+programme: "M.Sc. DS"
+level: "UG; PG"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 [Apply for Admission](https://www.daiict.ac.in/bs-ms-data-science-artificial-intelligence-admissions) | **Award** | **Duration** | **Study Mode** | | --- | --- | --- | | **BS-MS Dual Degree in Data Science and Artificial Intelligence** | **3 Years: Bachelor of Science (B.Sc.) 4 Years: Bachelor of Science Honours (B.S.) 5 Years: Master of Science (M.S) or M.S. by Research** | **Full Time** |

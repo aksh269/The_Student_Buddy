@@ -1,0 +1,69 @@
+{
+  "levels": [
+    {
+      "concurrency": 1,
+      "duration_s": 97.05,
+      "requests_total": 6,
+      "requests_ok": 6,
+      "errors": 0,
+      "error_rate": 0.0,
+      "throughput_rps": 0.0618,
+      "p50_ms": 14896.7,
+      "p95_ms": 30418.55,
+      "p99_ms": 30418.55,
+      "note": "Within vLLM max-num-seqs 8"
+    },
+    {
+      "concurrency": 2,
+      "duration_s": 102.43,
+      "requests_total": 11,
+      "requests_ok": 11,
+      "errors": 0,
+      "error_rate": 0.0,
+      "throughput_rps": 0.1074,
+      "p50_ms": 20078.0,
+      "p95_ms": 28276.65,
+      "p99_ms": 28276.65,
+      "note": "Within vLLM max-num-seqs 8"
+    },
+    {
+      "concurrency": 4,
+      "duration_s": 103.43,
+      "requests_total": 25,
+      "requests_ok": 25,
+      "errors": 0,
+      "error_rate": 0.0,
+      "throughput_rps": 0.2417,
+      "p50_ms": 20393.82,
+      "p95_ms": 23353.09,
+      "p99_ms": 24067.88,
+      "note": "Within vLLM max-num-seqs 8"
+    },
+    {
+      "concurrency": 8,
+      "duration_s": 104.29,
+      "requests_total": 54,
+      "requests_ok": 54,
+      "errors": 0,
+      "error_rate": 0.0,
+      "throughput_rps": 0.5178,
+      "p50_ms": 15472.92,
+      "p95_ms": 23464.13,
+      "p99_ms": 24075.26,
+      "note": "Within vLLM max-num-seqs 8"
+    },
+    {
+      "concurrency": 16,
+      "duration_s": 106.52,
+      "requests_total": 99,
+      "requests_ok": 99,
+      "errors": 0,
+      "error_rate": 0.0,
+      "throughput_rps": 0.9294,
+      "p50_ms": 15871.6,
+      "p95_ms": 24192.35,
+      "p99_ms": 25124.04,
+      "note": "Queueing on vLLM (--max-num-seqs 8)"
+    }
+  ]
+}

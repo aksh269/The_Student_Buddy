@@ -4,8 +4,15 @@ url: "https://www.daiict.ac.in/btech-csai"
 category: "Programs_of_Study"
 subcategory: "Undergraduate Programs"
 page_type: "Program Page"
+doc_type: "programme_overview"
+programme: "ALL"
+level: "UG"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 [Application Process](https://www.daiict.ac.in/admissions#tab-1) DAU's **B.Tech. in Computer Science and Artificial Intelligence (CSAI)** is a four-year undergraduate program designed for students who want strong foundations in Computer Science together with modern Artificial Intelligence. Computing systems now drive innovation across technological sectors, and AI increasingly enables pattern discovery, prediction, and decision-making across domains such as vision, speech, natural language processing, robotics, healthcare, business, and finance.

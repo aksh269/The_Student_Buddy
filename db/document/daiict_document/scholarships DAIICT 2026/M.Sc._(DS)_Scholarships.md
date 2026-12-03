@@ -1,3 +1,14 @@
+---
+doc_type: "scholarship"
+programme: "M.Sc. DS"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 # M.Sc. (DS) Scholarships
 
 Source: https://www.daiict.ac.in/index.ph%70/da-iict-scholarships-msc-data-science-students

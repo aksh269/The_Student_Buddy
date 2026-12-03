@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 |**Course Title**|Discrete Mathematics|
 |---|---|
 |Course Code|SC205<br>Credit Structure<br>3-1-0-4 (L-T-P-C)|

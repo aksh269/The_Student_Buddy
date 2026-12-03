@@ -2,9 +2,15 @@
 title: "Abhishek Jindal"
 url: "https://www.daiict.ac.in/faculty/abhishek-jindal"
 category: "Faculty"
-
+doc_type: "faculty_directory"
+programme: "M.Tech ICT; PhD"
+level: "PG; PhD"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 Profile of Abhishek Jindal

@@ -1,3 +1,14 @@
+---
+doc_type: "admissions"
+programme: "M.Sc. IT; M.Sc. DS; M.Sc. AA; M.Tech ICT; PhD"
+level: "PG; PhD"
+admission_category: "All India"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 # MTech_ICT - All_India_Category
 
 PG Programs

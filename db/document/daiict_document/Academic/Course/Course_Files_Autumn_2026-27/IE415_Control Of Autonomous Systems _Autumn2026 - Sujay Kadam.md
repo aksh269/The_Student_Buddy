@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 |Course Title|**Control of Autonomous Systems**|
 |---|---|
 |Course Code|**IE415**<br>Credit Structure<br>3-0-2-4 (L-T-P-C)|

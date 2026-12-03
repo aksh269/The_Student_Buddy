@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Sc. DS"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 |**Course Title**|**Discrete Mathem**|**atics**|
 |---|---|---|
 |Course Code|SC612|Credit Structure<br>3-1-0-4|

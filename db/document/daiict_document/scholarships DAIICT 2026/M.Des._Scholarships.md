@@ -1,3 +1,14 @@
+---
+doc_type: "scholarship"
+programme: "M.Des CD; M.Des IUxD"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 # M.Des. Scholarships
 
 Source: https://www.daiict.ac.in/index.ph%70/mdes-scholarship

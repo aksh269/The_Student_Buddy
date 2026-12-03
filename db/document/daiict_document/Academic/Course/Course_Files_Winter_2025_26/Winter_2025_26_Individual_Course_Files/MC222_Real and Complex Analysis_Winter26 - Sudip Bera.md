@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech MnC"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 # **REAL AND COMPLEX ANALYSIS (3-1-0-4)** 
 
 COURSE CODE-MC222 

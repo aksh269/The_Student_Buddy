@@ -1,3 +1,14 @@
+---
+doc_type: "notice"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2021"
+effective_from: "2021"
+canonical: "true"
+supersedes: ""
+---
+
 # Charges for extra copy of documents_2021
 
 Source: `Z:/minor project/daiict_documents raw/Announcement/Charges for extra copy of documents_2021.pdf`

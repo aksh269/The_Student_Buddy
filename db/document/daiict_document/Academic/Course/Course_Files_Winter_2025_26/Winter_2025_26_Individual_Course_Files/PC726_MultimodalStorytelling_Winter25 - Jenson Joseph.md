@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2025-26"
+effective_from: "2025-26"
+canonical: "true"
+supersedes: ""
+---
+
 **Course Course Name Instructor: Dr. Jenson Joseph Code** <mark>PC724 Multi-Modal Storytelling Winter 2025-26</mark> 
 
 # _Course Outline:_ 

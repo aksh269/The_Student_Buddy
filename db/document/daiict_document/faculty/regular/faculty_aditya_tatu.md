@@ -2,9 +2,15 @@
 title: "Aditya Tatu"
 url: "https://www.daiict.ac.in/faculty/aditya-tatu"
 category: "Faculty"
-
+doc_type: "faculty_directory"
+programme: "PhD"
+level: "PhD"
+admission_category: "ALL"
+academic_year: "2019"
+effective_from: "2019"
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 Profile of Aditya Tatu

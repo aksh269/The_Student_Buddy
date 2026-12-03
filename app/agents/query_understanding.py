@@ -11,7 +11,7 @@ _PRONOUN_PATTERN = re.compile(
     r"\b(it|its|this|that|these|those|they|them|their|theirs|he|him|his|she|her|hers|"
     r"one|same|here|there|above|such|"
     r"the\s+(?:program|course|subject|fest|club|event|committee|fee|eligibility|"
-    r"fellowship|company|professor|prof|dean|director|policy|role))\b",
+    r"fellowship|company|professor|prof|dean|director|policy|role)(?!\s+of\b))\b",
     re.IGNORECASE,
 )
 
@@ -47,20 +47,16 @@ def expand_domain_acronyms(query: str) -> str:
     """Expand institutional abbreviations and disambiguate institute leadership roles for retrieval."""
     if not query:
         return query
-    additions: List[str] = []
-    q_lower = query.lower()
-    for pat, expansion in _ACRONYM_EXPANSIONS:
-        if pat.search(query) and expansion.lower() not in q_lower:
-            additions.append(expansion)
+    from app.services.normalization import normalize_query_aliases
+
+    normalized = normalize_query_aliases(query)
     if (
         re.search(r"\bdirector\b", query, re.IGNORECASE)
         and not _DIRECTOR_EXCLUSION_RE.search(query)
         and not _INSTITUTION_HINT_RE.search(query)
     ):
-        additions.append("Director of the college DA-IICT DAU")
-    if not additions:
-        return query
-    return f"{query} ({' '.join(additions)})"
+        return f"{normalized} (Director General DA-IICT DAU)"
+    return normalized
 
 
 def rewrite_with_history(query: str, chat_history: List[Dict[str, str]]) -> str:
@@ -257,8 +253,7 @@ _AGGREGATION_INTENT_RE = re.compile(
     r"in\s+detail|detailed|elaborate)\b",
     re.IGNORECASE,
 )
-_ADMISSION_WAYS_RE = re.compile(r"\b(?:admission|admit|apply|ways?\s+.*admission|get\s+admission)\b", re.IGNORECASE)
-_VARIANT_PROMPT_VERSION = "v1"
+_VARIANT_PROMPT_VERSION = "v2"
 _VARIANT_CACHE: Dict[Tuple[str, str], List[str]] = {}
 
 
@@ -315,13 +310,10 @@ def generate_query_variants(query: str, max_variants: int = 4, use_llm: bool = T
     for sq in sub_queries:
         _add(expand_domain_acronyms(sq))
 
-    # Variant 3: Admission-route / domain HyDE-lite deterministic anchor when relevant
-    if _ADMISSION_WAYS_RE.search(q):
-        _add(f"{expanded} All India Category JEE Main Gujarat ACPC NRI Foreign DAFS eligibility selection criteria")
-    else:
-        _add(_keyword_variant(expanded))
+    # Variant 3: Clean keyword-only BM25 query (no static admission boilerplate)
+    _add(_keyword_variant(expanded))
 
-    # Variant 4: Optional LLM HyDE-lite paraphrase only for complex queries still < max_variants
+    # Variant 4: Optional LLM entity-preserving expansion only for complex queries still < max_variants
     if use_llm and len(variants) < max_variants and (word_count >= 11 or is_agg):
         try:
             from app.services.rag_service import (

@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech MnC"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2025-2026"
+effective_from: "2025-2026"
+canonical: "true"
+supersedes: ""
+---
+
 
 
 # **<u>MC321/IE406—Machine Learning (3-0-2-4)</u>** 

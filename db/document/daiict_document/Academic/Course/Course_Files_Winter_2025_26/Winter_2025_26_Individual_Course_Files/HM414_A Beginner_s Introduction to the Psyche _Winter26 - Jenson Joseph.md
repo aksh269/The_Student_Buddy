@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2025-26"
+effective_from: "2025-26"
+canonical: "true"
+supersedes: ""
+---
+
 HM414 (Open Elective, Winter 2025-26) **A Beginner’s Introduction to the Psyche** 
 
 Instructor: Dr. Jenson Joseph 

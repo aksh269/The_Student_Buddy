@@ -83,7 +83,7 @@ class Orchestrator:
         self,
         query: str,
         top_k: int = DEFAULT_TOP_K,
-        rerank: bool = False,
+        rerank: bool = True,
         collection_name: str = "documents_collection",
         session_id: str = "",
     ) -> Dict[str, Any]:
@@ -121,7 +121,7 @@ class Orchestrator:
         self,
         query: str,
         top_k: int = DEFAULT_TOP_K,
-        rerank: bool = False,
+        rerank: bool = True,
         collection_name: str = "documents_collection",
         session_id: str = "",
     ) -> Iterator[Dict[str, Any]]:

@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "M.Des CD"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2025-26"
+effective_from: "2025-26"
+canonical: "true"
+supersedes: ""
+---
+
 **==> picture [139 x 73] intentionally omitted <==**
 
 ## **Academic Requirements for the MDes Program in Communication Design MDes (CD)** 

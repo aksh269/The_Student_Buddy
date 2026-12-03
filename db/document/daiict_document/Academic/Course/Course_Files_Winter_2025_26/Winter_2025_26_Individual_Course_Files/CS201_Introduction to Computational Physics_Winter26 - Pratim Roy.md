@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech Honours"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 # Introduction to Computational Physics (CS201) 
 
 December 4, 2025 

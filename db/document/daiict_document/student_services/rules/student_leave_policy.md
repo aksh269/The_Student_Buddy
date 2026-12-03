@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2021-22"
+effective_from: "2021-22"
+canonical: "true"
+supersedes: ""
+---
+
 ﻿---
 title: "Student Leave Policy"
 url: "https://daiict.ac.in/sites/default/files/other-files/Student_Leave_Policy_wef_AY2021-22.pdf"

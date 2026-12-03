@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 |1. Course Title|**Management Skills for Professional Excellence**|
 |---|---|
 |2. Credit Structure|Lecture hours per week: 3<br>Tutorial hours per week: 0<br>Practical hours per week: 0<br>Total Credits: 3|

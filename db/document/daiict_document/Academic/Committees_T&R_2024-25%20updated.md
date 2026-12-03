@@ -1,3 +1,14 @@
+---
+doc_type: "general"
+programme: "B.Tech MnC; B.Tech EVD; M.Sc. IT; M.Sc. DS; M.Sc. AA; M.Tech ICT; PhD"
+level: "UG; PG; PhD"
+admission_category: "ALL"
+academic_year: "2024-25"
+effective_from: "2024-25"
+canonical: "true"
+supersedes: ""
+---
+
 # Committees_T&R_2024-25%20updated
 
 Source: `Z:/minor project/daiict_documents raw/Academic/Committees_T&R_2024-25%20updated.pdf`

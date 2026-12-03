@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 **IT443 Resampling Techniques and Bayesian Computation (Winter ’2026)** 
 
 **Instructor:** Subhasish Basak, 3206, Faculty Block 3 

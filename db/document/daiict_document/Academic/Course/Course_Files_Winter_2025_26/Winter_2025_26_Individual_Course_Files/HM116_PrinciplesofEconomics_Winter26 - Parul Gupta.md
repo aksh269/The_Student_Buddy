@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 # **HM116: Principles of Economics (Winter 2026)** 
 
 **Instructors** : Parul Gupta (Room 1402, FB-4), Cyril Jos (Room 4206, FB-4) 

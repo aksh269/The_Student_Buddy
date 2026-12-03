@@ -2,9 +2,15 @@
 title: "Adjunct Faculty"
 url: "https://www.daiict.ac.in/adjunct-faculty"
 category: "Faculty"
-
+doc_type: "faculty_directory"
+programme: "PhD"
+level: "PhD"
+admission_category: "ALL"
+academic_year: "2023"
+effective_from: "2023"
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 * [Faculty](https://www.daiict.ac.in/faculty)

@@ -2,9 +2,15 @@
 title: "Placement Cell"
 url: "https://www.daiict.ac.in/placements"
 category: "Placements"
-
+doc_type: "placements"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "false"
+supersedes: ""
 ---
-
 # Overview
 
 **[Why Recruit at DAU?](https://www.daiict.ac.in/placements#why-recruit)** | **[Team](https://www.daiict.ac.in/placements#place-cell)** | **[Placement Events](https://www.daiict.ac.in/placements#events)** | **[Placement and Internship Affairs Action Committee](https://www.daiict.ac.in/placements#piaac)** | **[Student Placement Cell](https://www.daiict.ac.in/placements#spc-team)** | **[Placement Statistics](https://www.daiict.ac.in/placements#placement-stat)** | **[Audit Reports as per Indian Placement Reporting Standards](https://www.daiict.ac.in/placements#placement-audit)** | **[Placement Brochure](https://www.daiict.ac.in/placements#placement-bro)** | **[Recruiters](https://www.daiict.ac.in/placements#recruiter-s)** | **[Contact us](https://www.daiict.ac.in/placements#cont-us)**

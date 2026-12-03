@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 # CERTIFICATE OF ACADEMIC ACCOMPLISHMENT ELIGIBILITY AND PROCEDURE who are not  able  to  complete  the  degree  requirements
 
 Source: `Z:/minor project/daiict_documents raw/Academic Rules-Guidelines/CERTIFICATE OF ACADEMIC ACCOMPLISHMENT ELIGIBILITY AND PROCEDURE who are not  able  to  complete  the  degree  requirements.pdf`

@@ -4,8 +4,15 @@ url: "https://www.daiict.ac.in/btech-evd"
 category: "Programs_of_Study"
 subcategory: "Undergraduate Programs"
 page_type: "Program Page"
+doc_type: "programme_overview"
+programme: "B.Tech EVD"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 [Application Process](https://www.daiict.ac.in/admissions#tab-1) DA-IICT launched the unique four-year B. Tech in Electronics and VLSI Design (EVD) from the Academic Year 2023-24 with an objective to create industry ready undergraduate manpower for VLSI industry. The main objective of the BTech (EVD) program is to equip students with necessary core competency to succeed long-term in engineering/ entrepreneurship careers and preparing them for higher studies and research as career options. The curriculum offers a strong foundation in the first two years and then provides the student opportunity to specialise in VLSI System Design and Electronics System Design that trains them both the technical and entrepreneurial skills needed to become a leader in this industry.

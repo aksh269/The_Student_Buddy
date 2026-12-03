@@ -7,8 +7,15 @@ scraped_date: "2026-05-31"
 team: "Team E"
 source_type: PDF
 pdf_name: "Admissions / Ph.D. Admissions/ Visvesvaraya Ph.D. Scheme/ Selection Process / No objection Certificate"
+doc_type: "general"
+programme: "PhD"
+level: "PhD"
+admission_category: "ALL"
+academic_year: "2026-05"
+effective_from: "2026-05"
+canonical: "true"
+supersedes: ""
 ---
-
 # Admissions / Ph.D. Admissions/ Visvesvaraya Ph.D. Scheme/ Selection Process / No objection Certificate
 
 ## Overview

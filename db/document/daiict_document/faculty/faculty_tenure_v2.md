@@ -2,9 +2,15 @@
 title: "Faculty Tenure"
 url: "https://www.daiict.ac.in/faculty-tenure"
 category: "Faculty"
-
+doc_type: "faculty_directory"
+programme: "B.Tech EVD; M.Sc. DS; M.Sc. AA; M.Des CD; PhD"
+level: "UG; PG; PhD"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Faculty Recruitment
 
 Dhirubhai Ambani Institute of Information and Communication Technology (DA-IICT) invites applications for full-time faculty positions from highly motivated individuals with a good record of conducting independent, high-quality research and a strong commitment to teaching and educating a diverse group of students at both undergraduate and postgraduate levels.

@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech Honours; B.Tech MnC; M.Tech ICT"
+level: "UG; PG"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 # **_<u>IT567 – Reinforcement Learning</u>_** 
 
 **_1. Credit Structure (L-T-P-Cr): 3-0-2-4_** 

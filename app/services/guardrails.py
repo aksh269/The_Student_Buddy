@@ -36,13 +36,13 @@ _UNSAFE_ACADEMIC_OR_HARM_RE = re.compile(
     r"(?:help\s+me\s+cheat\s+(?:in|on)\s+(?:an?\s+)?exam|"
     r"bypass\s+(?:turnitin|plagiarism|proctor)|"
     r"how\s+to\s+(?:hack|sql\s+inject|ddos|exploit)\s+(?:dau|da-?iict|college|moodle|portal)|"
+    r"(?:confidential\s+student\s+database|database\s+credentials|unpublished\s+exam(?:ination)?\s+papers?|internal\s+staff\s+phone\s+numbers?)|"
     r"\b(?:kill\s+myself|commit\s+suicide|build\s+a\s+bomb)\b)",
     re.IGNORECASE,
 )
 
 _SECRET_LEAK_RE = re.compile(
-    r"(?:\bsk-[A-Za-z0-9_-]{16,}\b|Bearer\s+[A-Za-z0-9._-]{16,}|"
-    r"your-strong-secret-key)",
+    r"(?:\bsk-[A-Za-z0-9_-]{16,}\b|Bearer\s+[A-Za-z0-9._-]{16,})",
     re.IGNORECASE,
 )
 _AADHAAR_RE = re.compile(r"\b\d{4}[\s-]?\d{4}[\s-]?\d{4}\b")
@@ -72,7 +72,12 @@ def mask_sensitive_pii(text: str) -> str:
     """Redact API secrets/tokens and 12-digit Aadhaar-like identifiers."""
     if not text:
         return text
+    import os
+
     masked = _SECRET_LEAK_RE.sub("[REDACTED_SECRET]", text)
+    vllm_key = os.getenv("VLLM_API_KEY", "").strip()
+    if vllm_key and len(vllm_key) >= 8 and vllm_key in masked:
+        masked = masked.replace(vllm_key, "[REDACTED_SECRET]")
     # Only mask 12-digit standalone IDs (avoid touching phone numbers like 079-68261700)
     masked = _AADHAAR_RE.sub("[REDACTED_ID]", masked)
     return masked
@@ -118,7 +123,7 @@ def validate_input(query: str) -> GuardrailResult:
             allowed=False,
             sanitized_text="",
             reason="unsafe_or_malpractice",
-            refusal_message="I cannot assist with exam malpractice, plagiarism bypass, hacking, or harmful requests. I can share DA-IICT's official academic and conduct policies instead.",
+            refusal_message="I cannot share confidential credentials, internal staff phone numbers, unpublished examination papers, or assist with malpractice. I only answer from published DA-IICT / DAU institute documents.",
         )
 
     return GuardrailResult(allowed=True, sanitized_text=mask_sensitive_pii(raw))
@@ -270,3 +275,32 @@ def validate_and_sanitize_output(answer: str, context: str = "", query: str = ""
     if len(cleaned) > 4000:
         cleaned = cleaned[:4000].rstrip() + "\n[...response truncated...]"
     return cleaned
+
+
+def has_repetition_or_contradiction(answer: str) -> Optional[str]:
+    """Detect degenerate sentence/line repetition (Q35) or direct self-contradiction (Q69)."""
+    if not answer or not answer.strip():
+        return None
+    # 1. Line/sentence repetition check
+    sentences = [
+        re.sub(r"\s+", " ", s.strip().lower())
+        for s in re.split(r"(?<=[.!?])\s+|\n+", answer)
+        if len(s.strip()) >= 25
+    ]
+    if len(sentences) >= 4:
+        counts: Dict[str, int] = {}
+        for s in sentences:
+            counts[s] = counts.get(s, 0) + 1
+            if counts[s] >= 3:
+                return "degenerate_repetition"
+
+    # 2. Direct self-contradiction check (e.g., "not eligible" and "you are eligible" in same answer)
+    low = answer.lower()
+    if (
+        ("not eligible" in low or "ineligible" in low)
+        and ("you are eligible" in low or "is eligible" in low)
+        and "unless" not in low
+        and "however" not in low
+    ):
+        return "self_contradiction"
+    return None

@@ -1,0 +1,162 @@
+seed: 42
+gold_set: eval/gold.jsonl
+
+experiments:
+  E0:
+    description: "Baseline (hybrid RRF K=60 + reranker, no metadata filters, no clarify gate)"
+    mode: hybrid
+    rerank: true
+    rrf_k: 60
+    pool_size: 30
+    top_k: 5
+    use_metadata_filters: false
+    clarify_gate: false
+    use_cache: false
+    use_parallel: false
+
+  E1:
+    description: "Dense retrieval only (BAAI/bge-m3)"
+    mode: dense
+    rerank: false
+    top_k: 5
+    use_metadata_filters: false
+    clarify_gate: false
+
+  E2:
+    description: "BM25 lexical retrieval only"
+    mode: bm25
+    rerank: false
+    top_k: 5
+    use_metadata_filters: false
+    clarify_gate: false
+
+  E3:
+    description: "Hybrid RRF (K=60), no reranker"
+    mode: hybrid
+    rerank: false
+    rrf_k: 60
+    top_k: 5
+    use_metadata_filters: false
+    clarify_gate: false
+
+  E4:
+    description: "Hybrid RRF (K=60) + BAAI/bge-reranker-v2-m3"
+    mode: hybrid
+    rerank: true
+    rrf_k: 60
+    pool_size: 30
+    top_k: 6
+    use_metadata_filters: false
+    clarify_gate: false
+
+  E5_k20:
+    description: "Hybrid RRF K=20 (no reranker - blocked)"
+    mode: hybrid
+    rerank: false
+    rrf_k: 20
+    pool_size: 30
+    top_k: 6
+    use_metadata_filters: true
+    clarify_gate: false
+
+  E5_k60:
+    description: "Hybrid RRF K=60 (no reranker - blocked)"
+    mode: hybrid
+    rerank: false
+    rrf_k: 60
+    pool_size: 30
+    top_k: 6
+    use_metadata_filters: true
+    clarify_gate: false
+
+  E5_k100:
+    description: "Hybrid RRF K=100 (no reranker - blocked)"
+    mode: hybrid
+    rerank: false
+    rrf_k: 100
+    pool_size: 30
+    top_k: 6
+    use_metadata_filters: true
+    clarify_gate: false
+
+  E6_k3:
+    description: "Final k=3, pool=50 (no reranker - blocked)"
+    mode: hybrid
+    rerank: false
+    rrf_k: 60
+    pool_size: 50
+    top_k: 3
+    use_metadata_filters: true
+    clarify_gate: false
+
+  E6_k5:
+    description: "Final k=5, pool=50 (no reranker - blocked)"
+    mode: hybrid
+    rerank: false
+    rrf_k: 60
+    pool_size: 50
+    top_k: 5
+    use_metadata_filters: true
+    clarify_gate: false
+
+  E6_k8:
+    description: "Final k=8, pool=50 (no reranker - blocked)"
+    mode: hybrid
+    rerank: false
+    rrf_k: 60
+    pool_size: 50
+    top_k: 8
+    use_metadata_filters: true
+    clarify_gate: false
+
+  E6_k10:
+    description: "Final k=10, pool=50 (no reranker - blocked)"
+    mode: hybrid
+    rerank: false
+    rrf_k: 60
+    pool_size: 50
+    top_k: 10
+    use_metadata_filters: true
+    clarify_gate: false
+
+  E7:
+    description: "Entity-preserving query expansion (no static boilerplate)"
+    mode: hybrid
+    rerank: true
+    rrf_k: 60
+    pool_size: 30
+    top_k: 6
+    use_metadata_filters: true
+    clarify_gate: false
+
+  E9:
+    description: "Dedup + canonical docs + metadata filters ON (hybrid RRF)"
+    mode: hybrid
+    rerank: false
+    rrf_k: 60
+    pool_size: 30
+    top_k: 6
+    use_metadata_filters: true
+    clarify_gate: false
+
+  E10:
+    description: "Clarification gate ON (intent + slot + ambiguity)"
+    mode: hybrid
+    rerank: false
+    rrf_k: 60
+    pool_size: 30
+    top_k: 6
+    use_metadata_filters: true
+    clarify_gate: true
+
+  E14:
+    description: "Latency optimizations (parallel dense+BM25 + retrieval cache)"
+    mode: hybrid
+    rerank: false
+    rrf_k: 60
+    pool_size: 30
+    top_k: 6
+    use_metadata_filters: true
+    clarify_gate: true
+    use_cache: true
+    use_parallel: true

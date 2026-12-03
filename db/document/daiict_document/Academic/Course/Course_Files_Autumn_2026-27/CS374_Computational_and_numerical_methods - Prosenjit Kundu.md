@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 |**Course Title**|**Computational an**<br>|**d Numerical Methods**|
 |---|---|---|
 |Course Code|CS 374|Credit Structure<br>3-0-3-4.5 (L-T-P-C)|

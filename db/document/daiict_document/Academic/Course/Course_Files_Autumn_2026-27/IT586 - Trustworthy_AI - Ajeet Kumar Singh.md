@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 # **Trustworthy AI - Theory and Practice** 
 
 # **Foundations of AI Risk, NIST Risk Framework, EU AI Act snapshot** 

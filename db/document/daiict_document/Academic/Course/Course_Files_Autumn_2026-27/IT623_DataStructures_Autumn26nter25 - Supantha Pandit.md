@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Sc. IT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 # **IT623: Data Structures Academic Yesr 2026-2027 (Autumn)** 
 
 |**Instructor:**|Dr. Supantha Pandit [`supantha`<br>~~`p`~~`andit@dau.ac.in`]|

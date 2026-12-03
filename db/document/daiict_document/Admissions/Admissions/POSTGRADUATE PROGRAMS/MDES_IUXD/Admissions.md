@@ -1,3 +1,14 @@
+---
+doc_type: "admissions"
+programme: "M.Sc. IT; M.Sc. DS; M.Sc. AA; M.Tech ICT; M.Des IUxD"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "false"
+supersedes: ""
+---
+
 # MDES_IUXD
 
 PG Programs

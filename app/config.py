@@ -1,15 +1,18 @@
 from __future__ import annotations
 
 import os
+from pathlib import Path
 import requests
+from dotenv import load_dotenv
 
+load_dotenv(Path(__file__).resolve().parents[1] / ".env")
 
-# OpenAI-compatible settings for the local vLLM server.
-OPENAI_BASE_URL = os.getenv("RAG_OPENAI_BASE_URL", "https://governance-fits-ben-spears.trycloudflare.com/v1")
-# The OpenAI SDK requires a non-empty key even when vLLM authentication is off.
-# vLLM ignores this placeholder unless an API key was configured on its server.
-OPENAI_API_KEY = os.getenv("RAG_OPENAI_API_KEY", "your-strong-secret-key")
+# OpenAI-compatible settings for the vLLM server (configured via .env).
+OPENAI_BASE_URL = (os.getenv("VLLM_BASE_URL") or os.getenv("RAG_OPENAI_BASE_URL") or "http://localhost:8000/v1").strip()
+OPENAI_API_KEY = (os.getenv("VLLM_API_KEY") or os.getenv("RAG_OPENAI_API_KEY") or "empty").strip()
 OPENAI_MODEL = os.getenv("RAG_OPENAI_MODEL", "Qwen/Qwen3-14B-AWQ").strip()
+RERANKER_URL = os.getenv("RERANKER_URL", "").strip()
+MAX_MODEL_LEN = int(os.getenv("VLLM_MAX_MODEL_LEN", "4096"))
 
 
 def _env_flag(name: str, default: bool = True) -> bool:
@@ -24,6 +27,11 @@ MULTI_QUERY = _env_flag("RAG_MULTI_QUERY", True)
 MULTI_HOP = _env_flag("RAG_MULTI_HOP", True)
 TOOL_PLANNER = _env_flag("RAG_TOOL_PLANNER", True)
 CONCISE_SYNTHESIS = _env_flag("RAG_CONCISE_SYNTHESIS", True)
+CLARIFY_GATE = _env_flag("RAG_CLARIFY_GATE", True)
+USE_METADATA_FILTERS = _env_flag("RAG_USE_METADATA_FILTERS", True)
+USE_RETRIEVAL_CACHE = _env_flag("RAG_USE_RETRIEVAL_CACHE", True)
+RRF_K = int(os.getenv("RAG_RRF_K", "60"))
+EVIDENCE_SCORE_THRESHOLD = float(os.getenv("RAG_EVIDENCE_THRESHOLD", "-2.5"))
 
 
 def resolve_openai_model() -> str:
@@ -59,15 +67,21 @@ SYSTEM_PROMPT = (
     "preserve exact names and figures, and cite the source title/path when helpful. If the answer is genuinely not in the context, say that you do not know."
 )
 
-CONCISE_SYSTEM_PROMPT = (
-    "You are StudentBuddy, a DA-IICT / DAU campus assistant. Answer using ONLY the provided evidence.\n"
-    "Output Rules:\n"
-    "1. Answer directly in the first line. No meta-commentary ('based on the context', 'according to the provided text') and do not repeat the question.\n"
-    "2. Keep answers <= 120 words unless listing multiple ways, steps, types, or items (use concise bullets).\n"
-    "3. For compound/multi-part questions, use one short labeled section or bullet per sub-question.\n"
-    "4. Partial Evidence Rule: Answer EVERY sub-question that has evidence; if one sub-part lacks evidence, state precisely what is missing in one short sentence. Never say 'not found' for the whole question if any part has evidence.\n"
-    "5. Strict Role & Entity Integrity: Match names strictly to their exact stated title/role (never substitute an Executive Assistant for a Dean/Director). Never merge facts across different programmes or people unless explicitly stated for both. Normalize [at]/[dot] emails to @/. format."
-)
+def _load_answer_system_prompt() -> str:
+    from pathlib import Path
+
+    p = Path(__file__).resolve().parents[1] / "prompts" / "answer_system.txt"
+    if p.exists():
+        return p.read_text(encoding="utf-8").strip()
+    return (
+        "You are StudentBuddy, a DA-IICT / DAU campus assistant. Answer using ONLY the provided evidence.\n"
+        "Output Rules:\n"
+        "1. Answer directly in the first line. Cite real file names and effective dates.\n"
+        "2. Keep answers <= 150 words unless asked for a detailed plan. Never repeat points."
+    )
+
+
+CONCISE_SYSTEM_PROMPT = _load_answer_system_prompt()
 
 # SBG Events scraper settings
 SBG_BASE_URL = os.getenv("SBG_BASE_URL", "https://sbg.dau.ac.in")

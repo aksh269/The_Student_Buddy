@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 ## **General Guidelines for I year B.Tech Rural Internship Students** 
 
 Come with open minds.  Take the internship seriously to benefit from the internship. 

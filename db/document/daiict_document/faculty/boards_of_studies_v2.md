@@ -2,9 +2,15 @@
 title: "BoardsofStudies"
 url: "https://daiict.ac.in/board-studies"
 category: "faculty"
-
+doc_type: "faculty_directory"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Board Of Studies
 
 ### Chairman

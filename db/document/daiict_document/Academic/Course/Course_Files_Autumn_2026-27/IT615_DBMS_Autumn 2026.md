@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Sc. IT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 # **IT615 Database Management System DBMS (3‐0‐2‐4)** 
 
 **Autumn Semester 2026‐27 (MScIT Semester I Core Course)** 

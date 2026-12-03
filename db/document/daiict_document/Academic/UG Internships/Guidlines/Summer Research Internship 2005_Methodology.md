@@ -1,3 +1,14 @@
+---
+doc_type: "general"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 # Summer Research Internship 2005_Methodology
 
 Source: `Z:/minor project/daiict_documents raw/Academic/UG Internships/Guidlines/Summer Research Internship 2005_Methodology.pdf`

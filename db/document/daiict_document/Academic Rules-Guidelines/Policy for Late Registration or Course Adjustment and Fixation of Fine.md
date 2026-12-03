@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2014"
+effective_from: "2014"
+canonical: "true"
+supersedes: ""
+---
+
 # Policy for Late Registration or Course Adjustment and Fixation of Fine
 
 Source: `Z:/minor project/daiict_documents raw/Academic Rules-Guidelines/Policy for Late Registration or Course Adjustment and Fixation of Fine.pdf`

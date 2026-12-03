@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT; M.Sc. DS"
+level: "UG; PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 **Linear Algebra (Autumn Semester AY 2026-27)** 
 
 Course code: SC223 Instructor: Prof. Abhishek Tilva Program / Semester: B.Tech ICT, 3<sup>rd</sup> Semester Category: Core Credit Structure: 

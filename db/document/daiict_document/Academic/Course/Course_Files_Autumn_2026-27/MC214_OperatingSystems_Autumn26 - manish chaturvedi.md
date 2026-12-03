@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 |**Course Title**|Opera|ting Systems|
 |---|---|---|
 |Course Code|MC21|4<br>Credit Structure<br>3-0-2-4|

@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 # **DAIICT** 
 
 **Course Name:** Approaches to Indian Society **Course Code:** HM106 **Credit:** 3-0-0-3 **Semester:** Winter Semester 2026 **Course Instructors:** Dr Purbasha Das and Dr Ratna Bharati B 

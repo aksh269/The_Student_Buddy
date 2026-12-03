@@ -1,3 +1,14 @@
+---
+doc_type: "student_services"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "false"
+supersedes: ""
+---
+
 ﻿---
 title: "Grievance Redressal Cell (Students and Employees)"
 url: "https://daiict.ac.in/grievance-redressal-cell"

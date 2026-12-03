@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2012"
+effective_from: "2012"
+canonical: "true"
+supersedes: ""
+---
+
 # Student Leave Policy_wef Autumn_2012
 
 Source: `Z:/minor project/daiict_documents raw/Announcement/Student Leave Policy_wef Autumn_2012.pdf`

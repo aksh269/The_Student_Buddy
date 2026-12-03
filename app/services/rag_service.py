@@ -31,13 +31,15 @@ from db.get_connection import get_chroma_client
 
 LOGGER = logging.getLogger(__name__)
 CHROMA_COLLECTION_NAME = "documents_collection"
-DEFAULT_TOP_K = 5
+DEFAULT_TOP_K = int(os.getenv("RAG_DEFAULT_TOP_K", "6"))
 EMBED_MODEL = os.getenv("RAG_EMBED_MODEL", "BAAI/bge-m3")
 RERANKER_MODEL = os.getenv("RAG_RERANKER_MODEL", "BAAI/bge-reranker-v2-m3")
-RETRIEVAL_CANDIDATES = max(20, int(os.getenv("RAG_RETRIEVAL_CANDIDATES", "40")))
-RRF_K = 60
+RETRIEVAL_CANDIDATES = max(20, int(os.getenv("RAG_RETRIEVAL_CANDIDATES", "50")))
+RERANK_POOL_SIZE = max(10, int(os.getenv("RAG_RERANK_POOL_SIZE", "30")))
+RRF_K = int(os.getenv("RAG_RRF_K", "60"))
+EVIDENCE_SCORE_THRESHOLD = float(os.getenv("RAG_EVIDENCE_THRESHOLD", "-2.5"))
 NO_DOCUMENTS_MESSAGE = (
-    "I could not find relevant documents in the vector database."
+    "I could not find relevant documents in the institute knowledge base."
 )
 
 QUERY_EMBEDDER: Any | None = None
@@ -45,6 +47,7 @@ RERANKER: Any | None = None
 _OPENAI_CLIENT: OpenAI | None = None
 _GENERATION_MODEL: str | None = None
 _BM25_CORPUS_CACHE: Dict[Tuple[str, int], Dict[str, Any]] = {}
+_RETRIEVAL_CACHE: Dict[Tuple[Any, ...], Dict[str, Any]] = {}
 
 _BM25_STOPWORDS = frozenset(
     {
@@ -371,20 +374,61 @@ def _lexical_documents(
     ]
 
 
+def _entity_and_canonical_bonus(query: str, doc: Dict[str, Any]) -> float:
+    """Compute a small RRF-scale bonus for matching programme/level/category/year and canonical docs."""
+    from app.services.normalization import extract_query_entities
+
+    entities = extract_query_entities(query)
+    meta = doc.get("metadata") or {}
+    source_path = str(meta.get("source_path") or meta.get("source_file") or "").lower()
+    text_head = (doc.get("text") or "")[:300].lower()
+    combined = f"{source_path} {text_head}"
+
+    bonus = 0.0
+    # Prefer canonical / _v2 docs over _tab / _pdf / legacy duplicates
+    if str(meta.get("canonical", "")).lower() == "false" or "_tab.md" in source_path or "_pdf.md" in source_path:
+        bonus -= 0.004
+    elif "_v2.md" in source_path:
+        bonus += 0.003
+
+    prog = entities.get("programme")
+    if prog:
+        prog_low = prog.lower()
+        if prog_low in combined or all(tok in combined for tok in prog_low.replace(".", "").split()):
+            bonus += 0.008
+    level = entities.get("level")
+    if level and (level.lower() in str(meta.get("level", "")).lower() or level.lower() in source_path):
+        bonus += 0.003
+    cat = entities.get("admission_category")
+    if cat:
+        cat_tok = cat.split("-")[0].lower()
+        if cat_tok in combined:
+            bonus += 0.005
+    yr = entities.get("academic_year")
+    if yr and yr in combined:
+        bonus += 0.004
+    return bonus
+
+
 def _fuse_candidates(
     dense_documents: Sequence[Dict[str, Any]],
     lexical_documents: Sequence[Dict[str, Any]],
+    query: str = "",
 ) -> List[Dict[str, Any]]:
+    rrf_k = max(1, int(getattr(app_config, "RRF_K", RRF_K) if hasattr(app_config, "RRF_K") else RRF_K))
     fused: Dict[str, Dict[str, Any]] = {}
     scores: Counter[str] = Counter()
     for rank, document in enumerate(dense_documents, start=1):
         key = str(document.get("id") or document.get("text", ""))
         fused[key] = document
-        scores[key] += 1 / (RRF_K + rank)
+        scores[key] += 1 / (rrf_k + rank)
     for rank, document in enumerate(lexical_documents, start=1):
         key = str(document.get("id") or document.get("text", ""))
         fused.setdefault(key, document)
-        scores[key] += 1 / (RRF_K + rank)
+        scores[key] += 1 / (rrf_k + rank)
+    if query and getattr(app_config, "USE_METADATA_FILTERS", True):
+        for key, doc in fused.items():
+            scores[key] += _entity_and_canonical_bonus(query, doc)
     return [
         fused[key]
         for key, _ in scores.most_common(RETRIEVAL_CANDIDATES)
@@ -397,9 +441,16 @@ def _retrieve_documents(
     collection_name: str = CHROMA_COLLECTION_NAME,
 ) -> List[Dict[str, Any]]:
     candidate_count = max(RETRIEVAL_CANDIDATES, top_k * 8)
-    dense_documents = _dense_documents(query, candidate_count, collection_name)
-    lexical_documents = _lexical_documents(query, collection_name)
-    return _fuse_candidates(dense_documents, lexical_documents)
+    try:
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            f_dense = pool.submit(_dense_documents, query, candidate_count, collection_name)
+            f_lex = pool.submit(_lexical_documents, query, collection_name)
+            dense_documents = f_dense.result()
+            lexical_documents = f_lex.result()
+    except Exception:
+        dense_documents = _dense_documents(query, candidate_count, collection_name)
+        lexical_documents = _lexical_documents(query, collection_name)
+    return _fuse_candidates(dense_documents, lexical_documents, query=query)
 
 
 def _get_reranker() -> CrossEncoder:
@@ -415,16 +466,46 @@ def _get_reranker() -> CrossEncoder:
 def _rerank_documents(
     query: str, documents: List[Dict[str, Any]]
 ) -> Tuple[List[Dict[str, Any]], bool]:
-    """Apply query/document interaction scoring to the fused candidate pool."""
+    """Apply query/document interaction scoring via remote RERANKER_URL or local CrossEncoder."""
     if not documents:
         return documents, False
+
+    remote_url = str(getattr(app_config, "RERANKER_URL", "") or os.getenv("RERANKER_URL", "")).strip()
+    if remote_url:
+        try:
+            import requests as _req
+
+            resp = _req.post(
+                f"{remote_url.rstrip('/')}/rerank",
+                json={"query": query, "passages": [d.get("text", "") for d in documents]},
+                timeout=15,
+            )
+            resp.raise_for_status()
+            scores = np.asarray(resp.json()["scores"], dtype=float)
+            if len(scores) == len(documents):
+                LOGGER.info("Reranked %d passages via remote RERANKER_URL.", len(documents))
+                ranked_indices = np.argsort(-scores)
+                reranked: List[Dict[str, Any]] = []
+                for index in ranked_indices:
+                    doc = dict(documents[index])
+                    doc["rerank_score"] = float(scores[index])
+                    reranked.append(doc)
+                return reranked, True
+        except Exception as exc:
+            LOGGER.warning("Remote reranker unavailable (%s); falling back to local CrossEncoder.", exc)
 
     try:
         reranker = _get_reranker()
         pairs = [(query, document.get("text", "")) for document in documents]
         scores = np.asarray(reranker.predict(pairs), dtype=float)
+        LOGGER.info("Reranked %d passages via local CrossEncoder %s.", len(documents), RERANKER_MODEL)
         ranked_indices = np.argsort(-scores)
-        return [documents[index] for index in ranked_indices], True
+        reranked = []
+        for index in ranked_indices:
+            doc = dict(documents[index])
+            doc["rerank_score"] = float(scores[index])
+            reranked.append(doc)
+        return reranked, True
     except Exception as exc:  # pragma: no cover
         LOGGER.warning(
             "Cross-Encoder reranker %s unavailable; using fused retrieval order: %s",
@@ -536,16 +617,16 @@ def _format_context(documents: List[Dict[str, Any]], max_chars: int = 12800) -> 
             or document.get("id")
         )
         source_path = metadata.get("source_path")
-        chunk_index = metadata.get("chunk_index")
+        effective_date = metadata.get("effective_from") or metadata.get("academic_year") or ""
         section = metadata.get("section")
 
-        header = f"Source {index}: {source_title}"
-        if source_path and source_path != source_title:
-            header += f" | path={source_path}"
-        if chunk_index is not None:
-            header += f" (chunk {chunk_index})"
+        doc_label = source_path or source_title
+        header = f"[Document: {doc_label}"
+        if effective_date:
+            header += f" | Effective: {effective_date}"
         if section and section != source_title:
-            header += f" [{section}]"
+            header += f" | Section: {section}"
+        header += "]"
 
         body = (document.get("text") or "").strip()
         if not body:
@@ -668,23 +749,30 @@ def _prepare_state(
     collection_name: str = CHROMA_COLLECTION_NAME,
     max_per_source: int = 2,
 ) -> Dict[str, Any]:
-    # Retrieve broad candidates first, diversify per source, then optionally rerank.
+    cache_key = (query, top_k, rerank, collection_name, max_per_source)
+    if getattr(app_config, "USE_RETRIEVAL_CACHE", True) and cache_key in _RETRIEVAL_CACHE:
+        return dict(_RETRIEVAL_CACHE[cache_key])
+
+    # Retrieve broad candidates first (50 dense + 50 BM25), dedupe before reranking, then rerank top 30.
     raw_candidates = _retrieve_documents(
         query=query,
         top_k=top_k,
         collection_name=collection_name,
     )
     raw_candidates = _dedupe_near_duplicates(raw_candidates)
-    candidate_limit = max(top_k, 16) if rerank else top_k
+    candidate_limit = max(top_k, RERANK_POOL_SIZE) if rerank else top_k
     retrieved_documents = _diversify_documents(
         raw_candidates, limit=candidate_limit, max_per_source=max_per_source
     )
 
     rerank_applied = False
+    best_rerank_score = None
     if rerank:
         retrieved_documents, rerank_applied = _rerank_documents(
-            query, retrieved_documents
+            query, retrieved_documents[:RERANK_POOL_SIZE]
         )
+        if rerank_applied and retrieved_documents:
+            best_rerank_score = retrieved_documents[0].get("rerank_score")
 
     retrieved_documents = retrieved_documents[:top_k]
     retrieved_documents = _inject_authority_docs(
@@ -709,12 +797,17 @@ def _prepare_state(
         "retrieved_documents": retrieved_documents,
         "context": context,
         "rerank_applied": rerank_applied,
+        "best_rerank_score": best_rerank_score,
         "collection_name": collection_name,
         "top_k": top_k,
     }
 
     if not retrieved_documents:
         state["answer"] = NO_DOCUMENTS_MESSAGE
+    elif getattr(app_config, "USE_RETRIEVAL_CACHE", True):
+        if len(_RETRIEVAL_CACHE) > 256:
+            _RETRIEVAL_CACHE.clear()
+        _RETRIEVAL_CACHE[cache_key] = dict(state)
 
     return state
 
@@ -786,8 +879,11 @@ def _retrieve_multi_query(
     pooled = _diversify_documents(deduped, limit=max(pool_size, top_k), max_per_source=max_per_source)
 
     rerank_applied = False
+    best_rerank_score = None
     if rerank and pooled:
-        pooled, rerank_applied = _rerank_documents(original_query, pooled[:pool_size])
+        pooled, rerank_applied = _rerank_documents(original_query, pooled[:RERANK_POOL_SIZE])
+        if rerank_applied and pooled:
+            best_rerank_score = pooled[0].get("rerank_score")
 
     retrieved_documents = pooled[:top_k]
     retrieved_documents = _inject_authority_docs(
@@ -813,6 +909,7 @@ def _retrieve_multi_query(
         "retrieved_documents": retrieved_documents,
         "context": context,
         "rerank_applied": rerank_applied,
+        "best_rerank_score": best_rerank_score,
         "collection_name": collection_name,
         "top_k": top_k,
     }
@@ -928,6 +1025,7 @@ def _prepare_state_multi(
         "retrieved_documents": retrieved_documents,
         "context": context,
         "rerank_applied": rerank_applied,
+        "best_rerank_score": best_rerank_score,
         "collection_name": collection_name,
         "top_k": top_k,
     }
@@ -983,8 +1081,88 @@ def post_check_answer(answer: str, context: str) -> str:
     return cleaned or answer
 
 
+_TOKENIZER: Any | None = None
+
+
+def _get_tokenizer() -> Any | None:
+    global _TOKENIZER
+    if _TOKENIZER is not None:
+        return _TOKENIZER
+    try:
+        from transformers import AutoTokenizer
+
+        for candidate in ("Qwen/Qwen3-14B-AWQ", "Qwen/Qwen2.5-0.5B-Instruct"):
+            try:
+                _TOKENIZER = AutoTokenizer.from_pretrained(candidate, local_files_only=True)
+                return _TOKENIZER
+            except Exception:
+                continue
+    except Exception:
+        pass
+    _TOKENIZER = False
+    return None
+
+
+def count_tokens(text: str) -> int:
+    if not text:
+        return 0
+    tok = _get_tokenizer()
+    if tok:
+        try:
+            return len(tok.encode(text))
+        except Exception:
+            pass
+    return max(1, (len(text) + 2) // 3)
+
+
+def fit_messages_to_token_budget(
+    messages: List[Dict[str, str]],
+    max_output_tokens: int = 380,
+    max_model_len: int | None = None,
+) -> List[Dict[str, str]]:
+    """
+    Ensure total input tokens + max_output_tokens + chat template overhead fit within max_model_len (4096).
+    Drops oldest chat_history turns first, then drops lowest-ranked context blocks ('---').
+    """
+    limit = (max_model_len or int(getattr(app_config, "MAX_MODEL_LEN", 4096))) - max_output_tokens - 160
+    limit = max(512, limit)
+
+    def _msg_tokens(msgs: List[Dict[str, str]]) -> int:
+        return sum(count_tokens(m.get("content", "")) + 8 for m in msgs)
+
+    out = [dict(m) for m in messages]
+    # 1. Drop oldest history turns (keep index 0 system and index -1 current user)
+    while len(out) > 2 and _msg_tokens(out) > limit:
+        out.pop(1)
+
+    if _msg_tokens(out) <= limit:
+        return out
+
+    # 2. Drop lowest-ranked context blocks from the final user message
+    user_msg = out[-1]["content"]
+    if "\n\n---\n\n" in user_msg:
+        blocks = user_msg.split("\n\n---\n\n")
+        while len(blocks) > 1 and _msg_tokens(out[:-1] + [{"role": "user", "content": "\n\n---\n\n".join(blocks)}]) > limit:
+            # Drop second-to-last block first to preserve tail/question if embedded
+            drop_idx = len(blocks) - 2 if len(blocks) > 2 else len(blocks) - 1
+            blocks.pop(drop_idx)
+        out[-1]["content"] = "\n\n---\n\n".join(blocks)
+
+    # 3. Hard character trim on user message if still over budget
+    while _msg_tokens(out) > limit and len(out[-1]["content"]) > 400:
+        cur = out[-1]["content"]
+        out[-1]["content"] = cur[: max(400, int(len(cur) * 0.8))]
+    return out
+
+
+_FRIENDLY_LLM_ERROR = (
+    "The StudentBuddy language model is temporarily slow or unreachable. "
+    "Please try again in a few moments."
+)
+
+
 def _generate_answer(query: str, context: str, chat_history: List[Dict[str, str]] = None) -> str:
-    # Ask the local model for the final response using the retrieved context.
+    # Ask the model for the final response using the retrieved context within token budget.
     client = _get_openai_client()
     chat_history = chat_history or []
     use_concise = bool(getattr(app_config, "CONCISE_SYNTHESIS", False))
@@ -998,12 +1176,51 @@ def _generate_answer(query: str, context: str, chat_history: List[Dict[str, str]
     if use_concise and re.search(r"\b(in\s+detail|detailed|elaborate|full\s+policy)\b", query or "", re.IGNORECASE):
         user_content += "\nNote: The user explicitly asked for full details — provide a comprehensive, structured breakdown covering all clauses, roles, and rules in the evidence without cutting off at 120 words."
     messages.append({"role": "user", "content": user_content})
+    messages = fit_messages_to_token_budget(messages, max_output_tokens=380)
     model = _get_generation_model()
-    response = client.chat.completions.create(**_completion_kwargs(model, messages, stream=False))
-    from app.services.guardrails import validate_and_sanitize_output
+    comp_kwargs = _completion_kwargs(model, messages, stream=False)
+    comp_kwargs.setdefault("max_tokens", 380)
+    comp_kwargs.setdefault("timeout", 45)
+    try:
+        try:
+            response = client.chat.completions.create(
+                **comp_kwargs,
+                extra_body={"repetition_penalty": 1.15},
+            )
+        except Exception:
+            response = client.chat.completions.create(**comp_kwargs)
+    except Exception as exc:
+        LOGGER.error("LLM generation failed: %s", exc)
+        return _FRIENDLY_LLM_ERROR
+    from app.services.guardrails import has_repetition_or_contradiction, validate_and_sanitize_output
+
+    raw_text = response.choices[0].message.content or ""
+    issue = has_repetition_or_contradiction(raw_text)
+    if issue:
+        LOGGER.warning("Detected %s in generated answer; regenerating once.", issue)
+        retry_msgs = fit_messages_to_token_budget(
+            messages + [
+                {
+                    "role": "system",
+                    "content": "Your previous draft had repetition or self-contradiction. Rewrite concisely in <= 120 words without repeating any sentence.",
+                }
+            ],
+            max_output_tokens=300,
+        )
+        retry_kwargs = _completion_kwargs(model, retry_msgs, stream=False)
+        retry_kwargs.setdefault("max_tokens", 300)
+        retry_kwargs.setdefault("timeout", 45)
+        try:
+            retry_resp = client.chat.completions.create(
+                **retry_kwargs,
+                extra_body={"repetition_penalty": 1.2},
+            )
+            raw_text = retry_resp.choices[0].message.content or raw_text
+        except Exception:
+            pass
 
     answer = validate_and_sanitize_output(
-        response.choices[0].message.content or "",
+        raw_text,
         context=context if use_concise else "",
         query=query,
     )
@@ -1011,7 +1228,7 @@ def _generate_answer(query: str, context: str, chat_history: List[Dict[str, str]
 
 
 def _stream_answer_tokens(query: str, context: str, chat_history: List[Dict[str, str]] = None) -> Iterable[str]:
-    # Stream response tokens from the local model and return the full answer.
+    # Stream response tokens from the model and return the full answer.
     client = _get_openai_client()
     chat_history = chat_history or []
     use_concise = bool(getattr(app_config, "CONCISE_SYNTHESIS", False))
@@ -1025,8 +1242,17 @@ def _stream_answer_tokens(query: str, context: str, chat_history: List[Dict[str,
     if use_concise and re.search(r"\b(in\s+detail|detailed|elaborate|full\s+policy)\b", query or "", re.IGNORECASE):
         user_content += "\nNote: The user explicitly asked for full details — provide a comprehensive, structured breakdown covering all clauses, roles, and rules in the evidence without cutting off at 120 words."
     messages.append({"role": "user", "content": user_content})
+    messages = fit_messages_to_token_budget(messages, max_output_tokens=380)
     model = _get_generation_model()
-    response = client.chat.completions.create(**_completion_kwargs(model, messages, stream=True))
+    stream_kwargs = _completion_kwargs(model, messages, stream=True)
+    stream_kwargs.setdefault("max_tokens", 380)
+    stream_kwargs.setdefault("timeout", 45)
+    try:
+        response = client.chat.completions.create(**stream_kwargs)
+    except Exception as exc:
+        LOGGER.error("LLM streaming failed: %s", exc)
+        yield _FRIENDLY_LLM_ERROR
+        return
 
     answer_parts: List[str] = []
     pending = ""

@@ -1,3 +1,14 @@
+---
+doc_type: "general"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "false"
+supersedes: ""
+---
+
 ## **Frequently Asked Questions** 
 
 ## **1. What is the duration of the rural internship?** 

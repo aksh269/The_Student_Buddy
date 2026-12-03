@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "B.Tech ICT; B.Tech Honours"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2021"
+effective_from: "2021"
+canonical: "true"
+supersedes: ""
+---
+
 # Minor_RAS_Policy_Document
 
 Source: `Z:/minor project/daiict_documents raw/Academic/Minor_RAS_Policy_Document.pdf`

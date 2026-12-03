@@ -2,9 +2,15 @@
 title: "LinkedIn"
 url: "https://www.linkedin.com/school/dhirubhaiambaniuniversity/?viewAsMember=true"
 category: "Student_services"
-
+doc_type: "student_services"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 External link for LinkedIn.

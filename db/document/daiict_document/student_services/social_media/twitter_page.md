@@ -2,9 +2,15 @@
 title: "Twitter"
 url: "https://x.com/dauofficial_"
 category: "Student_services"
-
+doc_type: "student_services"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2010"
+effective_from: "2010"
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 This document contains the profile details and statistics of the official Twitter/X account of Dhirubhai Ambani University (DAU).

@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 # **<u>Entrepreneurship and Product Design - ED223</u>** 
 
 **Course Format: This is a 3-credit course (1-0-4-3).** It is 1 hour lecture and 4 hours practical (lab) every week. 

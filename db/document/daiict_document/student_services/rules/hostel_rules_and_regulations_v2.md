@@ -9,8 +9,15 @@ gap_fixes:
   - "Q161 – Ragging policy and consequences"
   - "Q166 – 4-wheeler parking policy for students"
   - "Q172 – Fine for entertaining visitor without prior intimation"
+doc_type: "policy"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Hostel Rules and Regulations – Dhirubhai Ambani University (DAU)
 
 ## Overview

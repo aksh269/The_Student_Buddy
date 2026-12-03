@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2010"
+effective_from: "2010"
+canonical: "true"
+supersedes: ""
+---
+
 # MEDICAL FACILITIES & OPERATING PROCEDURE
 
 Source: `Z:/minor project/daiict_documents raw/Academic Rules-Guidelines/MEDICAL FACILITIES & OPERATING PROCEDURE.pdf`

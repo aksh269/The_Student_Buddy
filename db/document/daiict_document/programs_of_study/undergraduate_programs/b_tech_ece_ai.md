@@ -4,8 +4,15 @@ url: "https://www.daiict.ac.in/btech-ece-ai"
 category: "Programs_of_Study"
 subcategory: "Undergraduate Programs"
 page_type: "Program Page"
+doc_type: "programme_overview"
+programme: "ALL"
+level: "UG"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 [Application Process](https://www.daiict.ac.in/admissions#tab-1) The **B.Tech in Electronics and Communication Engineering – Artificial Intelligence (ECE-AI)** at Dhirubhai Ambani University is designed to address the growing convergence of electronics, communication technologies, and AI. Modern electronic and communication systems increasingly rely on intelligent algorithms to enhance performance, adaptability, and efficiency. From smart devices and IoT platforms to next-generation wireless networks and autonomous systems, AI is transforming how electronic systems are designed, optimized, and operated.

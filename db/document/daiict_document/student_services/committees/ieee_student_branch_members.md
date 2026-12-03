@@ -2,9 +2,15 @@
 title: "Students / IEEE Student Branch / Members"
 url: "http://ieee.daiict.ac.in/ieee2018/members.html"
 category: "Student_services"
-
+doc_type: "student_services"
+programme: "M.Sc. DS"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2018"
+effective_from: "2018"
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 ×

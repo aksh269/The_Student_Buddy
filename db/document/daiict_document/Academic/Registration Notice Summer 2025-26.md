@@ -1,3 +1,14 @@
+---
+doc_type: "notice"
+programme: "M.Sc. IT; M.Sc. DS; M.Sc. AA; M.Tech ICT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 # Registration Notice Summer 2025-26
 
 Source: `Z:/minor project/daiict_documents raw/Academic/Registration Notice Summer 2025-26.pdf`

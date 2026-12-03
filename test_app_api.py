@@ -42,16 +42,22 @@ class TestAppApi(unittest.TestCase):
         self.assertLess(body.index("event: token"), body.index("event: final"))
 
     def test_events_endpoint(self):
+        from unittest.mock import patch
         from app.api.routes import get_events
 
-        res = get_events()
+        sample_event = [{"title": "Synapse 2026", "date": "2026-03-10", "url": "https://sbg.dau.ac.in", "source": "SBG"}]
+        with patch("app.api.routes.fetch_sbg_events", return_value=sample_event):
+            res = get_events()
         self.assertTrue(len(res.events) > 0)
         self.assertIn("/events", app.openapi()["paths"])
 
     def test_refresh_events_endpoint(self):
+        from unittest.mock import patch
         from app.api.routes import refresh_events
 
-        res = refresh_events()
+        sample_event = [{"title": "Synapse 2026", "date": "2026-03-10", "url": "https://sbg.dau.ac.in", "source": "SBG"}]
+        with patch("app.api.routes.refresh_sbg_events", return_value=sample_event):
+            res = refresh_events()
         self.assertEqual(res.status, "ok")
         self.assertTrue(res.count > 0)
         self.assertIn("/events/refresh", app.openapi()["paths"])

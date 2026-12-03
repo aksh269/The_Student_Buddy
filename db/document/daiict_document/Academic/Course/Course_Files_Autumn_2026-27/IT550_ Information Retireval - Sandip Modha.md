@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Tech ICT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 IT550: Information Retrieval (IR) 
 
 **Instructor:** Sandip Modha, 2201, Faculty Block-2 [Sandip_modha@dau.ac.in] 

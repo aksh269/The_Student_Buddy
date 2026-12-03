@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Tech ICT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 |**Course Title**|Trustworthy AI – Theory and Practice|
 |---|---|
 |Course Code|IT586<br>Credit Structure<br>3-0-2-4 (L-T-P-C)|

@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "M.Tech ICT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2023"
+effective_from: "2023"
+canonical: "true"
+supersedes: ""
+---
+
 # MTech_Project_Thesis_Policy_updated%2010-May-2023
 
 Source: `Z:/minor project/daiict_documents raw/Academic Rules-Guidelines/Project-Thesis Guidelines/MTech_Project_Thesis_Policy_updated%2010-May-2023.pdf`

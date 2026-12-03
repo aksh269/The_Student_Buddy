@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT; M.Sc. DS; M.Tech ICT"
+level: "UG; PG"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 # **Course name: Biometric Security** 
 
 **Course Placement:** Technical elective open to B.Tech. ICT Semester VI and VII,  MSc (Data Science) and M.Tech sem II students 

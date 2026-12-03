@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 # DA-IICT_Vehicle Rules for Student
 
 Source: `Z:/minor project/daiict_documents raw/Academic Rules-Guidelines/DA-IICT_Vehicle Rules for Student.pdf`

@@ -1,0 +1,84 @@
+{"id":"V01","query":"give course curriculum","vague":true,"expected_slots":["programme"],"reply":"B.Tech ICT"}
+{"id":"V02","query":"syllabus","vague":true,"expected_slots":["programme"],"reply":"M.Sc. DS"}
+{"id":"V03","query":"fees","vague":true,"expected_slots":["fees_type"],"reply":"1"}
+{"id":"V04","query":"eligibility","vague":true,"expected_slots":["programme"],"reply":"M.Tech ICT"}
+{"id":"V05","query":"admission process","vague":true,"expected_slots":["programme"],"reply":"B.Tech MnC"}
+{"id":"V06","query":"course policy of masters","vague":true,"expected_slots":["programme"],"reply":"M.Sc. IT"}
+{"id":"V07","query":"semester 3 subjects","vague":true,"expected_slots":["programme"],"reply":"M.Sc. DS"}
+{"id":"V08","query":"exam dates","vague":true,"expected_slots":["programme"],"reply":"B.Tech ICT"}
+{"id":"V09","query":"scholarship","vague":true,"expected_slots":["scholarship_scope"],"reply":"1"}
+{"id":"V10","query":"seats","vague":true,"expected_slots":["programme"],"reply":"M.Sc. AA"}
+{"id":"V11","query":"backlog rules","vague":true,"expected_slots":["level"],"reply":"UG"}
+{"id":"V12","query":"placements","vague":true,"expected_slots":["placements_bare"],"reply":"1"}
+{"id":"V13","query":"timetable","vague":true,"expected_slots":["programme"],"reply":"B.Tech EVD"}
+{"id":"V14","query":"hostel","vague":true,"expected_slots":["hostel_bare"],"reply":"1"}
+{"id":"V15","query":"contact","vague":true,"expected_slots":["contact_bare"],"reply":"2"}
+{"id":"V16","query":"what is the policy","vague":true,"expected_slots":["policy_bare"],"reply":"1"}
+{"id":"V17","query":"tell me about the course","vague":true,"expected_slots":["policy_bare"],"reply":"4"}
+{"id":"V18","query":"curriculam","vague":true,"expected_slots":["programme"],"reply":"B.Tech CS&AI"}
+{"id":"V19","query":"fees?","vague":true,"expected_slots":["fees_type"],"reply":"2"}
+{"id":"V20","query":"gate timings","vague":true,"expected_slots":["gate"],"reply":"2"}
+{"id":"V21","query":"what is the fee structure","vague":true,"expected_slots":["programme"],"reply":"B.Tech ICT"}
+{"id":"V22","query":"what is the fee structure for B.Tech?","vague":true,"expected_slots":["academic_year"],"reply":"2025-26"}
+{"id":"V23","query":"academic calendar","vague":true,"expected_slots":["academic_year"],"reply":"1"}
+{"id":"V24","query":"what courses are offered at DAIICT?","vague":true,"expected_slots":["level"],"reply":"1"}
+{"id":"V25","query":"what is the eligibility criteria for admission?","vague":true,"expected_slots":["programme"],"reply":"B.Tech ICT"}
+{"id":"V26","query":"grading policy","vague":true,"expected_slots":["level"],"reply":"PG"}
+{"id":"V27","query":"unable to register for a course","vague":true,"expected_slots":["level"],"reply":"UG"}
+{"id":"V28","query":"what happens if I fail in a subject?","vague":true,"expected_slots":["level"],"reply":"UG"}
+{"id":"V29","query":"electives offered in final semester of btech","vague":true,"expected_slots":["programme"],"reply":"B.Tech ICT"}
+{"id":"V30","query":"course structure","vague":true,"expected_slots":["programme"],"reply":"M.Tech ICT"}
+{"id":"V31","query":"sem 4 subjects","vague":true,"expected_slots":["programme"],"reply":"B.Tech MnC"}
+{"id":"V32","query":"how to get admission","vague":true,"expected_slots":["programme"],"reply":"BS-MS IT"}
+{"id":"V33","query":"exam schedule","vague":true,"expected_slots":["programme"],"reply":"M.Sc. IT"}
+{"id":"V34","query":"academic rules","vague":true,"expected_slots":["level"],"reply":"PG"}
+{"id":"V35","query":"pg course policy","vague":true,"expected_slots":["programme"],"reply":"M.Des CD"}
+{"id":"V36","query":"btech curriculum","vague":true,"expected_slots":["programme"],"reply":"B.Tech EVD"}
+{"id":"V37","query":"fees kitni hai","vague":true,"expected_slots":["fees_type"],"reply":"1"}
+{"id":"V38","query":"kya syllabus hai","vague":true,"expected_slots":["programme"],"reply":"M.Sc. DS"}
+{"id":"V39","query":"kitni seats hai","vague":true,"expected_slots":["programme"],"reply":"B.Tech ICT"}
+{"id":"V40","query":"btech admission eligibility","vague":true,"expected_slots":["programme"],"reply":"B.Tech CS&AI"}
+{"id":"V41","query":"subjects in semester 2","vague":true,"expected_slots":["programme"],"reply":"M.Sc. AA"}
+{"id":"V42","query":"masters curriculum","vague":true,"expected_slots":["programme"],"reply":"M.Sc. IT"}
+{"id":"S01","query":"msc ds syllabus sem 3","vague":false,"expected_slots":[]}
+{"id":"S02","query":"What is the B.Tech ICT curriculum for 2025-26?","vague":false,"expected_slots":[]}
+{"id":"S03","query":"What is the tuition fee for M.Sc. DS in 2025-26?","vague":false,"expected_slots":[]}
+{"id":"S04","query":"What is the eligibility for M.Tech ICT admission?","vague":false,"expected_slots":[]}
+{"id":"S05","query":"How many seats are in M.Sc. Agriculture Analytics?","vague":false,"expected_slots":[]}
+{"id":"S06","query":"I need a bonafide certificate. Which office should I visit?","vague":false,"expected_slots":[]}
+{"id":"S07","query":"My campus Wi-Fi is not working. Whom should I contact?","vague":false,"expected_slots":[]}
+{"id":"S08","query":"I have a hostel room maintenance complaint. Who should I inform?","vague":false,"expected_slots":[]}
+{"id":"S09","query":"Who is the Director General of DAU?","vague":false,"expected_slots":[]}
+{"id":"S10","query":"Who is the Dean of Students at DAIICT?","vague":false,"expected_slots":[]}
+{"id":"S11","query":"Who is the Executive Registrar of DAU?","vague":false,"expected_slots":[]}
+{"id":"S12","query":"What is the annual family income limit for HEST scholarship?","vague":false,"expected_slots":[]}
+{"id":"S13","query":"Who instituted the Jai Jhulelal scholarship for B.Tech students?","vague":false,"expected_slots":[]}
+{"id":"S14","query":"What is the Cybage Khushboo scholarship income limit?","vague":false,"expected_slots":[]}
+{"id":"S15","query":"What is the application fee for B.Tech DAFS category?","vague":false,"expected_slots":[]}
+{"id":"S16","query":"What minimum JEE Main percentile is required for NRI students from India?","vague":false,"expected_slots":[]}
+{"id":"S17","query":"What are the sectional weightages in the M.Sc. IT entrance test?","vague":false,"expected_slots":[]}
+{"id":"S18","query":"Which institutes jointly offer M.Sc. Agriculture Analytics with DAU?","vague":false,"expected_slots":[]}
+{"id":"S19","query":"How many questions are there in the M.Sc. AA entrance test?","vague":false,"expected_slots":[]}
+{"id":"S20","query":"What is the minimum percentage required for M.Des admission?","vague":false,"expected_slots":[]}
+{"id":"S21","query":"What is the marking scheme of the DAU entrance test for BS-MS IT?","vague":false,"expected_slots":[]}
+{"id":"S22","query":"What monthly stipend do M.Tech ICT students get?","vague":false,"expected_slots":[]}
+{"id":"S23","query":"What are the timings of the creche facility at DAU?","vague":false,"expected_slots":[]}
+{"id":"S24","query":"What is the anti-ragging policy at DAIICT?","vague":false,"expected_slots":[]}
+{"id":"S25","query":"What are the vehicle rules for students on campus?","vague":false,"expected_slots":[]}
+{"id":"S26","query":"What is the Student Code of Conduct and DAC guidelines?","vague":false,"expected_slots":[]}
+{"id":"S27","query":"I need an official transcript. Which office should I visit?","vague":false,"expected_slots":[]}
+{"id":"S28","query":"I have a problem with my fee payment receipt. Which department handles it?","vague":false,"expected_slots":[]}
+{"id":"S29","query":"I want to correct my name in university records. Whom should I contact?","vague":false,"expected_slots":[]}
+{"id":"S30","query":"What is the syllabus of CS374?","vague":false,"expected_slots":[]}
+{"id":"S31","query":"What are the prerequisites for DS601?","vague":false,"expected_slots":[]}
+{"id":"S32","query":"What is the course policy for B.Tech MnC UG students?","vague":false,"expected_slots":[]}
+{"id":"S33","query":"What is the academic calendar for Autumn 2026-27?","vague":false,"expected_slots":[]}
+{"id":"S34","query":"What is the hostel fee for B.Tech CS&AI in 2025-26?","vague":false,"expected_slots":[]}
+{"id":"S35","query":"What is the B.Tech MnC seat intake under All India category?","vague":false,"expected_slots":[]}
+{"id":"S36","query":"What is the B.Tech EVD admission process for Gujarat ACPC?","vague":false,"expected_slots":[]}
+{"id":"S37","query":"Can an outsider visitor enter the DAIICT campus?","vague":false,"expected_slots":[]}
+{"id":"S38","query":"What is the library timing at DAIICT?","vague":false,"expected_slots":[]}
+{"id":"S39","query":"How do I apply for a duplicate ID card?","vague":false,"expected_slots":[]}
+{"id":"S40","query":"What is the PGPC academic rule for M.Tech ICT?","vague":false,"expected_slots":[]}
+{"id":"S41","query":"What is the fee refund policy after withdrawing B.Tech admission?","vague":false,"expected_slots":[]}
+{"id":"S42","query":"What minimum SPI is needed for UG Institute Fellowship?","vague":false,"expected_slots":[]}

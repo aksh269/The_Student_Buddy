@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Sc. IT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 IT603: Introduction to Programming 
 
 Instructor: Dr. Sandip Modha, 2201, Faculty Block-2 [ _<u>Sandip_modha@dau.ac.in]</u>_ Course title:                Introduction to Programming Course code :             IT603 Prerequisites: Introduction to Programming (C) Course Placement: M.SC. IT I Semester |  Core 

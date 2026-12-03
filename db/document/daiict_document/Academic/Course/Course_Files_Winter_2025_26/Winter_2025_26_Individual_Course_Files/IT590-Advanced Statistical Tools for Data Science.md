@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT; M.Sc. DS; M.Tech ICT; PhD"
+level: "UG; PG; PhD"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 # **Advanced Statistical Tools for Data Science** 
 
 **Course Placement:** It’s an elective for B Tech ICT, B Tech Maths and Computing, Masters in Data Science, M Tech, Ph.D. 

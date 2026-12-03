@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT; M.Tech ICT"
+level: "UG; PG"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 ||**Introduction to Robotics**|
 |---|---|
 |**Course Code**|IE410<br>Credit Structure<br>3-0-2-4 (L-T-P-C)|

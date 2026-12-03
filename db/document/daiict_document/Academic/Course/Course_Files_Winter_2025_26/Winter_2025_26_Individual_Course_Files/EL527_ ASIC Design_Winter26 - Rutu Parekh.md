@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT; M.Tech ICT"
+level: "UG; PG"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 # **EL527 ASIC Design (3-0-2-4)** 
 
 **Course Placement:** ASIC Design is an Elective course for SEMESTER II M.Tech, ICT in VLSI and Embedded Systems program and SEMESTER VI/VIII B Tech (ICT and CS) 

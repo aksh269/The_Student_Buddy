@@ -4,8 +4,15 @@ url: "https://www.daiict.ac.in/mdes-intelligent-user-experience-design"
 category: "Programs_of_Study"
 subcategory: "Postgraduate Programs"
 page_type: "Program Page"
+doc_type: "programme_overview"
+programme: "M.Des CD; M.Des IUxD"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 [Application Process](https://www.daiict.ac.in/admissions-mdes) The M.Des. Program is a full-time Master’s program offering 2 specializations, namely: **Please note that in the academic year AY-2026-27, admissions in the M.Des. Programme are being offered only for the IUxD specialization.** The Master of Design (M.Des.) in Intelligent User Experience Design (IUxD) is a two-year post-graduate specialization aimed at equipping students with the knowledge, skills, and critical thinking required to create seamless, adaptive, and meaningful digital, physical and phytigal interactions in an era of intelligent and smart technologies. M.Des. (IUxD) specialization focuses on the intersection of technology and human-centered design, encouraging students to explore innovative design products that blend personalization, context-awareness, and anticipatory capabilities. By integrating these ‘intelligent’ elements into UX design, students learn to reduce cognitive load, enhance accessibility, and create user experiences that extend beyond traditional digital interactions.

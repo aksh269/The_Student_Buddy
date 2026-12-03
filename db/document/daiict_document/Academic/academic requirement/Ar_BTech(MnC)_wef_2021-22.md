@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "B.Tech MnC"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2021-22"
+effective_from: "2021-22"
+canonical: "true"
+supersedes: ""
+---
+
 **==> picture [90 x 86] intentionally omitted <==**
 
 ## **ACADEMIC REQUIREMENT FOR B TECH (MnC) PROGRAM** 

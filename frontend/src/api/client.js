@@ -346,7 +346,7 @@ export async function refreshEvents() {
 // ---------------- STREAM CHAT ----------------
 
 export async function streamChat(
-  { query, top_k = 5, rerank = false, collection_name = "documents_collection", session_id = "" },
+  { query, top_k = 6, rerank = true, collection_name = "documents_collection", session_id = "" },
   handlers,
   signal
 ) {

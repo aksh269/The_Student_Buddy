@@ -4,8 +4,15 @@ url: "https://www.daiict.ac.in/phd"
 category: "Programs_of_Study"
 subcategory: "Doctoral Program"
 page_type: "Program Page"
+doc_type: "programme_overview"
+programme: "PhD"
+level: "PhD"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 [Application Process](https://www.daiict.ac.in/admissions#tab-3) The Doctoral Program leading towards the award of the Degree of Doctor of Philosophy (Ph.D.) provides the students an opportunity for a career in academia or in Research & Development Establishments. A strong foundation and original contribution to knowledge in a chosen area of interest is expected from Ph.D. graduates of DA-IICT.

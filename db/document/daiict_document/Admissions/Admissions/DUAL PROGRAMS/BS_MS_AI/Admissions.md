@@ -1,3 +1,14 @@
+---
+doc_type: "admissions"
+programme: "M.Sc. DS"
+level: "UG; PG"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 # BS_MS_AI
 
 Important Dates

@@ -1,0 +1,1136 @@
+{
+  "7": {
+    "query": "How can I check my semester results?",
+    "answer": "Check your semester results through the official DA-IICT academic portal or student portal. Contact your department or academic coordinator for assistance in accessing your results. If results are not yet declared, provide the expected date of the result and latest results as per general instructions. No specific method for checking results is prov",
+    "retrieved_sources": "Academic/academic requirement/Ar_BTech(EVD)_wef_2023-24.md, faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md, Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_IT/Admissions.md, Academic/academic requirement/Ar_Ph D Program_-HSS&Design_wef 2024-25 as of July 2024.md, Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+    "corpus_hits": [
+      {
+        "score": 15,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": "to implement the model on the computer and from the results check for the validity of the model and correcness of the assumptions present in the model. The should be able to analyze the outcomes (most"
+      },
+      {
+        "score": 10,
+        "file": "Academic Rules-Guidelines/Project-Thesis Guidelines/BTech Project Guidelines.md",
+        "snippet": "e on campus mentor. This report is put through a plagiarism check using the software Turnitin. This is used to screen reports crossing a threshold (around 25% cumulative and 10% single source). Apart "
+      },
+      {
+        "score": 10,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_IT/Admissions.md",
+        "snippet": "ised, from the date of announcement of first merit list, to check for website to know about the steps they need to take to continue with the counseling process. The candidates who have accepted admiss"
+      },
+      {
+        "score": 10,
+        "file": "Announcement/Semester_Registration/Student Registration Details in UniRP.md",
+        "snippet": "the final list and click “CONFIRM SELECTED SUBJECT.” ●Note: Check thoroughly before final submission. Core (Mandatory) Courses (subjects) Click here  ## Page 10  • Select subjects from the slot(s). Su"
+      }
+    ]
+  },
+  "10": {
+    "query": "What are gate timings?",
+    "answer": "- GATE qualified candidates are selected based on their valid GATE scores. - The merit list for GATE candidates is announced on 24 June 2026. - Fees payment window for shortlisted GATE candidates is from 24 to 29 June 2026. - Admission status for GATE candidates is announced on 02 July 2026. - Registration and document verification for confirmed GA",
+    "retrieved_sources": "website/daiict_ac_in_mtech_ict_all_india_category.md, Admissions/Admissions/POSTGRADUATE PROGRAMS/MTech_ICT/All_India_Category.md, faculty/regular/faculty_pankaj_kumar.md",
+    "corpus_hits": [
+      {
+        "score": 5,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": ", Logic Minimization Algorithm, Minimization Software Other Gates, Buffer, Tri-State Buffer, Full Adder, Multiplexer, Decoder, Encoder, Circuit Timing Diagram, Signal Propagation Delay, Fan-In and Fan"
+      },
+      {
+        "score": 5,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Winter_2025_26_Individual_Course_Files/SC463_Quantum-Computation - Gautam Dutta.md",
+        "snippet": ".      - (iv) Energy for computation.      - (v) Reversible gates.   3. Quantum Circuits.      - (i) Qubits, Quantum Gates.      - (ii) Controlled Operations.      - (iii) Unitarity of gates.      - ("
+      },
+      {
+        "score": 5,
+        "file": "Academic/UG Internships/Industrial-Internship/Summer 2007/COMPANY%20DATABASE%20FOR%20INTERNSHIP.md",
+        "snippet": "ya Compudyne House,  C-25, 7th Milestone, Hosur Road, Kudle Gate, Bangalore 080 2573 4737, 2573 0227, 2573 0228 Computer Associates India Pvt. Ltd. Mr. Nishant Kalgaonkar B-1, 2nd Floor, National Stoc"
+      },
+      {
+        "score": 5,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "snippet": "ntal Science, Statistics, Mathematics, Physics with an aggregate of 60% marks, or its equivalent as per the norms set by the degree granting institute/University, in the qualifying degree examination "
+      }
+    ]
+  },
+  "20": {
+    "query": "Who is the director of daiict ?",
+    "answer": "Director General of DA-IICT: Dr. Tathagata Bandyopadhyay Email: director_general@dau.ac.in Phone: 079-68261572, 079-68261700 Profile: https://www.dau.ac.in/director",
+    "retrieved_sources": "administration/daiict_ac_in_sites_default_files_other_files_public_self_disclosure_2025_pdf.md, administration/daiict_ac_in_nep_2020.md, faculty/regular/faculty_list.md, administration/daiict_ac_in_sites_default_files_other_files_plagiarism_prevention_framework_rev.md, Announcement/ICT Policy/printing policy and all ict.md",
+    "corpus_hits": [
+      {
+        "score": 6,
+        "file": "website/daiict_ac_in_director.md",
+        "snippet": "--- title: \"logo\" url: \"https://www.daiict.ac.in/director\" category: \"website\" source_type: \"webpage\" scraped_date: \"2026-11-26\" ---  # logo  ## Dr. G. Venkatesh  Dr. Venkatesh is a Profess"
+      },
+      {
+        "score": 5,
+        "file": "Academic/Committees_T&R_2024-25%20updated.md",
+        "snippet": "any other issues that are falling within their purview. The Director, at his discretion, can add, amend and rescind terms and references.  Undergraduate (UG) Committee  Convenor Prof. P M Jat  Members"
+      },
+      {
+        "score": 5,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": "n, file descriptors, file access, file permissions, reading directories standard I/O: buffering, implementation using low-level I/O, I/O redirection.</mark>   - <mark>Inter-process communication: pipe"
+      },
+      {
+        "score": 5,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Winter_2025_26_Individual_Course_Files/HM414_A Beginner_s Introduction to the Psyche _Winter26 - Jenson Joseph.md",
+        "snippet": "lon_ . Kafka, F. (1915). _The metamorphosis_ . Bergman, I. (Director). (1966). _Persona_ [Film]. Svensk Filmindustri. Bhardwaj, V. (Director). (2003). _Maqbool_ [Film]. Kaleidoscope Entertainment/Bobb"
+      }
+    ]
+  },
+  "21": {
+    "query": "Who is the academic dean and students dean at daiict?",
+    "answer": "- The Dean (Academic Programs) is responsible for creating, implementing, and updating the Academic Integrity Policy, as per the Academic Integrity Policy document. - The Dean (Students) is represented by Mr. Mrigankshekhar Mahapatra, who serves as the Executive Assistant – Dean (Students). The Dean (Students) can be contacted at dean_students[at]d",
+    "retrieved_sources": "student_services/dean_students_tab.md, Academic/Committees_T&R_2024-25%20updated.md, administration/daiict_ac_in_sites_default_files_other_files_plagiarism_prevention_framework_rev.md, faculty/regular/faculty_profile_kalyan_sasidhar.md",
+    "corpus_hits": [
+      {
+        "score": 29,
+        "file": "student_services/dean_students.md",
+        "snippet": ")\" url: \"https://www.daiict.ac.in/dean-students\" category: \"Academic\"  ---  # Overview  The Dean of Students at DAU oversees holistic student development through extra-curricular activities, 8 committ"
+      },
+      {
+        "score": 29,
+        "file": "student_services/dean_students_tab.md",
+        "snippet": "autonomous representative body. The RBG shall safeguard the academic, professional, and personal well-being of research scholars, promote inclusion, and ensure transparent communication between schola"
+      },
+      {
+        "score": 27,
+        "file": "student_services/dean_students_v2.md",
+        "snippet": "Email | |---|-----------|------|----------|-------| | 1 | **Academic Committee** | Interface between student community and institute administration for academic development | Zeel Ghori | sbg_academic"
+      },
+      {
+        "score": 23,
+        "file": "Academic/academic requirement/Ar_BTech(EVD)_wef_2023-24.md",
+        "snippet": "**==> picture [91 x 91] intentionally omitted <==**  ## **ACADEMIC REQUIREMENT FOR B TECH (EVD) PROGRAM** _**(Effective from Autumn 2023-24)**_   This document contains Rules governing the B Tech (B"
+      }
+    ]
+  },
+  "23": {
+    "query": "What are the subjects in 3 semester in msc data science?",
+    "answer": "- The M.Sc. in Data Science program includes subjects such as data processing, database management, machine learning, and programming in Python. - The curriculum also includes value-added courses, practical case studies, and training sessions. - The program offers electives in areas such as NLP and health informatics. - Specific course details for ",
+    "retrieved_sources": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md, Academic/Course/Course_Files_Autumn_2026-27/DS401_Causal_Inference - Abhishek Tripathy.md, Academic Rules-Guidelines/Project-Thesis Guidelines/M.Sc-DS-Project-Guidelines.md, placements/daiict_ac_in_sites_default_files_other_files_placement_brochure_2025_26_pdf.md",
+    "corpus_hits": [
+      {
+        "score": 26,
+        "file": "programs_of_study/postgraduate_programs/m_sc_data_science.md",
+        "snippet": "| --- | --- | --- | | **M.Sc. Data Science** | **2 Years (4 semesters)** | **Full Time (on campus)** | | **Intake** | **Selection Process** | **Program Starts** | | --- | --- | --- | | **60 seats** | "
+      },
+      {
+        "score": 23,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md",
+        "snippet": "tation and Control, but the curriculum covers all the basic subjects required and even I have completed executive course in business analytics from IIM Indore so, am I eligible to apply for M.Sc. in D"
+      },
+      {
+        "score": 22,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "snippet": ".Sc. Agriculture Analytics Program follows a full time four-semester pattern and the curriculum consists of three semesters of course work followed by a one-semester project/research work on a specifi"
+      },
+      {
+        "score": 22,
+        "file": "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md",
+        "snippet": "ses, data bases and  audio visual materials on a variety of subjects including  science, technology, humanities, and social sciences.  It serves as an innovative partner in teaching, learning  and res"
+      }
+    ]
+  },
+  "24": {
+    "query": "What are the documents needed for applying to scholarship at daiict?",
+    "answer": "- For PG Scholarships - Fellowships: Application process details are available [here](https://www.daiict.ac.in/admission-msc-data-science). - For UG Scholarships: Information is available on the [B.Tech. DAFS Merit Scholarships at DAU](https://www.daiict.ac.in/b-tech-dafs-merit-scholarships-da-iict) and [Scholarships Offered to Students](https://ww",
+    "retrieved_sources": "Academic Rules-Guidelines/International Students_Rules and Guidelines.md, programs_of_study/postgraduate_programs/m_sc_data_science.md, Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/NRI_Foreign.md, Admissions/Admissions/PHD PROGRAMS/PHD_Regular_Part_Time/Admissions.md, Academic/academic requirement/Ar_Ph D Program_EnggScience_wef 2024-25 as of July 2024.md",
+    "corpus_hits": [
+      {
+        "score": 14,
+        "file": "Admissions/Admissions/DUAL PROGRAMS/BS_MS_AI/Admissions.md",
+        "snippet": "60% or its equivalent. All admissions are provisional until documents are successfully verified. 2. Seat Allocation Framework Admissions shall be conducted through the following channels. The percenta"
+      },
+      {
+        "score": 14,
+        "file": "Admissions/Admissions/DUAL PROGRAMS/BS_MS_IT/Admissions.md",
+        "snippet": "60% or its equivalent. All admissions are provisional until documents are successfully verified. 2. Seat Allocation Framework Admissions shall be conducted through the following channels. The percenta"
+      },
+      {
+        "score": 11,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/NRI_Foreign.md",
+        "snippet": "e Application Fee (non-refundable) of US $150 and following documents on or before the due date:   + 12th Standard or equivalent mark sheet. Candidates whose 12th standard or equivalent transcripts/ma"
+      },
+      {
+        "score": 11,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ECE/NRI_Foreign.md",
+        "snippet": "e Application Fee (non-refundable) of US $150 and following documents on or before the due date:   + 12th Standard or equivalent mark sheet. Candidates whose 12th standard or equivalent transcripts/ma"
+      }
+    ]
+  },
+  "36": {
+    "query": "What are the dual degree admissions offered at daiict?",
+    "answer": "The dual degree admissions offered at DA-IICT are not mentioned in the provided evidence.",
+    "retrieved_sources": "faculty/faculty_tenure_v2.md, programs_of_study/postgraduate_programs/m_des_communication_design.md, programs_of_study/undergraduate_programs/b_tech_ict.md, programs_of_study/postgraduate_programs/postgraduate_programs.md, programs_of_study/doctoral_program/doctoral_program.md",
+    "corpus_hits": [
+      {
+        "score": 26,
+        "file": "programs_of_study/dual_degree_programs/bs_ms_in_data_science_and_artificial_intelligence.md",
+        "snippet": "l-intelligence\" category: \"Programs_of_Study\" subcategory: \"Dual Degree Programs\" page_type: \"Program Page\" ---  # Overview  [Apply for Admission](https://www.daiict.ac.in/bs-ms-data-science-artificia"
+      },
+      {
+        "score": 26,
+        "file": "programs_of_study/dual_degree_programs/bs_ms_in_information_technology.md",
+        "snippet": "ion-technology\" category: \"Programs_of_Study\" subcategory: \"Dual Degree Programs\" page_type: \"Program Page\" ---  # Overview  [Apply for Admission](https://www.daiict.ac.in/bs-ms-information-technology"
+      },
+      {
+        "score": 25,
+        "file": "Admissions/Admissions/DUAL PROGRAMS/BS_MS_AI/Admissions.md",
+        "snippet": "ugust 2026 Commencement of classes 10 August 2026 The BS–MS Dual Degree in Data Science & Artificial Intelligence is a comprehensive five-year program that builds expertise across the full spectrum of"
+      },
+      {
+        "score": 23,
+        "file": "Admissions/Admissions/DUAL PROGRAMS/BS_MS_IT/Admissions.md",
+        "snippet": "ugust 2026 Commencement of classes 10 August 2026 The BS–MS Dual Degree in Information Technology is a comprehensive five-year program that builds expertise across the full spectrum of modern computin"
+      }
+    ]
+  },
+  "41": {
+    "query": "In total how many faculties are there in daiict including adjunct faculty and distinguished professors also",
+    "answer": "The exact number of faculties at DA-IICT, including adjunct faculty and distinguished professors, is not specified in the provided evidence.",
+    "retrieved_sources": "student_services/committees/entrepreneurship_cell.md, administration/daiict_ac_in_sites_default_files_other_files_general_service_condition_employee_.md, student_services/dean_students_tab.md, faculty/faculty_tenure_v2.md",
+    "corpus_hits": [
+      {
+        "score": 25,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": "9. Oblique incidence. The basic laws of geometrical optics. Total internal reflection.   ###### **6 Textbooks and References**   1. _Introduction to Electrodynamics_ , David J. Griffiths, Pearson Pren"
+      },
+      {
+        "score": 24,
+        "file": "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md",
+        "snippet": "be made under the  concept of Cost to Company (CTC) and the total  emoluments shall be in the following: • 40% to Cover Basic, PF and Gratuity • 40% choice pay out of specified ones • 20% Performance "
+      },
+      {
+        "score": 21,
+        "file": "placements/placement_statistics_2025_26_v2.md",
+        "snippet": "ers: 29 [cite: 1405] * [cite_start]Highlighting Some of the Many Who Inspire: 32 [cite: 1405] * [cite_start]Press Release: 33 [cite: 1405] * [cite_start]Placement Cell: 34 [cite: 1405]  ## Leadership "
+      },
+      {
+        "score": 21,
+        "file": "programs_of_study/undergraduate_programs/b_tech_ict.md",
+        "snippet": "| | | | Semester (Course) credits | 19-20 | 19-20 | | | | **Total credits** | **20-21** | **20-21** |  Semester II  | Sr No | Category | Course Title | Credits | L-T-P-C | | --- | --- | --- | --- | --"
+      }
+    ]
+  },
+  "43": {
+    "query": "What number of seats are reserved for all india category and for gujarat category for admissions in btech at daiict?",
+    "answer": "All India Category: 312 seats Gujarat Category: 129 seats (check ACPC website for details)",
+    "retrieved_sources": "website/daiict_ac_in_mtech_ict_all_india_category.md, Admissions/Admissions/POSTGRADUATE PROGRAMS/MTech_ICT/All_India_Category.md, Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/BTech_FAQ.md",
+    "corpus_hits": [
+      {
+        "score": 53,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MTech_ICT/All_India_Category.md",
+        "snippet": "e Last Three Years - Postgraduate Programs: Top Recruiters: Number of seats All India Category : 63 ( see distribution below ) Admission will be through two channels i.e. GATE and Non-GATE. The posses"
+      },
+      {
+        "score": 51,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/All_India.md",
+        "snippet": "t 2026 | | Commencement of Classes | 10 August 2026 |  #### Number of seats: **312**  * B.Tech. Information and Communication Technology (ICT) – **72** * B.Tech. (Honours) in ICT with minor in Computa"
+      },
+      {
+        "score": 51,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ECE/All_India.md",
+        "snippet": "t 2026 | | Commencement of Classes | 10 August 2026 |  #### Number of seats: **312**  * B.Tech. Information and Communication Technology (ICT) – **72** * B.Tech. (Honours) in ICT with minor in Computa"
+      },
+      {
+        "score": 51,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/All_India.md",
+        "snippet": "t 2026 | | Commencement of Classes | 10 August 2026 |  #### Number of seats: **312**  * B.Tech. Information and Communication Technology (ICT) – **72** * B.Tech. (Honours) in ICT with minor in Computa"
+      }
+    ]
+  },
+  "45": {
+    "query": "I have a backlog-related query. Who can guide me?",
+    "answer": "For backlog-related queries, you can reach out to the following individuals or departments:  - Academic Advisors: They can guide you on academic planning and course requirements. - Program Coordinators: They can provide information on program-specific rules and procedures. - Student Support Services: They can assist with administrative and logistic",
+    "retrieved_sources": "Academic/Course/Course_Files_Autumn_2026-27/SC451_AI-Assisted Mathematical Reasoning - Sunitha Vadivel Murugan.md, Academic/Course/Course_Files_Autumn_2026-27/MC212_DBMS_Autumn 2026.md, Academic/Course/Course_Files_Winter_2025_26/Winter_2025_26_Individual_Course_Files/IT504_Distributed Database Systems_MTech SS Core II Semester - Minal Bhise.md, programs_of_study/undergraduate_programs/b_tech_ict.md, Academic/Course/Course_Files_Autumn_2026-27/IT314 Software Engineering-Autumn 2026-27 - Saurabh Tiwari.md",
+    "corpus_hits": [
+      {
+        "score": 15,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": "y Phillips, Packt Publishing, 2nd Edition, 2015.   ###### **Related Resources:**   1. Visual Studio Code: https://code.visualstudio.com/download   2. Anaconda: <u>https://www.anaconda.com/download</u>"
+      },
+      {
+        "score": 11,
+        "file": "Academic Rules-Guidelines/Examinations Related/Guidelines of Exams Malpractices.md",
+        "snippet": "daiict_documents raw/Academic Rules-Guidelines/Examinations Related/Guidelines of Exams Malpractices.pdf`  ## Page 1  Malpractices/Improper Conduct in Examinations and Consequences The examinations au"
+      },
+      {
+        "score": 11,
+        "file": "Academic Rules-Guidelines/Examinations Related/Rules &Guidelines for Conducting written examination for Person with Benchmark Disabilities.md",
+        "snippet": "daiict_documents raw/Academic Rules-Guidelines/Examinations Related/Rules &Guidelines for Conducting written examination for Person with Benchmark Disabilities.pdf`  ## Page 1  EXAMINATION RULES CUM G"
+      },
+      {
+        "score": 10,
+        "file": "Academic/Committees_T&R_2024-25%20updated.md",
+        "snippet": "rements, academic load per semester, academic probation and related matters.  iv.  Monitoring and analysis of student performance and subsequent action and mechanism for slow learner student mentoring"
+      }
+    ]
+  },
+  "46": {
+    "query": "I am unable to register for a course. Whom should I approach?",
+    "answer": "If you are unable to register for a course, you should approach the Dean (Academic Programs) on the recommendation of the Postgraduate Committee (PGC).",
+    "retrieved_sources": "Academic/academic requirement/Ar_M Tech_(ICT)_Program_wef 2022-23.md, Academic/academic requirement/Ar_MTech(CS&ML)_Program_wef 2021-22.md, Academic/academic requirement/Ar_PG Programs_updated as of August 2016.md, Academic/academic requirement/Ar_Ph D Program_EnggScience_wef 2024-25 as of July 2024.md, Academic/academic requirement/Ar_M Sc (AA)_wef 2022-23.md",
+    "corpus_hits": [
+      {
+        "score": 22,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": "15|Linear Algebra|3-1-0-4|Core| |MC122|Object Oriented Programming|2-0-2-3|Core| |MC125|Functions of Single Variable and ODEs|3-1-0-4|Core| |MC124|Data Structures and Algorithms|3-0-2-4|Core| |**B Tec"
+      },
+      {
+        "score": 22,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Winter_2025_26_Individual_Course_Files/HM106_Approaches to Indian Society_WinterSemester2026 .docx - Ratna Bharati Bhamidipati.md",
+        "snippet": "# **DAIICT**   **Course Name:** Approaches to Indian Society **Course Code:** HM106 **Credit:** 3-0-0-3 **Semester:** Winter Semester 2026 **Course Instructors:** Dr"
+      },
+      {
+        "score": 20,
+        "file": "programs_of_study/undergraduate_programs/b_tech_evd.md",
+        "snippet": "\" url: \"https://www.daiict.ac.in/btech-evd\" category: \"Programs_of_Study\" subcategory: \"Undergraduate Programs\" page_type: \"Program Page\" ---  # Overview  [Application Process](https://www.daiict.ac.i"
+      },
+      {
+        "score": 19,
+        "file": "Academic/academic requirement/Ar_BTech(MnC)_wef_2021-22.md",
+        "snippet": "tted <==**  ## **ACADEMIC REQUIREMENT FOR B TECH (MnC) PROGRAM**   ## _**(Effective from Autumn 2021-22)**_   This document contains rules governing the B Tech (Bachelor of Technology) in Mathematics "
+      }
+    ]
+  },
+  "53": {
+    "query": "I need a bonafide certificate. Which office should I visit?",
+    "answer": "Dean (Academics) office.",
+    "retrieved_sources": "Academic/Student Document Service.md, Academic Rules-Guidelines/International Students_Rules and Guidelines.md, Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/All_India.md, Academic Rules-Guidelines/Student Leave Policy insem and end sem exam AY2021-22.md, student_services/daiict_ac_in_sites_default_files_other_files_student_leave_policy_wef_ay2021_22_.md",
+    "corpus_hits": [
+      {
+        "score": 15,
+        "file": "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md",
+        "snippet": "for medical fitness  test and subsequently, medical fitness certificate is  received from the Hospital for our records. Campus Guest Houses The Institute has built two independent guest houses  for it"
+      },
+      {
+        "score": 12,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": "s.   ##### **6. Certification Requirements**   (AI Literacy Certificate)   To earn the completion certificate, students must submit:   1. **The Research Matrix:** An AI-generated literature review tab"
+      },
+      {
+        "score": 10,
+        "file": "Academic/academic requirement/Ar_Ph D Program_-HSS&Design_wef 2024-25 as of July 2024.md",
+        "snippet": "andidates will be required to submit, for verification, the Certificates of having passed the qualifying examination. Original certificates will be returned to the students and a self- attested copy w"
+      },
+      {
+        "score": 10,
+        "file": "Academic/academic requirement/Ar_Ph D Program_EnggScience_wef 2024-25 as of July 2024.md",
+        "snippet": "andidates will be required to submit, for verification, the Certificates of having passed the qualifying examination. Original certificates will be returned to the students and a self- attested copy w"
+      }
+    ]
+  },
+  "54": {
+    "query": "I want to correct my name in university records. Whom should I contact?",
+    "answer": "The designated privacy officer or administrative contact should be contacted to correct your name in university records. The specific contact details for the privacy officer are not provided in the evidence.",
+    "retrieved_sources": "administration/daiict_ac_in_alumni_data_privacy_policy.md, faculty/staff_list.md, student_services/contact/location_contact_v2.md, Announcement/Semester_Registration/Student Registration Details in UniRP.md, student_services/contact/emergency_contact_details.md",
+    "corpus_hits": [
+      {
+        "score": 19,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": "2   31. Current flux, the equation of continuity, Maxwell’s correction of Ampere’s law, displacement current, Maxwell’s equations of electrodynamics,   32. Magnetic fields due to a current-carrying lo"
+      },
+      {
+        "score": 18,
+        "file": "student_services/contact/location_contact_v2.md",
+        "snippet": " Services\" gap_fixes:   - \"Gap 4 – Full official university name clarified\"   - \"Name change history DA-IICT to DAU documented\"   - \"Q227 – Campus location with geographic detail\" ---  # Location, Con"
+      },
+      {
+        "score": 16,
+        "file": "student_services/medical_assistance_sop.md",
+        "snippet": "rsons trained in first aid from a recognised institution. Incorrect intervention may cause serious harm.  **Signatories:** - Prof. Madhukant Sharma, Resident Warden - Krutika Raval, Head- HR & Adminis"
+      },
+      {
+        "score": 14,
+        "file": "administration/daiict_ac_in_sites_default_files_other_files_public_self_disclosure_2025_pdf.md",
+        "snippet": "aped_date: \"2026-05-31\" team: \"Team E\" source_type: PDF pdf_name: \"UGC Proforma/Public Self-Disclosure\" ---  # UGC Proforma/Public Self-Disclosure  ## Overview  This document is a PDF resource from DA"
+      }
+    ]
+  },
+  "55": {
+    "query": "I have a problem with my fee payment receipt. Which department handles it?",
+    "answer": "For fee payment receipt issues, contact the Fees Section at https://login.dau.ac.in/. For transaction-related queries, email fees_query@dau.ac.in. If the issue is not resolved, contact the Executive Registrar or Dean-Academic Programs as they handle matters related to registration, fees, and results. If unresolved, contact the Ombudsperson at ombud",
+    "retrieved_sources": "Announcement/Fees-Payment/Student%20Login%20Details.md, Announcement/Fees-Payment/How_To_Pay_fees_Autumn_2025-26_onwards.md, administration/daiict_ac_in_table_1_grievance_redressal_authority_students.md, Academic/Registration and  Fees Payment Notice Winter 2025-26.md",
+    "corpus_hits": [
+      {
+        "score": 24,
+        "file": "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md",
+        "snippet": "Faculty In charge: Dr. Hemant Patil The speech lab works on problems related to using  information hidden in speech and creating an interface  between human speech and computer for certain important  "
+      },
+      {
+        "score": 19,
+        "file": "Announcement/Fees-Payment/Student%20Login%20Details.md",
+        "snippet": "Source: `Z:/minor project/daiict_documents raw/Announcement/Fees-Payment/Student%20Login%20Details.pdf`  ## Page 1  Student Login INFORMATION FOR STUDENT LOGIN  ## Page 2  User Name and Password Usern"
+      },
+      {
+        "score": 17,
+        "file": "Announcement/Fees-Payment/How_To_Pay_fees_Autumn_2025-26_onwards.md",
+        "snippet": "# How_To_Pay_fees_Autumn_2025-26_onwards  Source: `Z:/minor project/daiict_documents raw/Announcement/Fees-Payment/How_To_Pay_fees_Autumn_2025-26_onwards"
+      },
+      {
+        "score": 16,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/NRI_Foreign.md",
+        "snippet": "niques, and using computers to analyze and solve scientific problems with applications in engineering and social sciences. In Computational Science, unlike the traditional theoretical and experimental"
+      }
+    ]
+  },
+  "72": {
+    "query": "I received 21 marks in a subject where I expected at least 35. What is the difference between answer-sheet inspection, rechecking and re-evaluation? Can my marks decrease after applying? Tell me the deadlines and applicable fees.",
+    "answer": "- Answer-sheet inspection: Not mentioned in the provided evidence. - Rechecking: Not mentioned in the provided evidence. - Re-evaluation: Not mentioned in the provided evidence. - Can marks decrease after applying: Not mentioned in the provided evidence. - Deadlines: Not mentioned in the provided evidence. - Applicable fees: Not mentioned in the pr",
+    "retrieved_sources": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md, student_services/rules/student_leave_policy.md, Academic Rules-Guidelines/Student Leave Policy insem and end sem exam AY2021-22.md, student_services/daiict_ac_in_sites_default_files_other_files_student_leave_policy_wef_ay2021_22_.md, Academic/Course/Course_Files_Winter_2025_26/Winter_2025_26_Individual_Course_Files/DS612-Interactive_Data_Visualization-winter26 - Bhaskar Chaudhury.md",
+    "corpus_hits": [
+      {
+        "score": 76,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": "t: PC 753 Fundamentals of Filmmaking for MDes CD   1   have received in course ‘Multi-modal storytelling’, technical and creative inputs during ‘Basics of Photography’ and ‘Image, Text, Sound’ course "
+      },
+      {
+        "score": 54,
+        "file": "Academic/academic requirement/Ar_Ph D Program_-HSS&Design_wef 2024-25 as of July 2024.md",
+        "snippet": "me) **– MSc|80|20|48|5-6|6| |**Regular(Full-time) **– MA|80|21 to 24|48|5-6|6| |**Regular (Full-time)**–<br>BTech/BE/MCA|80|24|48|5-6|6| |**Sponsored/External (Part-time)**–<br>MTech/ME/MS/MPhil|<br>7"
+      },
+      {
+        "score": 51,
+        "file": "Academic/academic requirement/Ar_Ph D Program_EnggScience_wef 2024-25 as of July 2024.md",
+        "snippet": "me) **– MSc|80|20|48|5-6|6| |**Regular(Full-time) **– MA|80|21 to 24|48|5-6|6| |**Regular (Full-time)**–<br>BTech/BE/MCA|80|24|48|5-6|6| |**Sponsored/External (Part-time)**–<br>MTech/ME/MS/MPhil|<br>7"
+      },
+      {
+        "score": 47,
+        "file": "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md",
+        "snippet": "strar is officially the custodian  of all records and funds received by the Institute.  (S) he is also the Member Secretary of the Board  of Governors, Academic Council, and also of the  Finance and A"
+      }
+    ]
+  },
+  "78": {
+    "query": "I found two different tuition fee amounts on two DAIICT documents. One document appears older, while the other has no publication date. Which one should I trust? Explain how you determine the latest applicable fee instead of guessing.",
+    "answer": "Check the publication date and the academic year mentioned in the documents. The latest applicable fee is determined by the most recent document that specifies the academic year it applies to. If one document has a publication date and the other does not, the one with the publication date is more reliable. If both documents mention the same academi",
+    "retrieved_sources": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/All_India.md, Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_IT/Admissions.md, Admissions/Admissions/POSTGRADUATE PROGRAMS/MDES_IUXD/Admissions.md, Announcement/Fees-Payment/Student%20Login%20Details.md, Academic/Registration and  Fees Payment Notice Winter 2025-26.md",
+    "corpus_hits": [
+      {
+        "score": 85,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": "cts of social life. However, the advent of modernity has profoundly changed South Asian society. Colonial modernity has catalyzed socially and politically important changes in its social fabric, thus "
+      },
+      {
+        "score": 79,
+        "file": "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md",
+        "snippet": "exure 1\t 33  5 Vision To help build a knowledge-led society founded on intellectual competitiveness for global leadership. Mission To become a first choice academic institute having high caliber stude"
+      },
+      {
+        "score": 67,
+        "file": "Admissions/Admissions/DUAL PROGRAMS/BS_MS_IT/Admissions.md",
+        "snippet": "s the full spectrum of modern computing systems—from strong foundations in programming and core IT systems to advanced cloud platforms, cybersecurity, and scalable enterprise technologies. Progressive"
+      },
+      {
+        "score": 66,
+        "file": "programs_of_study/dual_degree_programs/bs_ms_in_data_science_and_artificial_intelligence.md",
+        "snippet": "gorous Modelling & Systems Thinking** — Strong mathematical foundations combined with scalable, production-ready AI systems. - **Advanced & Trustworthy AI** — Modern machine learning, generative and a"
+      }
+    ]
+  },
+  "82": {
+    "query": "Can an outsider enter the DAIICT campus to meet a student? What is the visitor registration procedure, what identification is required, and are there restrictions on visiting hours?",
+    "answer": "The evidence does not provide specific information on the visitor registration procedure, required identification, or visiting hours for outsiders entering the DAIICT campus.",
+    "retrieved_sources": "administration/daiict_ac_in_sites_default_files_other_files_da_iict_vehicle_rules_for_students_.md, Academic/Committees_T&R_2024-25%20updated.md, Announcement/ICT Policy/printing policy and all ict.md, Academic Rules-Guidelines/Examinations Related/Rules &Guidelines for Conducting written examination for Person with Benchmark Disabilities.md, student_services/rules/vehicle_rules_for_students.md",
+    "corpus_hits": [
+      {
+        "score": 39,
+        "file": "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md",
+        "snippet": "n pursuant to the basic objectives to create and  maintain centers of excellence, the Dhirubhai Ambani  Institute of Information and Communication Technology  (DA-IICT) has been established at Gandhin"
+      },
+      {
+        "score": 38,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": "e used to narrate actual journey of entrepreneurs and their enterprises (both successes and failures) having a mix of start-ups/corporates.   ###### **Reference Book(s):**   - 1) Innovation and Entrep"
+      },
+      {
+        "score": 32,
+        "file": "student_services/rules/UGC-Regulations-for-Curbing-Ragging.md",
+        "snippet": "higher educational institutions, whether located within the campus or outside, and to all means of transportation of students, whether public or private, accessed by students for the pursuit of studie"
+      },
+      {
+        "score": 30,
+        "file": "Admissions/Admissions/DUAL PROGRAMS/BS_MS_AI/Admissions.md",
+        "snippet": "grade AI systems that are explainable, scalable, and human-centered. Detailed program structure can be found here . Program Brochure Download The program follows a multi-exit framework aligned with th"
+      }
+    ]
+  },
+  "83": {
+    "query": "I want to use the library, computer laboratories, sports facilities and gym during weekends and examination periods. Give me their operating hours, access conditions and any restrictions.",
+    "answer": "- **Library**: Operating hours and access conditions not found in the provided evidence. - **Computer Laboratories**: Access is restricted to activities related to academic purposes. Prohibited activities include playing games, locking screens, breaking system security, and attempting to capture passwords. Users must report malfunctions and should ",
+    "retrieved_sources": "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md, Academic Rules-Guidelines/Examinations Related/Examination Rules for Students.md, Announcement/ICT Policy/printing policy and all ict.md",
+    "corpus_hits": [
+      {
+        "score": 46,
+        "file": "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md",
+        "snippet": "ner in teaching, learning  and research activities. RC is housed in its Wi-Fi  enabled two buildings covering an area of about 16000  square feet which can accommodate about 300 users  at a time. The "
+      },
+      {
+        "score": 45,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": "cs) in~~<br>~~Interaction Design~~|2-0-2-3|Core| |MI616|<br>User Interface Design|2-0-4-4|Core|    |**SEMESTER**|**II**||| |---|---|---|---| |**MSc (AA)**|||| |MA621|Programming for Geodata Processing"
+      },
+      {
+        "score": 28,
+        "file": "programs_of_study/dual_degree_programs/bs_ms_in_information_technology.md",
+        "snippet": "echnology: What Does It Include?  Information Technology focuses on the design, development, deployment, and management of software and digital systems that power modern organisations.  It includes ar"
+      },
+      {
+        "score": 24,
+        "file": "programs_of_study/undergraduate_programs/b_tech_ict.md",
+        "snippet": ". | | PO4 | **Conduct investigations of complex problems:** Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the"
+      }
+    ]
+  },
+  "92": {
+    "query": "My name is spelled differently on my Aadhaar card, university records and semester marksheet. I want to correct my university records before graduation. What documents are required, and which office handles this?",
+    "answer": "To correct your university records, you will need to submit the following documents:  - Aadhaar card - University records with the incorrect name - Semester marksheet with the incorrect name - Proof of name change, if applicable  The Registrar’s Office handles such requests and processes document corrections. The exact procedure for name correction",
+    "retrieved_sources": "Academic/Student Document Service.md, student_services/alumni/alumni_document_service.md, scholarships DAIICT 2026/HEST_Scholarships_for_B.Tech..md, scholarships DAIICT 2026/UGPG_Cybage_Khushboo_Scholarships.md, administration/daiict_ac_in_nep_2020.md",
+    "corpus_hits": [
+      {
+        "score": 42,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": "ng|3-0-2-4|Technical Elective|    ### **DAIICT**   **Course Name:** Approaches to Indian Society **Course Code:** HM106 **Credit:** 3-0-0-3 **Semester:** Winter Semester 2026 **Course Instructors:** D"
+      },
+      {
+        "score": 42,
+        "file": "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md",
+        "snippet": "lty-Handbook.pdf\" category: \"faculty\"  source_type: PDF pdf_name: \"Policies/Faculty Handbook\" ---  # Policies/Faculty Handbook  ## Overview  This document is a PDF resource from DA-IICT / DAU. Content"
+      },
+      {
+        "score": 30,
+        "file": "Academic/academic requirement/Ar_Ph D Program_-HSS&Design_wef 2024-25 as of July 2024.md",
+        "snippet": "om the Dean (Academic Programs) as indicated above, his/her name is liable to be struck off from the rolls of the Institute.   - c) A student who registers for a semester after having withdrawn in pre"
+      },
+      {
+        "score": 30,
+        "file": "Academic/academic requirement/Ar_Ph D Program_EnggScience_wef 2024-25 as of July 2024.md",
+        "snippet": "om the Dean (Academic Programs) as indicated above, his/her name is liable to be struck off from the rolls of the Institute.   - c) A student who registers for a semester after having withdrawn in pre"
+      }
+    ]
+  },
+  "97": {
+    "query": "I found three different hostel fee amounts on the college website, an admission brochure and a student WhatsApp group. One says ₹45,000, another says ₹52,000 and the third says ₹48,000. Which is correct? Don't give me a generic answer. Compare the sources, identify their dates and explain what I should rely on.",
+    "answer": "The correct hostel fee depends on the program and year of admission, as different programs and admission years have different fee structures. Here is a breakdown:  - ₹35,000 per semester for M.Sc. in Data Science (Source 1, 2025-26). - ₹37,800 per semester for B.Tech CS & AI (Source 9, 2025-26). - ₹2,00,000 per year for double occupancy and ₹1,60,0",
+    "retrieved_sources": "programs_of_study/postgraduate_programs/m_sc_data_science.md, programs_of_study/dual_degree_programs/bs_ms_in_data_science_and_artificial_intelligence.md, Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/Gujarat.md, programs_of_study/dual_degree_programs/bs_ms_in_information_technology.md, Admissions/Admissions/DUAL PROGRAMS/BS_MS_IT/Admissions.md",
+    "corpus_hits": [
+      {
+        "score": 102,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": "cts of social life. However, the advent of modernity has profoundly changed South Asian society. Colonial modernity has catalyzed socially and politically important changes in its social fabric, thus "
+      },
+      {
+        "score": 78,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "snippet": "successful completion The detailed Program structure can be found here Program Brochure Download Total seats: 30 A Bachelor’s degree holder from a recognized University in any relevant or allied disci"
+      },
+      {
+        "score": 69,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/NRI_Foreign.md",
+        "snippet": "iche only if they have certain performance capabilities not found in conventional CSE and/or ECE graduates. For details of the program click [**here**](/btech-ict).  ### Program Brochure  [Download](/"
+      },
+      {
+        "score": 69,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ECE/NRI_Foreign.md",
+        "snippet": "iche only if they have certain performance capabilities not found in conventional CSE and/or ECE graduates. For details of the program click [**here**](/btech-ict).  ### Program Brochure  [Download](/"
+      }
+    ]
+  },
+  "99": {
+    "query": "What are the different types of UG Institute Fellowships at DAU and how many fellowships are there in each type?",
+    "answer": "The specific types of UG Institute Fellowships at DAU and the number of fellowships in each type are not found in the evidence.",
+    "retrieved_sources": "website/daiict_ac_in_mtech_ict_all_india_category.md, Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/All_India.md, Admissions/Admissions/DUAL PROGRAMS/BS_MS_AI/Admissions.md, Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_IT/Admissions.md, Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+    "corpus_hits": [
+      {
+        "score": 33,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": "nal modes of life? If so, in what ways pre-modern India was different from the present one? What sort of changes did colonialism bring about in Indian society? Is there an inherent civilizational dyna"
+      },
+      {
+        "score": 31,
+        "file": "programs_of_study/undergraduate_programs/b_tech_ict.md",
+        "snippet": "ctronic circuits and components. In a nutshell, it contains different circuit laws, network theorems, the concept of a linear time-invariant system, different sources, semiconductor diode, transistors"
+      },
+      {
+        "score": 30,
+        "file": "programs_of_study/dual_degree_programs/bs_ms_in_data_science_and_artificial_intelligence.md",
+        "snippet": "ource availability. - Students must select courses from two different domains listed under the \"Domains & Applied Analytics\" category.  ### Semester-wise Courses  Year I: Foundations  | | | | | | --- "
+      },
+      {
+        "score": 30,
+        "file": "scholarships DAIICT 2026/B.Tech._Institute_Fellowships.md",
+        "snippet": "students at the time of admissions will be awarded multiple different fellowships namely rank based (JEE AIR and ACPC), only girl students (JEE AIR and ACPC rank) and out station school board toppers."
+      }
+    ]
+  },
+  "102": {
+    "query": "What do I need to submit to claim the Other State Board Toppers Fellowship?",
+    "answer": "- Submit the certificate from your respective board to claim the Other State Board Toppers fellowship.",
+    "retrieved_sources": "scholarships DAIICT 2026/B.Tech._Institute_Fellowships.md, Admissions/Admissions/PHD PROGRAMS/PHD_Regular_Part_Time/Admissions.md, scholarships DAIICT 2026/BS-MS_Institute_Fellowships.md, scholarships DAIICT 2026/Jai_Jhulelal_Scholarships_for_B.Tech._Students.md",
+    "corpus_hits": [
+      {
+        "score": 29,
+        "file": "scholarships DAIICT 2026/B.Tech._Institute_Fellowships.md",
+        "snippet": "estored from the succeeding semester.  The students have to submit the certificate from their respective board to claim the Other State Board Toppers fellowship.  ### Other conditions  - The student s"
+      },
+      {
+        "score": 25,
+        "file": "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md",
+        "snippet": "1 Application Procedure • CPDA grant applications should be submitted  to Dean (Research) by e-mail. For conferences,  the following information should be included: (a)  conference dates and location;"
+      },
+      {
+        "score": 23,
+        "file": "administration/daiict_ac_in_sites_default_files_other_files_general_service_condition_employee_.md",
+        "snippet": " Enquiry and appoint a person to conduct the Enquiry and to submit Report for consideration of the appointing authority.  i. The Enquiry Officer may be one of the staff members of the Institute or fro"
+      },
+      {
+        "score": 21,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": "semester if the project, the lab and the homework that they submit is their own work, which they fully understand.   > 3Students will be evaluated on their proactiveness and active participation in th"
+      }
+    ]
+  },
+  "104": {
+    "query": "Compare the annual family income limit of the Cybage Khushboo scholarship and the HEST scholarship.",
+    "answer": "- Cybage Khushboo Scholarship: Annual family income limit is less than ₹5.00 lakh per annum. - HEST Scholarship: Annual family income limit is maximum ₹3.00 lakh per annum.",
+    "retrieved_sources": "scholarships DAIICT 2026/UGPG_Cybage_Khushboo_Scholarships.md, scholarships DAIICT 2026/HEST_Scholarships_for_B.Tech..md, administration/daiict_ac_in_nep_2020.md",
+    "corpus_hits": [
+      {
+        "score": 38,
+        "file": "scholarships DAIICT 2026/UGPG_Cybage_Khushboo_Scholarships.md",
+        "snippet": "lass X to Bachelor’s Degree final examinations. - The total annual income of the student’s family should be less than 5.00 lakh per annum . - The students residing in Ahmedabad, Gandhinagar, Anand, Kh"
+      },
+      {
+        "score": 30,
+        "file": "scholarships DAIICT 2026/HEST_Scholarships_for_B.Tech..md",
+        "snippet": "minimum of 225 marks (out of 300) in PCM theory Subjects. - Annual Family income maximum would be ₹ 3,00,000/- - Student will be allowed to avail MYSY/CMSS Scholarship over and above this \"HEST Schola"
+      },
+      {
+        "score": 30,
+        "file": "scholarships DAIICT 2026/M.Des._Scholarships.md",
+        "snippet": " Merit-cum-Means Scholarships | SPI score: 7/10 and above + annual family income# below ₹ 6.00 lakh. | 70% of the semester tuition fee | | Three (3) | Merit-cum-Means Scholarships | SPI score: 7/10 an"
+      },
+      {
+        "score": 30,
+        "file": "scholarships DAIICT 2026/M.Sc._(AA)_Scholarships.md",
+        "snippet": " Merit-cum-Means Scholarships | SPI score: 7/10 and above + annual family income# below ₹ 6.00 lakh. | 70% of the semester tuition fee | | Three (3) | Merit-cum-Means Scholarships | SPI score: 7/10 an"
+      }
+    ]
+  },
+  "105": {
+    "query": "How much does a student get per year under the HEST scholarship and what minimum PCM marks are needed?",
+    "answer": "A student gets ₹ 2.4 lakhs per year under the HEST scholarship. The minimum PCM marks needed are 225 out of 300.",
+    "retrieved_sources": "scholarships DAIICT 2026/HEST_Scholarships_for_B.Tech..md, Academic/Minor_RAS_Policy_Document.md, Academic/academic requirement/Ar_Ph D Program_-HSS&Design_wef 2024-25 as of July 2024.md, Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/NRI_Foreign.md",
+    "corpus_hits": [
+      {
+        "score": 39,
+        "file": "scholarships DAIICT 2026/HEST_Scholarships_for_B.Tech..md",
+        "snippet": "o ensure that the benefits of the trust are open to all the students hailing from Gujarat, irrespective of caste, creed, gender, or religion. Without in any way limiting the generality of the main obj"
+      },
+      {
+        "score": 38,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": "nations that is the basis for communication in the society. Students will be expected to reflect upon the Indian society utilizing the readings and lectures.   Course Outcomes: Upon passing the course"
+      },
+      {
+        "score": 37,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/All_India.md",
+        "snippet": "in Computational Science** aims to provide expertise to the students in techniques involved in modelling and simulation of complex and large scale systems, implementation on computers through parallel"
+      },
+      {
+        "score": 37,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/NRI_Foreign.md",
+        "snippet": "in Computational Science** aims to provide expertise to the students in techniques involved in modelling and simulation of complex and large scale systems, implementation on computers through parallel"
+      }
+    ]
+  },
+  "106": {
+    "query": "Who instituted the Jai Jhulelal scholarship, how many students get it and what percentage of tuition fee does it cover?",
+    "answer": "Instituted by Pritmani Nikhil Vasudev, a B.Tech (ICT) 2015 graduate. 4 students receive the scholarship annually. It covers 25% of the semester tuition fee.",
+    "retrieved_sources": "scholarships DAIICT 2026/Jai_Jhulelal_Scholarships_for_B.Tech._Students.md, administration/daiict_ac_in_nep_2020.md, Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/Gujarat.md, faculty/faculty_tenure_v2.md",
+    "corpus_hits": [
+      {
+        "score": 38,
+        "file": "scholarships DAIICT 2026/Jai_Jhulelal_Scholarships_for_B.Tech._Students.md",
+        "snippet": "ANDHINAGAR Jai Jhulelal Scholarships for B.Tech. students ( Instituted by Pritmani Nikhil Vasudev, B.Tech (ICT) 2015 Graduate )  **DHIRUBHAI AMBANI**  **INSTITUTE OF INFORMATION AND COMMUNICATION TECH"
+      },
+      {
+        "score": 28,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": "tion, report and viva: 30%   ###### **Textbook:**   - i. A. Jain, A. Ross and K. Nandakumar,  Introduction to Biometrics, first edition, Springer 2011, ISBN number: 978-0-387-77326-1   ###### **Refere"
+      },
+      {
+        "score": 28,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/All_India.md",
+        "snippet": ". Additionally, DAU also offers scholarships that have been instituted by its alumni. * Aspirants to the PhD program can benefit from the various fellowships available at the Institute.  ### Financial"
+      },
+      {
+        "score": 28,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ECE/All_India.md",
+        "snippet": ". Additionally, DAU also offers scholarships that have been instituted by its alumni. * Aspirants to the PhD program can benefit from the various fellowships available at the Institute.  ### Financial"
+      }
+    ]
+  },
+  "108": {
+    "query": "What is the application fee for B.Tech DAFS category applicants?",
+    "answer": "The application fee for B.Tech DAFS category applicants is USD $150.",
+    "retrieved_sources": "scholarships DAIICT 2026/B.Tech._DAFS_Merit_Scholarships.md, Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/BTech_FAQ.md, Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/NRI_Foreign.md, Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/NRI_Foreign.md, Academic/Registration Notice Summer 2025-26.md",
+    "corpus_hits": [
+      {
+        "score": 30,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MTech_ICT/All_India_Category.md",
+        "snippet": "S) Wireless Communication and Signal Processing (WCSP) View Application Important Dates Program Overview Program Structure Placement Statistics Intake Eligibility Selection Process Fees Structure Scho"
+      },
+      {
+        "score": 30,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/NRI_Foreign.md",
+        "snippet": " Notes](#tab-10)  |  |  | | --- | --- | | Filling of online Application Forms commences on | **24 March 2026** | | Last date for receiving completed Application Form for First Round (**Revised**) | 3 "
+      },
+      {
+        "score": 30,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ECE/NRI_Foreign.md",
+        "snippet": " Notes](#tab-10)  |  |  | | --- | --- | | Filling of online Application Forms commences on | **24 March 2026** | | Last date for receiving completed Application Form for First Round (**Revised**) | 3 "
+      },
+      {
+        "score": 30,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/NRI_Foreign.md",
+        "snippet": " Notes](#tab-10)  |  |  | | --- | --- | | Filling of online Application Forms commences on | **24 March 2026** | | Last date for receiving completed Application Form for First Round (**Revised**) | 3 "
+      }
+    ]
+  },
+  "109": {
+    "query": "What minimum JEE Main percentile is required for NRI students who passed their 12th from India?",
+    "answer": "A minimum score of 80 percentile in JEE (Main) 2026 is required for NRI students who passed their 12th from India.",
+    "retrieved_sources": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/NRI_Foreign.md, Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/BTech_FAQ.md, programs_of_study/dual_degree_programs/bs_ms_in_data_science_and_artificial_intelligence.md, Admissions/Admissions/DUAL PROGRAMS/BS_MS_AI/Admissions.md",
+    "corpus_hits": [
+      {
+        "score": 45,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/NRI_Foreign.md",
+        "snippet": "es besides the usual ICT courses. The student must obtain a minimum CPI of 6.5 after completion of third Semester to continue in the program failing which she/he will be moved to the B.Tech. (ICT) Pro"
+      },
+      {
+        "score": 45,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ECE/NRI_Foreign.md",
+        "snippet": "es besides the usual ICT courses. The student must obtain a minimum CPI of 6.5 after completion of third Semester to continue in the program failing which she/he will be moved to the B.Tech. (ICT) Pro"
+      },
+      {
+        "score": 45,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/NRI_Foreign.md",
+        "snippet": "es besides the usual ICT courses. The student must obtain a minimum CPI of 6.5 after completion of third Semester to continue in the program failing which she/he will be moved to the B.Tech. (ICT) Pro"
+      },
+      {
+        "score": 45,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_Honours_ICT/NRI_Foreign.md",
+        "snippet": "es besides the usual ICT courses. The student must obtain a minimum CPI of 6.5 after completion of third Semester to continue in the program failing which she/he will be moved to the B.Tech. (ICT) Pro"
+      }
+    ]
+  },
+  "112": {
+    "query": "How many ACPC vacant quota seats are there in B.Tech ICT for 2026-27 and when is the counselling at DAU campus?",
+    "answer": "ACPC vacant quota seats for B.Tech ICT for 2026-27 are not specified in the evidence. Counselling at DAU campus is from 31 July 2026 to 01 August 2026.",
+    "retrieved_sources": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ECE/BTech_FAQ.md, Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/BTech_FAQ.md, Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ICT/Gujarat.md, Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_IT/Admissions.md, Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+    "corpus_hits": [
+      {
+        "score": 34,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_Honours_ICT/All_India.md",
+        "snippet": "le the study and analysis of abstract concepts and to model many real life problems mathematically, algorithmic thinking would provide ways to solve these mathematical problems in an automated way and"
+      },
+      {
+        "score": 34,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_Honours_ICT/NRI_Foreign.md",
+        "snippet": "le the study and analysis of abstract concepts and to model many real life problems mathematically, algorithmic thinking would provide ways to solve these mathematical problems in an automated way and"
+      },
+      {
+        "score": 34,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ICT/All_India.md",
+        "snippet": "le the study and analysis of abstract concepts and to model many real life problems mathematically, algorithmic thinking would provide ways to solve these mathematical problems in an automated way and"
+      },
+      {
+        "score": 34,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ICT/NRI_Foreign.md",
+        "snippet": "le the study and analysis of abstract concepts and to model many real life problems mathematically, algorithmic thinking would provide ways to solve these mathematical problems in an automated way and"
+      }
+    ]
+  },
+  "116": {
+    "query": "What are the number of questions and marking scheme of the DAU entrance test for BS-MS IT?",
+    "answer": "The number of questions for the DAU entrance test for BS-MS IT is not specified in the evidence. Marking scheme: For each correct answer, +4 marks will be awarded, and for each incorrect answer, -1 mark will be deducted. Negative marking is present, but there is no section-wise cutoff.",
+    "retrieved_sources": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md, Admissions/Admissions/POSTGRADUATE PROGRAMS/MTech_ICT/All_India_Category.md, Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_IT/Admissions.md, Admissions/Admissions/DUAL PROGRAMS/BS_MS_AI/Admissions.md",
+    "corpus_hits": [
+      {
+        "score": 36,
+        "file": "Admissions/Admissions/DUAL PROGRAMS/BS_MS_AI/Admissions.md",
+        "snippet": "ercentages indicated represent maximum ceilings. The actual number of seats filled under a channel may vary depending on the applicant pool and merit. 2.1 DAU Entrance Test — Maximum 30% of Approved I"
+      },
+      {
+        "score": 36,
+        "file": "Admissions/Admissions/DUAL PROGRAMS/BS_MS_IT/Admissions.md",
+        "snippet": "ercentages indicated represent maximum ceilings. The actual number of seats filled under a channel may vary depending on the applicant pool and merit. 2.1 DAU Entrance Test — Maximum 30% of Approved I"
+      },
+      {
+        "score": 33,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "snippet": " for all, Water harvesting, Coal and Petroleum. Mathematics Number Systems Real Numbers: Euclid’s division Lemma, Fundamental Theorem of Arithmetic, proof of the results- irrationality of √2,√3,√5 dec"
+      },
+      {
+        "score": 32,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": "urse Plan**<sup>**1**</sup> **:**   |**Units**|**Topics**|**Number of**<br>**Lectures**| |---|---|---| |Preliminaries|Representation of data on a computer, data types & array and<br>linked list repres"
+      }
+    ]
+  },
+  "117": {
+    "query": "What are the sectional weightages in the M.Sc. (IT) entrance test?",
+    "answer": "- Mathematics (10+2 standard): 30% - Quantitative aptitude and Logical Reasoning: 20% - C Programming: 30% - English Comprehension: 20%",
+    "retrieved_sources": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_IT/Admissions.md, Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md",
+    "corpus_hits": [
+      {
+        "score": 19,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_IT/Admissions.md",
+        "snippet": "on: 90 minutes Pattern: Multiple-choice answers. Weightage: sectional weights are as given below: Mathematics (10+2 standard) 30% Quantitative aptitude and Logical Reasoning 20% C Programming 30% Engl"
+      },
+      {
+        "score": 18,
+        "file": "Admissions/Admissions/PHD PROGRAMS/Visvesvaraya_PHD_Scheme/Admissions.md",
+        "snippet": "# Visvesvaraya_PHD_Scheme  About the Scheme Eligibility Criteria Selection Process List of Beneficiaries Visvesvaraya Ph.D. scheme has been initiated by the Go"
+      },
+      {
+        "score": 18,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "snippet": "# MSC_AA  PG Programs displayNone Postgraduate Admissions M.Tech. (ICT) M.Sc. (IT) M.Sc. (Agriculture Analytics) M.Sc. (Data Science) M.Des. Vi"
+      },
+      {
+        "score": 18,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md",
+        "snippet": "# MSC_DS  PG Programs displayNone Postgraduate Admissions M.Tech. (ICT) M.Sc. (IT) M.Sc. (Agriculture Analytics) M.Sc. (Data Science) M.Des. Vi"
+      }
+    ]
+  },
+  "118": {
+    "query": "Which institutes jointly offer the M.Sc. Agriculture Analytics program with DAU?",
+    "answer": "- Anand Agriculture University - Indian Institute of Remote Sensing (IIRS), Dehradun  The evidence does not mention any other institutes jointly offering the M.Sc. Agriculture Analytics program with DAU.",
+    "retrieved_sources": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md, programs_of_study/postgraduate_programs/m_sc_agriculture_analytics.md, placements/daiict_ac_in_sites_default_files_other_files_placement_brochure_2025_26_pdf.md, placements/placement_statistics_2025_26_v2.md",
+    "corpus_hits": [
+      {
+        "score": 39,
+        "file": "programs_of_study/postgraduate_programs/m_sc_agriculture_analytics.md",
+        "snippet": "agriculture-analytics) The M.Sc. (Agriculture Analytics) is Jointly offered by DA-IICT, Anand Agriculture University and Indian Institute of Remote Sensing (IIRS, Dehradun) with active participation o"
+      },
+      {
+        "score": 35,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "snippet": "Dehradun ( https://www.iirs.gov.in/ ), premier universities/Institutes in ICT, Agriculture and Space Technology domain, respectively. The program is aimed at nurturing students, with insights and the "
+      },
+      {
+        "score": 28,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md",
+        "snippet": "rams students. Is the M.Sc. degree recognized by government institutes/organizations? DA-IICT is recognized by UGC, hence all the degrees awarded by DA-IICT are recognized by all agencies. Can I do M."
+      },
+      {
+        "score": 26,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": "s' Theorem, Random Variables,<br>Types of Random Variables, Jointly Distributed Random Variables,<br>Expectation, Variance, Sums of Random Variables, Covariance, Markov's and<br>Chebyshev's Inequality"
+      }
+    ]
+  },
+  "119": {
+    "query": "What is the maximum age limit and total number of seats for M.Sc. (Agriculture Analytics)?",
+    "answer": "Total number of seats for M.Sc. (Agriculture Analytics) is not specified in the provided evidence. Maximum age limit for M.Sc. (Agriculture Analytics) is not specified in the provided evidence.",
+    "retrieved_sources": "programs_of_study/undergraduate_programs/b_tech_ict.md, programs_of_study/postgraduate_programs/m_sc_agriculture_analytics.md, Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md, scholarships DAIICT 2026/M.Sc._(AA)_Scholarships.md",
+    "corpus_hits": [
+      {
+        "score": 39,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "snippet": " above educational qualification are also welcome to apply. Maximum age limit is 45 years as on last date of filling the application form. The decision of the concerned authorities of DAU (Formerly DA"
+      },
+      {
+        "score": 37,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": "times. Heap Sort, Bubble Sort, etc.|9| |Order<br>Statistics|Maximum and minimum elements of a set, finding median,<br>searching for an element of a given rank, finding the rank of a<br>given element, "
+      },
+      {
+        "score": 35,
+        "file": "programs_of_study/dual_degree_programs/bs_ms_in_data_science_and_artificial_intelligence.md",
+        "snippet": "the following channels. The percentages indicated represent maximum ceilings. The actual number of seats filled under a channel may vary depending on the applicant pool and merit.  #### **2.1 DAU Entr"
+      },
+      {
+        "score": 34,
+        "file": "programs_of_study/postgraduate_programs/m_sc_agriculture_analytics.md",
+        "snippet": ": \"Programs_of_Study\" subcategory: \"Postgraduate Programs\" page_type: \"Program Page\" ---  # Overview  [Application Process](https://www.daiict.ac.in/admissions-msc-agriculture-analytics) The M.Sc. (Ag"
+      }
+    ]
+  },
+  "120": {
+    "query": "How is the final merit list prepared for M.Sc. (Agriculture Analytics) and what is the weightage of entrance test, interview and academic marks?",
+    "answer": "The final merit list for M.Sc. (Agriculture Analytics) is prepared based on the performance in the Entrance Test, Interview, and Academic Credentials. The weightage of each component is not specified in the evidence.",
+    "retrieved_sources": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md, scholarships DAIICT 2026/M.Sc._(AA)_Scholarships.md, Admissions/Admissions/PHD PROGRAMS/PHD_Regular_Part_Time/Admissions.md, programs_of_study/postgraduate_programs/m_sc_agriculture_analytics.md, Academic/academic requirement/Ar_M Sc (AA)_wef 2022-23.md",
+    "corpus_hits": [
+      {
+        "score": 61,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "snippet": "ination is eligible to apply. Candidates appearing in their final year Degree examination and expecting to complete it by July 2026 may also apply. However, their final admission will be subject to th"
+      },
+      {
+        "score": 52,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md",
+        "snippet": "athematics as a main subject. Candidates appearing in their final degree examination and expecting to complete it by July 2026 may also apply. However, their final admission will be subject to obtaini"
+      },
+      {
+        "score": 51,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": ">Grading Policy|Tutorials: 20%, Insem 1: 20%, Insem 2: 20%, Final: 40%| |Course<br>Materials/<br>References|Discrete mathematics and its applications, Kenneth H Rosen, Tata McGrawHill,<br>2011.<br>Ele"
+      },
+      {
+        "score": 47,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MTech_ICT/All_India_Category.md",
+        "snippet": "ree in Electronics / Physics. Candidates appearing in their final degree examination and expecting to complete it by July 2026 may also apply. However, their final admission will be subject to the con"
+      }
+    ]
+  },
+  "121": {
+    "query": "How many questions are there in the M.Sc. (AA) entrance test and is there negative marking?",
+    "answer": "Number of questions: Not found. Negative marking: No.",
+    "retrieved_sources": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md, Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_IT/Admissions.md, Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+    "corpus_hits": [
+      {
+        "score": 33,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "snippet": "e aptitude, and logical reasoning. Pattern: Multiple choice questions (MCQ) from three sections – Mathematics, Science and Logical Reasoning. Exam Duration: 90 minutes Weightage: A total of 45 questio"
+      },
+      {
+        "score": 33,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_IT/Admissions.md",
+        "snippet": "anies like Google, Microsoft, Oracle, Amazon, TCS, KPMG and many more. Please visit the placement section of the website for the details. Is a BCA student eligible for admission in Data science? Can I"
+      },
+      {
+        "score": 30,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": "the topological spaces.   - Understand a new perspective on many of the ideas studied in Real Analysis.   - Represent complex numbers algebraically and geometrically   - Analyze limit, continuity and "
+      },
+      {
+        "score": 28,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md",
+        "snippet": "reasoning, and basic programming. Pattern : Multiple choice questions (MCQ) from four sections: Mathematics, Statistics, Basic Computer Science (programming), and Quantitative Aptitude. Exam Duration "
+      }
+    ]
+  },
+  "124": {
+    "query": "What is the minimum percentage required for M.Des. admission and which professional diplomas are considered?",
+    "answer": "Minimum percentage required for M.Des. admission is 55% in the last qualifying degree/examination. Professional diplomas considered are from nationally recognized institutions such as NID, NIFT, CEPT, IDC.",
+    "retrieved_sources": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MDES_IUXD/Admissions.md, programs_of_study/postgraduate_programs/m_des_intelligent_user_experience_design.md, scholarships DAIICT 2026/M.Des._Scholarships.md, programs_of_study/postgraduate_programs/m_des_communication_design.md",
+    "corpus_hits": [
+      {
+        "score": 34,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MDES_IUXD/Admissions.md",
+        "snippet": " Aptitude Test (DAT) to be conducted by DAU and on securing minimum 40% score will be selected for interview. Design Aptitude Test (DAT) may be conducted at selected centers all over the country or on"
+      },
+      {
+        "score": 33,
+        "file": "Admissions/Admissions/DUAL PROGRAMS/BS_MS_IT/Admissions.md",
+        "snippet": "equivalent) with Mathematics as a compulsory subject with a minimum aggregate of 60% or its equivalent. All admissions are provisional until documents are successfully verified. 2. Seat Allocation Fra"
+      },
+      {
+        "score": 29,
+        "file": "Academic/academic requirement/Ar_Ph D Program_-HSS&Design_wef 2024-25 as of July 2024.md",
+        "snippet": ") category registration, the student must be residential, a minimum of 3 years from the time of first semester registration for a duly approved course programme and pay the prescribed tuition and othe"
+      },
+      {
+        "score": 29,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/NRI_Foreign.md",
+        "snippet": "es besides the usual ICT courses. The student must obtain a minimum CPI of 6.5 after completion of third Semester to continue in the program failing which she/he will be moved to the B.Tech. (ICT) Pro"
+      }
+    ]
+  },
+  "129": {
+    "query": "Compare the tuition fee per semester of M.Tech. (ICT) and M.Sc. (Agriculture Analytics).",
+    "answer": "The tuition fee for the M.Tech. (ICT) program is not specified in the provided evidence. The tuition fee for the M.Sc. (Agriculture Analytics) program is partially specified, with details on scholarships but no exact fee amount given.",
+    "retrieved_sources": "placements/placement_statistics_2025_26_v2.md, placements/daiict_ac_in_sites_default_files_other_files_placement_brochure_2025_26_pdf.md, programs_of_study/postgraduate_programs/postgraduate_programs.md, scholarships DAIICT 2026/M.Sc._(AA)_Scholarships.md",
+    "corpus_hits": [
+      {
+        "score": 45,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "snippet": "selling an amount of Rs. 1,50,000/- (Rs. 1,00,000/- towards Tuition Fee for the first semester, Rs. 25,000/- as Caution Deposit (refundable) and Rs. 25,000/- (per semester) as value added course fee) "
+      },
+      {
+        "score": 44,
+        "file": "Academic/Course/Course_Files_Winter_2025_26/Course Booklet of Winter 2025-26.md",
+        "snippet": " will also be exploring video as a technological medium and compare the pros and cons of video production versus the film production with special emphasis on how to work around the restrictions posed "
+      },
+      {
+        "score": 42,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md",
+        "snippet": "selling an amount of Rs. 1,80,000/- (Rs. 1,50,000/- towards Tuition Fee for the First Semester, Rs. 5,000 for Value Added Courses, and Rs. 25,000/- towards a Caution Deposit) - The registration fee is"
+      },
+      {
+        "score": 42,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_Honours_ICT/All_India.md",
+        "snippet": "and Scheduled Tribe will be admitted on relaxed criteria as compared to the general category candidates. In case some of the reserved seats are not filled in, the unfilled seats will be transferred to"
+      }
+    ]
+  },
+  "130": {
+    "query": "Which has more seats, M.Sc. (IT) or M.Sc. (Agriculture Analytics), and by how many?",
+    "answer": "The number of seats for M.Sc. (IT) and M.Sc. (Agriculture Analytics) is not mentioned in the provided evidence.",
+    "retrieved_sources": "placements/daiict_ac_in_sites_default_files_other_files_placement_brochure_2025_26_pdf.md, Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md, placements/placement_statistics_2025_26_v2.md, programs_of_study/postgraduate_programs/m_sc_agriculture_analytics.md",
+    "corpus_hits": [
+      {
+        "score": 32,
+        "file": "programs_of_study/postgraduate_programs/m_sc_agriculture_analytics.md",
+        "snippet": "--- title: \"logo\" url: \"https://www.daiict.ac.in/msc-agriculture-analytics\" category: \"Programs_of_Study\" subcategory: \"Postgraduate Programs\" page_type: \"Program Page\" ---  # Overview  [App"
+      },
+      {
+        "score": 31,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md",
+        "snippet": "irant has access to its programs. Over the last five years, more than 3500 students across UG and PG have benefitted from the various scholarships offered at DAU (Formerly DA-IICT). The Institute offe"
+      },
+      {
+        "score": 31,
+        "file": "programs_of_study/dual_degree_programs/bs_ms_in_data_science_and_artificial_intelligence.md",
+        "snippet": " under this channel shall be based on performance in one or more of the following:  - Joint Entrance Examination – Main 2026 - Common University Entrance Test (UG) 2026 (Mathematics and English) - Joi"
+      },
+      {
+        "score": 30,
+        "file": "placements/daiict_ac_in_sites_default_files_other_files_placement_brochure_2025_26_pdf.md",
+        "snippet": " entrepreneurship across diverse technological domains. For more details: Click Here DAU B.Tech. (Honours in ICT with a minor in Computational Science) program, launched in 2013- 14, trains students t"
+      }
+    ]
+  },
+  "131": {
+    "query": "How many food courts are there on campus and is there a separate one for non-vegetarian food?",
+    "answer": "There is 1 food court on campus. The food court offers both vegetarian and non-vegetarian food options.",
+    "retrieved_sources": "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md, student_services/dean_students_tab.md, student_services/dean_students.md, student_services/contact/contact_us.md",
+    "corpus_hits": [
+      {
+        "score": 25,
+        "file": "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md",
+        "snippet": "age dehazing,  image retrieval, image super resolution, and many more  problems. Lab received funding from DST-SERB. Projects  include integrated surveillance system for suspicious  behaviour analysis"
+      },
+      {
+        "score": 17,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/BTech_FAQ.md",
+        "snippet": "tificial Intelligence (ECE-AI) in NRI & FN category? 09 How many undergraduate programs offered by School of Technology (SoT), Dhirubhai Ambani University (DAU) (formerly DA-IICT)? There are four unde"
+      },
+      {
+        "score": 17,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ECE/BTech_FAQ.md",
+        "snippet": "tificial Intelligence (ECE-AI) in NRI & FN category? 09 How many undergraduate programs offered by School of Technology (SoT), Dhirubhai Ambani University (DAU) (formerly DA-IICT)? There are four unde"
+      },
+      {
+        "score": 17,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/BTech_FAQ.md",
+        "snippet": "tificial Intelligence (ECE-AI) in NRI & FN category? 09 How many undergraduate programs offered by School of Technology (SoT), Dhirubhai Ambani University (DAU) (formerly DA-IICT)? There are four unde"
+      }
+    ]
+  },
+  "132": {
+    "query": "What are the timings of the creche facility at DAU and who can use it?",
+    "answer": "The timings of the creche facility at DAU and who can use it are not found in the provided evidence.",
+    "retrieved_sources": "student_services/placements.md, Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_IT/Admissions.md, Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_AA/Admissions.md, student_services/alumni/alumni_chapter_membership_drive.md, placements/placement_cell_v2.md",
+    "corpus_hits": [
+      {
+        "score": 9,
+        "file": "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md",
+        "snippet": " courses of all academic programmes  run with 1:1 computing facility with campus wide LAN  and WLAN services with bandwidths of 1 GBPS & a 20  MBPS fibre Leased line. Institute Facilities  9 Institute"
+      },
+      {
+        "score": 7,
+        "file": "Announcement/ICT Policy/printing policy and all ict.md",
+        "snippet": "FinalyearM.Techstudentshavetosurrender theDesktop/computing facilitylatestbythirdweekofJune(maximumonemonthafterfinalsemester)andthereafter thesecomputingfacilitieswill beprovided to(newsecondyearbatc"
+      },
+      {
+        "score": 6,
+        "file": "Academic/UG Internships/Rural-Internship/Documents-from-Host-Organizations/Seva-Mandir-overview-without-map.md",
+        "snippet": " (on the outskirts of Udaipur). It primarily functions as a facility for organizing training programs for staff and villagers. This Centre is also shared with other organizations that wish to carry ou"
+      },
+      {
+        "score": 6,
+        "file": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MSC_DS/Admissions.md",
+        "snippet": "eed in data-analytics related job. Is there any scholarship facility available to M.Sc. (DS) students? The Institute will award a limited number of Merit and Merit-Cum-Means Scholarships to the admitt"
+      }
+    ]
+  },
+  "133": {
+    "query": "What is the stipend and travel allowance given in the Summer Research Internship at DAU and are DAU students eligible?",
+    "answer": "Stipend and travel allowance for the Summer Research Internship at DAU are not mentioned in the provided evidence. Eligibility of DAU students for the Summer Research Internship is not mentioned in the provided evidence.",
+    "retrieved_sources": "Admissions/Admissions/POSTGRADUATE PROGRAMS/MTech_ICT/All_India_Category.md, Admissions/Admissions/PHD PROGRAMS/PHD_Regular_Part_Time/Admissions.md, website/daiict_ac_in_mtech_ict_all_india_category.md, Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/All_India.md, administration/daiict_ac_in_nep_2020.md",
+    "corpus_hits": [
+      {
+        "score": 39,
+        "file": "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md",
+        "snippet": "rence attendance should include expenses for  registration, travel, accommodation (including meals),  and local travel. The expenses will be reimbursed as  per actuals subject to a ceiling. All receip"
+      },
+      {
+        "score": 29,
+        "file": "Academic/academic requirement/Ar_M Tech_(ICT)_Program_wef 2022-23 (1).md",
+        "snippet": "sistantships:**   A student may expect financial support by stipend at par with GATE scholarship in the form of Teaching Assistantship based on need and merits. Weightage should be given to the perfor"
+      },
+      {
+        "score": 29,
+        "file": "Academic/academic requirement/Ar_M Tech_(ICT)_Program_wef 2022-23.md",
+        "snippet": "sistantships:**   A student may expect financial support by stipend at par with GATE scholarship in the form of Teaching Assistantship based on need and merits. Weightage should be given to the perfor"
+      },
+      {
+        "score": 27,
+        "file": "Academic/academic requirement/Ar_M Tech_(EC)_Program_wef 2022-23.md",
+        "snippet": "sistantships:**   A student may expect financial support by stipend at par with GATE scholarship in the form of Teaching Assistantship based on need and merits. Weightage should be given to the perfor"
+      }
+    ]
+  },
+  "134": {
+    "query": "Who is the Executive Registrar of DAU and where did he work earlier?",
+    "answer": "Executive Registrar of DAU: Mr. Siddharth Swaminarayan | Email: registrar@dau.ac.in | Phone: 079-68261567, 079-68261700 Previous Work Experience: Not specified in the provided evidence.",
+    "retrieved_sources": "administration/daiict_ac_in_sites_default_files_other_files_public_self_disclosure_2025_pdf.md, faculty/staff_list.md, faculty/regular/faculty_g_venkatesh.md, faculty/regular/faculty_list.md, Academic/Course/Course_Files_Winter_2025_26/Winter_2025_26_Individual_Course_Files/EL469-VLSI_TECHNOLOGY_WINTER2025 26 - Harpreet Singh Jattana.md",
+    "corpus_hits": [
+      {
+        "score": 28,
+        "file": "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md",
+        "snippet": "ng different disciplines. The Director is  supported by the executive registrar in running the  general administration; and is assisted by the three  Deans in running the academic administration of th"
+      },
+      {
+        "score": 23,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_CS_AI/NRI_Foreign.md",
+        "snippet": " applicable from time to time. However, the ISC through the Executive Registrar’s office will guide the candidate regarding the applicable requirements. **NRIs, OCI and PIO card holders do not require"
+      },
+      {
+        "score": 23,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_ECE/NRI_Foreign.md",
+        "snippet": " applicable from time to time. However, the ISC through the Executive Registrar’s office will guide the candidate regarding the applicable requirements. **NRIs, OCI and PIO card holders do not require"
+      },
+      {
+        "score": 23,
+        "file": "Admissions/Admissions/UNDERGRADUATE PROGRAMS/BTech_EVD/NRI_Foreign.md",
+        "snippet": " applicable from time to time. However, the ISC through the Executive Registrar’s office will guide the candidate regarding the applicable requirements. **NRIs, OCI and PIO card holders do not require"
+      }
+    ]
+  },
+  "135": {
+    "query": "Who is the Dean (Research) at DAU and which projects is he offering in Summer Research Internship 2026?",
+    "answer": "Dean (Research) at DAU is Prof. Yash Vasavada. The evidence does not specify which projects he is offering in Summer Research Internship 2026.",
+    "retrieved_sources": "faculty/boards_of_studies_v2.md, student_services/dean_students.md, student_services/dean_students_v2.md, administration/daiict_ac_in_nep_2020.md, student_services/dean_students_tab.md",
+    "corpus_hits": [
+      {
+        "score": 41,
+        "file": "placements/daiict_ac_in_sites_default_files_other_files_placement_brochure_2025_26_pdf.md",
+        "snippet": "ayan Prof. Bhaskar Chaudhury Co-founder and CEO, Unify Apps Dean - Faculty Executive Registrar Dean - Academic Programs Dubai, UAE Dhirubhai Ambani  University Technology (ex-officio) Dhirubhai Ambani"
+      },
+      {
+        "score": 40,
+        "file": "placements/placement_statistics_2025_26_v2.md",
+        "snippet": "45, 1446, 1447, 1448] * **Prof. [cite_start]Maniklal Das:** Dean-Faculty Dhirubhai Ambani University Technology (ex-officio) [cite: 1449, 1450, 1451, 1452] * **Prof. [cite_start]Bhaskar Chaudhury:** D"
+      },
+      {
+        "score": 38,
+        "file": "Academic/UG Internships/Guidlines/Introduction for Summer Research Internship 2005.md",
+        "snippet": "# Introduction for Summer Research Internship 2005  Source: `Z:/minor project/daiict_documents raw/Academic/UG Internships/Guidlines/Introduction for Summer Research "
+      },
+      {
+        "score": 38,
+        "file": "faculty/daiict_ac_in_sites_default_files_other_files_faculty_handbook_pdf.md",
+        "snippet": " the  general administration; and is assisted by the three  Deans in running the academic administration of the  institute.  •  The academic affairs of the institute are overseen  by the Dean (Academi"
+      }
+    ]
+  }
+}

@@ -2,9 +2,15 @@
 title: "People / Alumini / Please provide information for issuance of the Alumni ID Card"
 url: "https://forms.gle/ybqqfjP5rer3KcnN6"
 category: "Student_services"
-
+doc_type: "student_services"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 This document contains the schema and details of the online request form for the official Dhirubhai Ambani University (DAU) Alumni E-card/ID Card.

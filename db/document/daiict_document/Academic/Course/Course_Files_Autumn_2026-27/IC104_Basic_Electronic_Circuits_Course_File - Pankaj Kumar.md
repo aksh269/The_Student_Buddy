@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 # **<u>DA-IICT Gandhinagar</u>** 
 
 

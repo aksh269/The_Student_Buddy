@@ -1,3 +1,14 @@
+---
+doc_type: "student_services"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 ﻿---
 title: "Holiday List 2026"
 url: "https://daiict.ac.in/sites/default/files/other-files/DAU_Holiday-List-2026.pdf"

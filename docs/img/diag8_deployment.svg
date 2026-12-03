@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="310" viewBox="0 0 1020 310" style="font-family:Inter, 'Segoe UI', Arial, sans-serif;background:#FFFFFF;">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E3A5F"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <text x="510" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1E3A5F">Figure 8: System Deployment (Local App + Lightning AI GPU)</text>
+  <rect x="30" y="95" width="185" height="80" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2" filter="url(#shadow)"/>
+  <text x="122.5" y="129.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1E3A5F">Student Browser</text>
+  <text x="122.5" y="149.0" text-anchor="middle" font-size="12" fill="#475569">React + Vite UI</text>  <line x1="215" y1="135" x2="255" y2="135" stroke="#1E3A5F" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="235.0" y="128.0" text-anchor="middle" font-size="11" font-weight="600" fill="#1E3A5F">SSE</text>  <rect x="255" y="95" width="240" height="80" rx="10" fill="#CCFBF1" stroke="#0D9488" stroke-width="2" filter="url(#shadow)"/>
+  <text x="375.0" y="129.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1E3A5F">StudentBuddy App</text>
+  <text x="375.0" y="149.0" text-anchor="middle" font-size="12" fill="#475569">FastAPI, Search, Guardrails</text>  <line x1="495" y1="135" x2="555" y2="135" stroke="#1E3A5F" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="525.0" y="128.0" text-anchor="middle" font-size="11" font-weight="600" fill="#1E3A5F">HTTPS (.env)</text>  <rect x="555" y="65" width="225" height="72" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2" filter="url(#shadow)"/>
+  <text x="667.5" y="95.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1E3A5F">LLM on Lightning GPU</text>
+  <text x="667.5" y="115.0" text-anchor="middle" font-size="12" fill="#475569">Qwen3-14B-AWQ (4096 ctx)</text>  <line x1="495" y1="150" x2="555" y2="190" stroke="#1E3A5F" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="525.0" y="163.0" text-anchor="middle" font-size="11" font-weight="600" fill="#1E3A5F">Optional</text>  <rect x="555" y="162" width="225" height="72" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="2" filter="url(#shadow)"/>
+  <text x="667.5" y="192.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1E3A5F">Reranker on Lightning</text>
+  <text x="667.5" y="212.0" text-anchor="middle" font-size="12" fill="#475569">bge-reranker-v2-m3 (pending)</text>  <rect x="815" y="95" width="175" height="80" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2" filter="url(#shadow)"/>
+  <text x="902.5" y="129.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">Local Indexes</text>
+  <text x="902.5" y="149.0" text-anchor="middle" font-size="12" fill="#475569">ChromaDB + BM25</text>  <g transform="translate(250,265)">
+    <rect x="0" y="0" width="14" height="14" rx="3" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+    <text x="22" y="12" font-size="12" fill="#475569">Existing / Core</text>
+    <rect x="145" y="0" width="14" height="14" rx="3" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+    <text x="167" y="12" font-size="12" font-weight="600" fill="#0D9488">New or Changed in This Project</text>
+    <rect x="385" y="0" width="14" height="14" rx="3" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+    <text x="407" y="12" font-size="12" fill="#D97706">Decision / Gate</text>
+  </g>
+</svg>

@@ -144,8 +144,19 @@ _HEADING_RE = re.compile(
 )
 
 
-def split_document(text):
-    """Split by headings first, then by paragraph and sentence boundaries."""
+def split_document(text, doc_title: str = ""):
+    """Split by structure-aware markdown headers + table preservation (or legacy splitter when RAG_STRUCTURE_CHUNKING=0)."""
+    if os.getenv("RAG_STRUCTURE_CHUNKING", "1").strip().lower() not in {"0", "false", "no"}:
+        from app.services.chunking import chunk_markdown_with_breadcrumbs
+
+        pairs = chunk_markdown_with_breadcrumbs(
+            text=text,
+            doc_title=doc_title,
+            max_chars=CHUNK_SIZE,
+            overlap_chars=CHUNK_OVERLAP,
+        )
+        return [c for c, _ in pairs if c.strip()]
+
     normalized = normalize_text(text)
     if not normalized:
         return []
@@ -219,16 +230,19 @@ File Name: {filename}
 Document:
 {text[:4000]}
 """
-    payload = {
-        "model": resolve_model_name(),
-        "messages": [
-            {"role": "system", "content": "You are a metadata extractor. Return JSON only, strictly matching the requested format."},
-            {"role": "user", "content": prompt}
-        ],
-        "temperature": 0 # Temperature 0 ensures the most deterministic, factual output
-    }
-
     try:
+        if os.getenv("RAG_SKIP_LLM_METADATA", "").strip().lower() in {"1", "true", "yes"}:
+            raise RuntimeError("RAG_SKIP_LLM_METADATA enabled")
+
+        payload = {
+            "model": resolve_model_name(),
+            "messages": [
+                {"role": "system", "content": "You are a metadata extractor. Return JSON only, strictly matching the requested format."},
+                {"role": "user", "content": prompt}
+            ],
+            "temperature": 0 # Temperature 0 ensures the most deterministic, factual output
+        }
+
         # Send request to the local vLLM server
         headers = {"Authorization": f"Bearer {VLLM_API_KEY}"} if VLLM_API_KEY else {}
         r = requests.post(VLLM_URL, json=payload, headers=headers, timeout=120)

@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 # printing policy and all ict
 
 Source: `Z:/minor project/daiict_documents raw/Announcement/ICT Policy/printing policy and all ict.pdf`

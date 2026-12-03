@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 # IE494, Big Data Processing (Autumn’2026) 
 
 **Course Placement** : B Tech, Technical Elective, Semester – V/VII 

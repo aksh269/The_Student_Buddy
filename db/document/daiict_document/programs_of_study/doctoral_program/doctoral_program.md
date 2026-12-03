@@ -4,8 +4,15 @@ url: "https://www.daiict.ac.in/index.php/programs-of-study#tab-3"
 category: "Programs_of_Study"
 subcategory: "Doctoral Program"
 page_type: "Section Overview"
+doc_type: "programme_overview"
+programme: "PhD"
+level: "PhD"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 **Dhirubhai Ambani University** (Formerly DA-IICT) offers an intense Doctoral of Philosophy (Ph.D.) program in ICT and allied disciplines, Mathematical and Computational Sciences and Humanities and Social Sciences. Admission to the Ph.D. program is possible through the following channel: Ph.D. (Regular & Part-Time) The details of the admissions process for the above channel can be found [**here**](https://www.daiict.ac.in/admissions#tab-3)

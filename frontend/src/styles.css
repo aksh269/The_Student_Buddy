@@ -2402,3 +2402,154 @@ body {
   color: #6ee7b7;
   border: 1px solid rgba(16, 185, 129, 0.35);
 }
+
+/* ---- Responsive & Enhanced UI Additions ---- */
+button:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 2px;
+}
+
+.mobile-menu-btn {
+  display: none;
+  background: transparent;
+  border: 1px solid #3a3a3a;
+  color: #f5f5f5;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.chat-input-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.stop-button {
+  background: #7f1d1d;
+  color: #fecaca;
+  border: 1px solid #dc2626;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.retry-btn {
+  margin-top: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.clarify-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.clarify-option-btn {
+  background: #1e293b;
+  color: #e2e8f0;
+  border: 1px solid #3b82f6;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.clarify-option-btn:hover {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.source-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.source-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  color: #e5e7eb;
+}
+
+.source-chip-date {
+  color: #93c5fd;
+  font-weight: 600;
+}
+
+.md-table-wrap {
+  overflow-x: auto;
+  max-width: 100%;
+  margin: 8px 0;
+}
+
+.md-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.md-table th, .md-table td {
+  border: 1px solid #374151;
+  padding: 6px 8px;
+  text-align: left;
+}
+.md-table th {
+  background: #1f2937;
+}
+
+.md-list {
+  margin: 6px 0;
+  padding-left: 20px;
+}
+
+@media (max-width: 768px) {
+  .app-shell {
+    position: relative;
+    overflow-x: hidden;
+  }
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    z-index: 50;
+    transform: translateX(-100%);
+    transition: transform 0.2s ease;
+  }
+  .sidebar.sidebar-open {
+    transform: translateX(0);
+  }
+  .mobile-menu-btn {
+    display: inline-flex;
+    align-items: center;
+  }
+  .brand-tagline {
+    display: none;
+  }
+  .app-header {
+    padding: 10px 12px;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .chat-area {
+    padding: 12px;
+  }
+  .input-area {
+    padding: 10px 12px;
+  }
+}

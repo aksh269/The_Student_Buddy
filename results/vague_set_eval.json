@@ -1,0 +1,32 @@
+{
+  "dev": {
+    "split": "dev",
+    "n_vague": 21,
+    "n_specific": 21,
+    "vague_ask_rate": 1.0,
+    "false_ask_rate": 0.0,
+    "reply_merge_accuracy": 1.0,
+    "missed_vague_ids": [],
+    "false_asks": []
+  },
+  "heldout_test": {
+    "split": "heldout_test",
+    "n_vague": 21,
+    "n_specific": 21,
+    "vague_ask_rate": 1.0,
+    "false_ask_rate": 0.0,
+    "reply_merge_accuracy": 1.0,
+    "missed_vague_ids": [],
+    "false_asks": []
+  },
+  "full": {
+    "split": "full",
+    "n_vague": 42,
+    "n_specific": 42,
+    "vague_ask_rate": 1.0,
+    "false_ask_rate": 0.0,
+    "reply_merge_accuracy": 1.0,
+    "missed_vague_ids": [],
+    "false_asks": []
+  }
+}

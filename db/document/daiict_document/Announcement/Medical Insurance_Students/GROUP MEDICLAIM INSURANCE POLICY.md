@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 # GROUP MEDICLAIM INSURANCE POLICY
 
 Source: `Z:/minor project/daiict_documents raw/Announcement/Medical Insurance_Students/GROUP MEDICLAIM INSURANCE POLICY.pdf`

@@ -1,0 +1,104 @@
+[
+  {
+    "query": "give course curriculum",
+    "clarification_asked": false,
+    "reason": "NO_RULE_MATCH",
+    "question": null
+  },
+  {
+    "query": "syllabus",
+    "clarification_asked": false,
+    "reason": "NO_RULE_MATCH",
+    "question": null
+  },
+  {
+    "query": "fees",
+    "clarification_asked": true,
+    "reason": "word_ambiguity:fees_type",
+    "question": "Which type of fee are you asking about?\n1) Tuition / semester fee  2) Hostel & mess fee  3) Admission / application fee  4) Exam / late registration / document fee  5) Other"
+  },
+  {
+    "query": "eligibility",
+    "clarification_asked": false,
+    "reason": "NO_RULE_MATCH",
+    "question": null
+  },
+  {
+    "query": "admission process",
+    "clarification_asked": false,
+    "reason": "NO_RULE_MATCH",
+    "question": null
+  },
+  {
+    "query": "course policy of masters",
+    "clarification_asked": true,
+    "reason": "missing_slots:programme",
+    "question": "Which masters programme do you mean?\n1) M.Sc. IT  2) M.Sc. Data Science  3) M.Sc. Agriculture Analytics  4) M.Tech ICT  5) M.Des (Communication Design / IUxD)"
+  },
+  {
+    "query": "semester 3 subjects",
+    "clarification_asked": false,
+    "reason": "NO_RULE_MATCH",
+    "question": null
+  },
+  {
+    "query": "exam dates",
+    "clarification_asked": false,
+    "reason": "NO_RULE_MATCH",
+    "question": null
+  },
+  {
+    "query": "scholarship",
+    "clarification_asked": true,
+    "reason": "word_ambiguity:scholarship_scope",
+    "question": "Which scholarship level are you asking about?\n1) UG (B.Tech / BS-MS) scholarships & fellowships  2) PG (M.Sc. / M.Tech / M.Des) scholarships  3) Government / external scholarships (MYSY, Cybage, HEST)  4) Other"
+  },
+  {
+    "query": "seats",
+    "clarification_asked": false,
+    "reason": "NO_RULE_MATCH",
+    "question": null
+  },
+  {
+    "query": "backlog rules",
+    "clarification_asked": true,
+    "reason": "missing_slots:level",
+    "question": "Which programme level does your academic/course policy question apply to?\n1) UG (B.Tech / BS-MS)  2) PG (M.Sc. / M.Tech / M.Des)  3) PhD  4) Other"
+  },
+  {
+    "query": "placements",
+    "clarification_asked": false,
+    "reason": "NO_RULE_MATCH",
+    "question": null
+  },
+  {
+    "query": "timetable",
+    "clarification_asked": false,
+    "reason": "NO_RULE_MATCH",
+    "question": null
+  },
+  {
+    "query": "hostel",
+    "clarification_asked": false,
+    "reason": "NO_RULE_MATCH",
+    "question": null
+  },
+  {
+    "query": "contact",
+    "clarification_asked": false,
+    "reason": "NO_RULE_MATCH",
+    "question": null
+  },
+  {
+    "query": "what is the policy",
+    "clarification_asked": false,
+    "reason": "NO_RULE_MATCH",
+    "question": null
+  },
+  {
+    "query": "tell me about the course",
+    "clarification_asked": false,
+    "reason": "NO_RULE_MATCH",
+    "question": null
+  }
+]

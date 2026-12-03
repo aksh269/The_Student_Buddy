@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 |**Course Title**|Engineering Mathemat|ics II||
 |---|---|---|---|
 |Course Code|ED 121|Credit<br>Structure|3-0-1-4 (L-T-P-C)|

@@ -1,3 +1,14 @@
+---
+doc_type: "admissions"
+programme: "M.Tech ICT; PhD"
+level: "PG; PhD"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "false"
+supersedes: ""
+---
+
 # Visvesvaraya_PHD_Scheme
 
 About the Scheme

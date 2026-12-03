@@ -2,9 +2,15 @@
 title: "ICC"
 url: "https://www.daiict.ac.in/internal-complaint-committee"
 category: "Student_services"
-
+doc_type: "student_services"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 DAU aims to provide safe working and learning campus life for faculty, staff and students free from gender discrimination and sexual harassment. It further cultivates the atmosphere where men and women work together towards the growth and prosperity of the institution in a safe and healthy academic environment.

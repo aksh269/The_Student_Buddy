@@ -2,9 +2,15 @@
 title: "emergency contact detail"
 url: "https://daiict.ac.in/emergency-contact-details"
 category: "Student_services"
-
+doc_type: "student_services"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 Information page about emergency contact detail at Dhirubhai Ambani University (DAU).

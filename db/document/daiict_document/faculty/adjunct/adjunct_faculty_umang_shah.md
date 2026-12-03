@@ -2,9 +2,15 @@
 title: "Umang Shah"
 url: "https://www.daiict.ac.in/adjunct-faculty/umang-shah"
 category: "Faculty"
-
+doc_type: "faculty_directory"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 Profile of Umang Shah

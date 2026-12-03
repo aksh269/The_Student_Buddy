@@ -2,9 +2,15 @@
 title: "People / Parents"
 url: "https://www.daiict.ac.in/parents"
 category: "Student_services"
-
+doc_type: "student_services"
+programme: "PhD"
+level: "PhD"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 * A Word 4 U

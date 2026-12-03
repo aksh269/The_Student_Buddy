@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2021-22"
+effective_from: "2021-22"
+canonical: "true"
+supersedes: ""
+---
+
 # Student Leave Policy insem and end sem exam AY2021-22
 
 Source: `Z:/minor project/daiict_documents raw/Academic Rules-Guidelines/Student Leave Policy insem and end sem exam AY2021-22.pdf`

@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Tech ICT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 # **Course Title VLSI Testing and Validation** 
 
 **Credit Structure** 3-0-2-4 

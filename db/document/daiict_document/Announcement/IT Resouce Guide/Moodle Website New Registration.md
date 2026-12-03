@@ -1,3 +1,14 @@
+---
+doc_type: "notice"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2021"
+effective_from: "2021"
+canonical: "true"
+supersedes: ""
+---
+
 # Moodle Website New Registration
 
 Source: `Z:/minor project/daiict_documents raw/Announcement/IT Resouce Guide/Moodle Website New Registration.pdf`

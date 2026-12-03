@@ -2,9 +2,15 @@
 title: "Professor of Practice"
 url: "https://www.daiict.ac.in/professor-practice"
 category: "Faculty"
-
+doc_type: "faculty_directory"
+programme: "M.Des CD; PhD"
+level: "PG; PhD"
+admission_category: "ALL"
+academic_year: "2014"
+effective_from: "2014"
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 * [Faculty](https://www.daiict.ac.in/faculty)

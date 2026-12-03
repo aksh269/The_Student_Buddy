@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT; M.Tech ICT"
+level: "UG; PG"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 # **IE416 -Robot Programming** 
 
 **Course Placement:** Robot Programming is an ICT and Technical Elective course for 3<sup>rd</sup> year students of BTech ICT, RAS ( **<u>R</u>** <u>obotics and</u> **<u>A</u>** <u>utomation</u> **<u>S</u>** <u>ystems) minor programs. It is also offered as an elective for MTech</u> program. 

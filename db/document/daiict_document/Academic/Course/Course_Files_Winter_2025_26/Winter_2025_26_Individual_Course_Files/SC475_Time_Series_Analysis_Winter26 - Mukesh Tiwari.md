@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 **<u>SC475 – Time Series Analysis</u>** 
 
 **Course Placement:** Time Series Analysis is an elective course offered to third and fourth-year students of the B.Tech  program. 

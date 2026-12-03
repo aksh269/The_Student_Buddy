@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Sc. AA"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026–2027"
+effective_from: "2026–2027"
+canonical: "true"
+supersedes: ""
+---
+
 
 
 ## **Dhirubhai Ambani University** 

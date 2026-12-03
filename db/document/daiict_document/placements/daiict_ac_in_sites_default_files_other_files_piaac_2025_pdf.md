@@ -7,8 +7,15 @@ scraped_date: "2026-05-31"
 team: "Team E"
 source_type: PDF
 pdf_name: "Placement / Placement Cell / PIAAC Document"
+doc_type: "placements"
+programme: "M.Sc. IT; M.Sc. DS; M.Sc. AA; M.Tech ICT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026-05"
+effective_from: "2026-05"
+canonical: "true"
+supersedes: ""
 ---
-
 # Placement / Placement Cell / PIAAC Document
 
 ## Overview

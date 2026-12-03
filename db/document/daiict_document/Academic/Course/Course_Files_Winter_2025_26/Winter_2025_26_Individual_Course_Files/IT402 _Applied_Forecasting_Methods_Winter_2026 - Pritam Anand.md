@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT; M.Tech ICT"
+level: "UG; PG"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 |1. Course Title|**Applied Forecasting Methods**|
 |---|---|
 |2. Credit Structure|Lecture hours per week:    3<br>Tutorial hours per week:   0<br>Practical hours per week:  2<br>TotalCredits:4|

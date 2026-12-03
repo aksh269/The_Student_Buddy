@@ -1,3 +1,14 @@
+---
+doc_type: "scholarship"
+programme: "ALL"
+level: "UG"
+admission_category: "NRI-Foreign-DAFS"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 # B.Tech. DAFS Merit Scholarships
 
 Source: https://www.daiict.ac.in/index.ph%70/b-tech-dafs-merit-scholarships-da-iict

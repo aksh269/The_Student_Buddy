@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Sc. DS"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 # **DS614 Big Data Engineering (Winter ’2026)** 
 
 **Instructor:** Ankush Chander, 3209, Faculty Block-3 **Credit Structure (L-T-P-Cr):** 3-0-2-4 **Course Placement** : M.Sc Data Science, Semester-III 

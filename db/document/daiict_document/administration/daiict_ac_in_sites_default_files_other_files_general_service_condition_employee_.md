@@ -7,8 +7,15 @@ scraped_date: "2026-05-31"
 team: "Team E"
 source_type: PDF
 pdf_name: "Policies/Conduct Rules"
+doc_type: "general"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2026-05"
+effective_from: "2026-05"
+canonical: "true"
+supersedes: ""
 ---
-
 # Policies/Conduct Rules
 
 ## Overview

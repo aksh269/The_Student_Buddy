@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Sc. IT; M.Sc. DS; M.Tech ICT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 # **Software Project Management (IT414)** 
 
 **Course placement:** Software Project Management is an elective course for the final year B.Tech, second year M.Tech, MScIT and MScDS programs. 

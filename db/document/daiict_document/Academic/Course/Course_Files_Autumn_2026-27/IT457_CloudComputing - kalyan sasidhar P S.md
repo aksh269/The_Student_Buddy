@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT; B.Tech Honours; B.Tech MnC; M.Tech ICT"
+level: "UG; PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 # **<u>IT457 CLOUD COMPUTING</u>** 
 
 **Course Placement** : BTech (ICT&ICT-CS- Techincal Elective, MnC –MnC Elective) MTech (SS and ML General Elective) 

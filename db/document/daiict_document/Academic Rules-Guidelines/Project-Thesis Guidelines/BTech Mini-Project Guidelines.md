@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "B.Tech ICT"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2023"
+effective_from: "2023"
+canonical: "true"
+supersedes: ""
+---
+
 # BTech Mini-Project Guidelines
 
 Source: `Z:/minor project/daiict_documents raw/Academic Rules-Guidelines/Project-Thesis Guidelines/BTech Mini-Project Guidelines.pdf`

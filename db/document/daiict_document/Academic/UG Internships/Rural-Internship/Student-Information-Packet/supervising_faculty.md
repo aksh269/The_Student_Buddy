@@ -1,3 +1,14 @@
+---
+doc_type: "faculty_directory"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 ## **B Tech I year Rural Internship Supervising Faculty team for rural internship students** 
 
 |**Faculty name**|**Contact Telephone**<br>**numbers**|**Availability**|**Supervisor for**<br>**Students assigned to**<br>**Organizations in the**<br>**State(s) of**|

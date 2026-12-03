@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 |**Course Title**|Advanced Logic|for Computer Science|
 |---|---|---|
 |Course Code|IT543|Credit<br>Structure<br>3-0-0-3 (L-T-P-C)|

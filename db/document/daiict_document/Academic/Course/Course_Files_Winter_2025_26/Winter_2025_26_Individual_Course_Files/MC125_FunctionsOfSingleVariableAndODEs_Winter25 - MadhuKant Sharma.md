@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech MnC"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 # **MC125: Functions of Single Variable and ODEs** 
 
 **Course Placement:** Functions of Single Variable and ODEs is a core course for first year students of BTech MnC program. 

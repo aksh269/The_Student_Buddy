@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Sc. IT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 # **Web Services & Service-Oriented Architecture (IT644)** 
 
 **Course placement:** Web Services & Service-oriented Architecture (WSSOA) is a core course for the MScIT program in Semester-3. 

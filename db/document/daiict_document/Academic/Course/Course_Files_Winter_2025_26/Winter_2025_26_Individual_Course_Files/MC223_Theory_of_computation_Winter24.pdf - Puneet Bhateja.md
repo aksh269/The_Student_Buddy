@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech MnC"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 # **Theory of computation (MC 223)** 
 
 **Course placement:** It is a core course for the BTech MnC 

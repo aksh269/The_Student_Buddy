@@ -1,3 +1,14 @@
+---
+doc_type: "faculty_directory"
+programme: "M.Tech ICT; PhD"
+level: "PG; PhD"
+admission_category: "ALL"
+academic_year: "2021"
+effective_from: "2021"
+canonical: "true"
+supersedes: ""
+---
+
 ﻿---
 title: "Harpreet Singh Jattana"
 url: "https://www.daiict.ac.in/professor-practice/harpreet-singh-jattana"

@@ -1,3 +1,14 @@
+---
+doc_type: "general"
+programme: "B.Tech ICT"
+level: "UG"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 # Introduction for Summer Research Internship 2005
 
 Source: `Z:/minor project/daiict_documents raw/Academic/UG Internships/Guidlines/Introduction for Summer Research Internship 2005.pdf`

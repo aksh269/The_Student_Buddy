@@ -4,8 +4,15 @@ url: "https://www.daiict.ac.in/mtech-ict"
 category: "Programs_of_Study"
 subcategory: "Postgraduate Programs"
 page_type: "Program Page"
+doc_type: "programme_overview"
+programme: "M.Tech ICT; PhD"
+level: "PG; PhD"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 [Application Process](https://www.daiict.ac.in/admission-mtech-ict) Master of Technology in Information and Communication Technology – MTech (ICT) is a fulltime two-year (four semesters) program. The program has been specially designed to meet the increasing needs of professionals who would be able to respond to the convergence between computers and communication systems. The program aims to provide exposure to students who wish to build a professional career in ICT, working at the intersection of technology, research, and development in the areas of Machine Learning and applications to speech, image and vision, natural language processing and others, Data Analytics, Cyber Security, Distributed Computing, Software Engineering, Embedded Systems, VLSI Subsystem Design, FPGA, Low-power VLSI Design and Nano electronics, advanced wireless communication systems (including 5G and next generation wireless systems), advanced signal processing technologies and the confluence of these two.

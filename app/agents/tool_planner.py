@@ -295,6 +295,7 @@ def execute_tool_plan(
     pool = EvidencePool([s["sub_question"] for s in plan])
     step_outputs: Dict[str, str] = {}
     tools_called: List[str] = []
+    rerank_flags: List[bool] = []
     rag_docs_all: List[Dict[str, Any]] = []
 
     def _run_step(step: Dict[str, Any]) -> Tuple[str, str, List[Dict[str, Any]], Optional[str]]:
@@ -312,6 +313,7 @@ def execute_tool_plan(
                 rerank=rerank,
                 collection_name=collection_name,
             )
+            rerank_flags.append(bool(st.get("rerank_applied", False)))
             return step["id"], "rag", st.get("retrieved_documents") or [], None
 
         fn = TOOL_REGISTRY.get(src)
@@ -383,12 +385,13 @@ def execute_tool_plan(
         "tools_called": tools_called,
         "hops_used": pool.hops_used,
         "llm_calls": pool.llm_calls,
+        "rerank_applied": any(rerank_flags),
     }
     return pool, state_out
 
 
 def format_evidence_pool(pool: EvidencePool, max_chars: int = 12800) -> str:
-    """Format pooled evidence grouped by sub-question, ranked, with source titles."""
+    """Format pooled evidence grouped by sub-question, ranked, with real document filenames."""
     sections: List[str] = []
     total_chars = 0
     for sq in pool.sub_questions:
@@ -396,9 +399,9 @@ def format_evidence_pool(pool: EvidencePool, max_chars: int = 12800) -> str:
         if not recs:
             continue
         lines = [f"### Sub-question: {sq}"]
-        for idx, rec in enumerate(recs, start=1):
-            tag = f"[Tool: {rec.source_title}]" if rec.source_type == "tool" else f"[RAG: {rec.source_title} (hop {rec.hop})]"
-            block = f"Source {idx} {tag}\n{rec.text}"
+        for rec in recs:
+            tag = f"[Tool: {rec.source_title}]" if rec.source_type == "tool" else f"[Document: {rec.source_title}]"
+            block = f"{tag}\n{rec.text}"
             if total_chars + len(block) > max_chars and sections:
                 break
             lines.append(block)

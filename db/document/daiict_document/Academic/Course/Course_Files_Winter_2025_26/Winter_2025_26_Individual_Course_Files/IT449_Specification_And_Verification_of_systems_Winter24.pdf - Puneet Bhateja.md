@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech MnC"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 # **Specification and verification of systems (IT-449)** 
 
 **Course placement:** It is a technical elective as well as MnC elective. **Course format:** 3-0-0-3 

@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "false"
+supersedes: ""
+---
+
 ﻿---
 title: "Hostel Rules and Regulations"
 url: "https://daiict.ac.in/sites/default/files/other-files/Hostel-Rules-and-Regulations.pdf"

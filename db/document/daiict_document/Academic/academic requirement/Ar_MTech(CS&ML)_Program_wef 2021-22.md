@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "M.Tech ICT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2021-22"
+effective_from: "2021-22"
+canonical: "true"
+supersedes: ""
+---
+
 **==> picture [91 x 86] intentionally omitted <==**
 
 ## **Academic Requirements for the M. Tech (CS&ML) Program** 

@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 # **IT227 – Computer Systems Programming** 
 
 **Course Placement:** Computer Systems Programming is a core course for second-year students of the BTech ICT program. 

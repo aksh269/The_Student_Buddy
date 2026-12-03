@@ -4,8 +4,15 @@ url: "https://daiict.ac.in/sites/default/files/other-files/Student_Leave_Policy_
 category: "student_services"
 source_type: PDF
 pdf_name: "student leave policy"
+doc_type: "policy"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2021-22"
+effective_from: "2021-22"
+canonical: "true"
+supersedes: ""
 ---
-
 # student leave policy
 
 ## Overview

@@ -47,11 +47,11 @@ class TestRagService(unittest.TestCase):
             self.assertEqual(result["top_k"], 2)
             self.assertFalse(result["rerank_applied"])
             self.assertEqual(len(result["retrieved_documents"]), 2)
-            self.assertIn("Source 1: Document 1", result["context"])
-            self.assertIn("Source 2: Document 2", result["context"])
+            self.assertIn("[Document: Document 1]", result["context"])
+            self.assertIn("[Document: Document 2]", result["context"])
             mock_openai.chat.completions.create.assert_called_once()
             call_kwargs = mock_openai.chat.completions.create.call_args.kwargs
-            self.assertEqual(call_kwargs["model"], "llama-rag")
+            self.assertEqual(call_kwargs["model"], self.service._get_generation_model())
             self.assertEqual(call_kwargs["messages"][0]["role"], "system")
 
     def test_run_rag_query_applies_rerank_when_enabled(self):

@@ -9,7 +9,7 @@ class ChatRequest(BaseModel):
     # Request shape for the streaming chat endpoint.
     query: str = Field(min_length=1, description="User question to answer.")
     top_k: int = Field(default=5, ge=1, le=20)
-    rerank: bool = False
+    rerank: bool = True
     collection_name: str = "documents_collection"
     session_id: str = Field(default="", description="Chat session ID for memory context.")
 

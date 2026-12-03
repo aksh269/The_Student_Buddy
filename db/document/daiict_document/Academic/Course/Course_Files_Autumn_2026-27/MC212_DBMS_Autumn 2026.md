@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech MnC"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 **MC212 Database Management System DBMS (3‐0‐2‐4)** 
 
 **Autumn Semester 2026‐27 (MnC Semester III Core Course)** 

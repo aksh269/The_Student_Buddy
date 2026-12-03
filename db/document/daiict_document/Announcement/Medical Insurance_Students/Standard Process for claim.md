@@ -1,3 +1,14 @@
+---
+doc_type: "notice"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 # Standard Process for claim
 
 Source: `Z:/minor project/daiict_documents raw/Announcement/Medical Insurance_Students/Standard Process for claim.pdf`

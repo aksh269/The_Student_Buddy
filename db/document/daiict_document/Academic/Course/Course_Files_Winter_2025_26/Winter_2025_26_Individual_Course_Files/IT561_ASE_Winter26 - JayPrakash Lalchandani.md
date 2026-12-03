@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Tech ICT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 Advanced Software Engineering (IT561) Technical Elective Course (3-0-2-4) BTech Sem-VI / Sem-VIII (ICT+CS), MTech Sem-II (ICT-SS) 
 
 # **Prerequisites** 

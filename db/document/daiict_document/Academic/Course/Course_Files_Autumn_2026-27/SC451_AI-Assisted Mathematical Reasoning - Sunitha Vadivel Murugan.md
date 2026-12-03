@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech MnC"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 **SC451: AI-Assisted Mathematical Reasoning** _Using AI creatively without giving up mathematical rigour_ 
 
 **Semester:** Autumn 2026-27 **Course Code:** SC451 **Course Title:** AI-Assisted Mathematical Reasoning **Category:** Mathematics and Computing Elective / Science Elective **Credits:** 3-0-2 — 4 credits **Format:** Integrated lecture-lab course **Device Requirement:** Students must bring their own laptop/suitable computing device **Course Instructor:** Sunitha Vadivel Murugan 

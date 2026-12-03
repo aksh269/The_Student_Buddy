@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "M.Sc. AA"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2022-23"
+effective_from: "2022-23"
+canonical: "true"
+supersedes: ""
+---
+
 **==> picture [98 x 86] intentionally omitted <==**
 
 ## **Academic Requirements for the M Sc (AA) Program** (Effective from Autumn 2022-23) 

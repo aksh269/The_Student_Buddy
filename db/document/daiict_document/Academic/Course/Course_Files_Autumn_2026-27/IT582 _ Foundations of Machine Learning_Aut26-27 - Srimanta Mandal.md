@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Tech ICT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 
 
 # **<u>IT585—Foundations of Machine Learning (3-0-2-4)</u>** 

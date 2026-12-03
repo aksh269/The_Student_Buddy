@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2024"
+effective_from: "2024"
+canonical: "true"
+supersedes: ""
+---
+
 ﻿---
 title: "Disciplinary Rules"
 url: "https://daiict.ac.in/disciplinary-rules"

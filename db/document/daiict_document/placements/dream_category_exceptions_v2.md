@@ -2,9 +2,15 @@
 title: "Dream Category Companies Policy"
 category: "Placement Policy"
 url: "dream_category_exceptions.md"
-
+doc_type: "placements"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Dream Category Companies
 
 ### Definition and Authority

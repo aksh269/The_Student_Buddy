@@ -1,3 +1,14 @@
+---
+doc_type: "scholarship"
+programme: "B.Tech ICT; B.Tech MnC"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 # Jai Jhulelal Scholarships for B.Tech. Students
 
 Source: https://www.daiict.ac.in/index.ph%70/jai-jhulelal-scholarships-btech-students

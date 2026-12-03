@@ -5,8 +5,15 @@ category: "faculty"
 
 source_type: PDF
 pdf_name: "Policies/Faculty Handbook"
+doc_type: "faculty_directory"
+programme: "PhD"
+level: "PhD"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Policies/Faculty Handbook
 
 ## Overview

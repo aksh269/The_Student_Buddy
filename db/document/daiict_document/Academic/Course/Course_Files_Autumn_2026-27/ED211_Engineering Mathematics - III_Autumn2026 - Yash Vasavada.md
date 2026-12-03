@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech EVD"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 **ED211: Engineering Mathematics III** 
 
 **Course Placement** a core course for the second year BTech EVD students 

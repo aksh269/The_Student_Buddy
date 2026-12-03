@@ -1,3 +1,14 @@
+---
+doc_type: "admissions"
+programme: "B.Tech ICT; B.Tech Honours; B.Tech MnC; B.Tech EVD"
+level: "UG"
+admission_category: "Gujarat-ACPC"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "false"
+supersedes: ""
+---
+
 # BTech_EVD - Gujarat
 
 * [Important Dates](#tab-1)

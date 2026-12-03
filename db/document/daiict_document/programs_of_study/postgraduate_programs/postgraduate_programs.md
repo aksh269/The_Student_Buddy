@@ -4,8 +4,15 @@ url: "https://www.daiict.ac.in/index.php/programs-of-study#tab-2"
 category: "Programs_of_Study"
 subcategory: "Postgraduate Programs"
 page_type: "Section Overview"
+doc_type: "programme_overview"
+programme: "M.Sc. IT; M.Sc. DS; M.Sc. AA; M.Tech ICT; M.Des CD; M.Des IUxD"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 **(1)** A two-year M.Tech. program in Information and Communication Technology (ICT) with specializations in (a) Machine Learning, (b) Software Systems and (c) VLSI and Embedded systems. **(2)** a two-year M.Sc. program in Information Technology (IT). **(3)** a two-year M.Sc. program in Agriculture Analytics (AA). **(4)** a two-year M.Sc. program in Data Science (DS).

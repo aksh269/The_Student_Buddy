@@ -1,3 +1,14 @@
+---
+doc_type: "faculty_directory"
+programme: "M.Des CD"
+level: "PG"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 ﻿---
 title: "Anirban Dutta Gupta"
 url: "https://www.daiict.ac.in/professor-practice/anirban-dutta-gupta"

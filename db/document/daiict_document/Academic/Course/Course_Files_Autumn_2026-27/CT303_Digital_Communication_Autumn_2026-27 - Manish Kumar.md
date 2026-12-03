@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT; B.Tech Honours"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 # **CT 303: Digital Communication** 
 
 DAU (Formerly DA-IICT), Autumn Semester 2026-2027 

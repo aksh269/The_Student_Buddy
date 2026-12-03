@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 **Introduction to Financial Mathematics (Winter 2026)** 
 
 **Instructor:** Dr. Abhishek Tilva 

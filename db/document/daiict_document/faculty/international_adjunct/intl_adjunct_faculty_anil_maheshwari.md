@@ -1,3 +1,14 @@
+---
+doc_type: "faculty_directory"
+programme: "M.Sc. DS; PhD"
+level: "PG; PhD"
+admission_category: "ALL"
+academic_year: "2026-05"
+effective_from: "2026-05"
+canonical: "true"
+supersedes: ""
+---
+
 ﻿---
 title: "Anil Maheshwari"
 url: "https://www.daiict.ac.in/adjunct-faculty-international/anil-maheshwari"

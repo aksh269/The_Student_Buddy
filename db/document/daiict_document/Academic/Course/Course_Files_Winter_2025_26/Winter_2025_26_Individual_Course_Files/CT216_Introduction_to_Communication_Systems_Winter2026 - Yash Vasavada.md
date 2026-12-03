@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 **CT216: Introduction to Communication Systems** 
 
 **Course Placement** a core course for the second year BTech ICT and ICT+CS students 

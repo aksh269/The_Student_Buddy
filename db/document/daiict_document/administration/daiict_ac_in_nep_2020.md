@@ -2,9 +2,15 @@
 title: "National Education Policy 2020"
 url: "https://www.daiict.ac.in/nep-2020"
 category: "administration"
-
+doc_type: "general"
+programme: "B.Tech ICT; B.Tech Honours; B.Tech MnC; B.Tech EVD; M.Sc. IT; M.Sc. DS; M.Tech ICT; M.Des CD"
+level: "UG; PG"
+admission_category: "ALL"
+academic_year: "2020"
+effective_from: "2020"
+canonical: "true"
+supersedes: ""
 ---
-
 # National Education Policy 2020
 
 ## Overview

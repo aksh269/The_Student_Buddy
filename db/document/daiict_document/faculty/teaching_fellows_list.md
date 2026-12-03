@@ -2,9 +2,15 @@
 title: "People / Teaching Fellow"
 url: "https://www.daiict.ac.in/teaching-fellows"
 category: "Faculty"
-
+doc_type: "faculty_directory"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 * Teaching Fellows

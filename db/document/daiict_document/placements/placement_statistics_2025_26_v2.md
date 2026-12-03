@@ -2,9 +2,15 @@
 title: "Placement Brochure 2025-26"
 category: "Placement Cell"
 url: "Placement-Brochure_2025-26.pdf"
-
+doc_type: "placements"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2025-26"
+effective_from: "2025-26"
+canonical: "true"
+supersedes: ""
 ---
-
 ## Dhirubhai Ambani University Technology
 
 [cite_start]Formerly DA-IICT [cite: 1402, 1403]

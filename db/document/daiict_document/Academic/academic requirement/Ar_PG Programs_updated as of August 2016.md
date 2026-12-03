@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "M.Sc. IT; M.Tech ICT; M.Des CD; PhD"
+level: "PG; PhD"
+admission_category: "ALL"
+academic_year: "2016"
+effective_from: "2016"
+canonical: "true"
+supersedes: ""
+---
+
 **==> picture [98 x 85] intentionally omitted <==**
 
 ## **Academic Requirements for the Postgraduate Programs** 

@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "PhD"
+level: "PhD"
+admission_category: "ALL"
+academic_year: "2024-25"
+effective_from: "2024-25"
+canonical: "true"
+supersedes: ""
+---
+
 **==> picture [91 x 86] intentionally omitted <==**
 
 ## **Academic Requirements for the Ph D Program in Engineering in ICT disciplines** 

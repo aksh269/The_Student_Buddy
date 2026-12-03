@@ -9,8 +9,15 @@ gap_fixes:
   - "Gap 4 – Full official university name clarified"
   - "Name change history DA-IICT to DAU documented"
   - "Q227 – Campus location with geographic detail"
+doc_type: "student_services"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Location, Contact & University Identity – Dhirubhai Ambani University (DAU)
 
 ## 1. Official University Name

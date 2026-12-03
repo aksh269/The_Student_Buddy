@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "M.Tech ICT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2024-25"
+effective_from: "2024-25"
+canonical: "true"
+supersedes: ""
+---
+
 **Appendix I** 
 
 **==> picture [145 x 86] intentionally omitted <==**

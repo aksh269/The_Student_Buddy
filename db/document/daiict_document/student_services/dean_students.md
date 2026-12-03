@@ -1,3 +1,14 @@
+---
+doc_type: "student_services"
+programme: "PhD"
+level: "PhD"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "false"
+supersedes: ""
+---
+
 ﻿---
 title: "Dean (Students)"
 url: "https://www.daiict.ac.in/dean-students"

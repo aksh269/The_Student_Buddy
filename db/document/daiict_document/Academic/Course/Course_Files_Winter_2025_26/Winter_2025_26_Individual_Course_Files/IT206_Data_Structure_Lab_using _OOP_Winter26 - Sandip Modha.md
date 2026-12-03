@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 IT206: Data Structure Lab using OOP (Winter ’26) 
 
 |**Instructor:**<br>D|r. Sandip Modha, 2201, Faculty Block-2 [_Sandip_modha@dau.ac.in]_|

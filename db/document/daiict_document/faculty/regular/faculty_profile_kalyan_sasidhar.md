@@ -5,8 +5,15 @@ category: "Faculty"
 scraped_by: "Meet Virugama"
 scraped_date: "2026-05-31"
 team: "Team D"
+doc_type: "faculty_directory"
+programme: "PhD"
+level: "PhD"
+admission_category: "ALL"
+academic_year: "2026-05"
+effective_from: "2026-05"
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 # Main Content

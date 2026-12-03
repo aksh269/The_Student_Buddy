@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "M.Sc. DS"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2024-25"
+effective_from: "2024-25"
+canonical: "true"
+supersedes: ""
+---
+
 **==> picture [90 x 85] intentionally omitted <==**
 
 **Academic Requirements for the M Sc (DS) Program** (Effective from Autumn 2024-25) 

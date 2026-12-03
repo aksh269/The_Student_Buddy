@@ -176,7 +176,7 @@ def test_admissions_query_variants_and_multihop_gap_detection():
     joined = " ".join(variants)
     assert "Mathematics and Computing" in joined
     assert "Electronics and VLSI Design" in joined
-    assert "ACPC" in joined and "DAFS" in joined
+    assert "All India Category JEE Main" not in joined
 
     pool = EvidencePool([q])
     pool.add_rag_docs(q, [{"id": "BTech_FAQ.md_1", "text": "Admission is based on JEE Main 2026 rank.", "metadata": {}}], hop=1)

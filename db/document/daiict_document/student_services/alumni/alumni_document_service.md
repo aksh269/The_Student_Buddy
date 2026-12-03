@@ -3,8 +3,15 @@ title: "People / Alumini / Alumini Document Service"
 url: "https://www.daiict.ac.in/da-iict-alumni-document-service"
 category: "Student_services"
 s
+doc_type: "student_services"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 A comprehensive record of student’s academic performance throughout [his/her] tenure at DA-IICT, including grades for individual courses, cumulative CPI, and any relevant academic distinctions. This document is issued to the convocated / Graduated student only.

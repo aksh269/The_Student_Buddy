@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 # IT214 Database Management Systems (Winter ’2026) 
 
 **Instructor:** PM Jat, 2203, Faculty Block-2 

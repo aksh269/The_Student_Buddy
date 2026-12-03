@@ -1,3 +1,14 @@
+---
+doc_type: "admissions"
+programme: "B.Tech ICT; B.Tech Honours; B.Tech MnC; B.Tech EVD"
+level: "UG"
+admission_category: "NRI-Foreign-DAFS"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "false"
+supersedes: ""
+---
+
 # BTech_MnC - NRI_Foreign
 
 * [Important Dates](#tab-1)

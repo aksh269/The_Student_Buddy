@@ -1,3 +1,14 @@
+---
+doc_type: "general"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 # Student Document Service
 
 Source: `Z:/minor project/daiict_documents raw/Academic/Student Document Service.pdf`

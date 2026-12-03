@@ -1,3 +1,14 @@
+---
+doc_type: "faculty_directory"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2014"
+effective_from: "2014"
+canonical: "true"
+supersedes: ""
+---
+
 ﻿---
 title: "Ajay Tomar"
 url: "https://www.daiict.ac.in/professor-practice/ajay-tomar"

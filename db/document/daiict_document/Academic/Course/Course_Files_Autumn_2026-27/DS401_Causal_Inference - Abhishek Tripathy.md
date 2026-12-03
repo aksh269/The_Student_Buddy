@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT; B.Tech MnC; M.Sc. DS"
+level: "UG; PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 
 
 |1. Course Title|**Causal Inference**<br>**Instructor: Abhishek Tripathy (FB1-1205, abhishek_tripathy@dau.ac.in)**|

@@ -2,9 +2,15 @@
 title: "Standard Placement Process Pipeline"
 category: "Placement Policy"
 url: "placement_process_steps.md"
-
+doc_type: "placements"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # The Placement Process Pipeline
 
 The standard recruitment cycle for a visiting company follows a strict 8-step chronological process coordinated by the Placement Office:

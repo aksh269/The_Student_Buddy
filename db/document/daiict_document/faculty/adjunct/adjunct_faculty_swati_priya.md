@@ -2,9 +2,15 @@
 title: "Swati Priya"
 url: "https://www.daiict.ac.in/adjunct-faculty/swati-priya"
 category: "Faculty"
-
+doc_type: "faculty_directory"
+programme: "PhD"
+level: "PhD"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 Profile of Swati Priya

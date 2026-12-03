@@ -5,8 +5,15 @@ category: "faculty"
 
 source_type: PDF
 pdf_name: "Policies/Faculty Entrepreneurship Policy"
+doc_type: "policy"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Policies/Faculty Entrepreneurship Policy
 
 ## Overview

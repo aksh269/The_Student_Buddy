@@ -2,9 +2,15 @@
 title: "DA-IICT extends its record of excellent placements, Google opens the drive for the first time"
 url: "https://www.daiict.ac.in/da-iict-extends-its-record-excellent-placements-google-opens-drive-first-time"
 category: "Placements"
-
+doc_type: "placements"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 In our current times, campus placements are an essential and integral part of a student's college life. It's a golden opportunity for the students to kickstart their professions and provides a great foundation to build upon their careers. We, placement cell at DA-IICT take pride in the fact that we've consistently had prominent companies such as Microsoft, Sprinklr, Morgan Stanley, Goldman Sachs (among many others) visit our campus every year; however, we still always aim at improving the quality and quantity of the placements and providing our students with the best of the best opportunities, and thus we were determined to bring one of the biggest tech firms in India, as well as in the world, to our campus. With our persistence and consistent efforts, we have made it possible, Google to visit our campus for the first time in the history of DA-IICT.

@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 |**Course Title**|**High Performance Computing (HPC)**|
 |---|---|
 |Course Code|CS301<br>Credit Structure<br>3-0-3-4.5 (L-T-P-C)|

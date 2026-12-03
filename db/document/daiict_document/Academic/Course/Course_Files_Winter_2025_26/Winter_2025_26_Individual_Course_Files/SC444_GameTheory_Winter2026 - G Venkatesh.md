@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT; B.Tech Honours; B.Tech MnC"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 **_<u>SC444 Game Theory (Winter 2026)</u>_** 
 
 **Instructor:** G Venkatesh, Director’s office **Course Placement** : B.Tech. (ICT, ICT-CS, MnC), Semester-VI **Course format** : 3 Lecture hours per week 

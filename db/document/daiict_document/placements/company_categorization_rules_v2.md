@@ -2,9 +2,15 @@
 title: "Company Categorization Rules (2025-26)"
 category: "Placement Policy"
 url: "company_categorization_rules.md"
-
+doc_type: "policy"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2025-26"
+effective_from: "2025-26"
+canonical: "true"
+supersedes: ""
 ---
-
 # Company Categorization Rules
 
 ### Overview

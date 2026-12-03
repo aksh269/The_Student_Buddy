@@ -4,8 +4,15 @@ url: "https://www.daiict.ac.in/btech-ict"
 category: "Programs_of_Study"
 subcategory: "Undergraduate Programs"
 page_type: "Program Page"
+doc_type: "programme_overview"
+programme: "B.Tech ICT; B.Tech Honours"
+level: "UG"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 [Application Process](https://www.daiict.ac.in/admissions#tab-1) **DA-IICT offers a unique four-year undergraduate program in Information and Communication Technology (ICT) leading to the degree of:** ICT embodies the convergence of Computer and Communication systems and has obtained wide acceptance as a distinct discipline. It is also expected that ICT graduates would enjoy a special niche only if they have certain performance capabilities not found in conventional CSE and/or ECE graduates. Logically this convergence takes place at the systems level, but at the same time it is necessary to accept a certain level of granularity as one goes down to the level of circuits, devices and materials. All programs are designed to operate on a semester-based framework that follows choice-based credit system.

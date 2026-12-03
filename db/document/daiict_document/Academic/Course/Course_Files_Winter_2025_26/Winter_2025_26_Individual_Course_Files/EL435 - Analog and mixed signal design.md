@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech EVD"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 ## **Dhirubhai Ambani University** 
 
 # **<u>Course Title:</u>** <u>Analog and Mixed Signal IC</u> 

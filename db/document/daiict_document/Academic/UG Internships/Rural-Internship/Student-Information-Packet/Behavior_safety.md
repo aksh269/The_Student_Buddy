@@ -1,3 +1,14 @@
+---
+doc_type: "general"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 ## **Appropriate Behavior / Etiquette / Safety Norms as guests in a village** 
 
 1. Follow your host family’s timetable/schedule for wake-up in the morning, breakfast and other routine and maintain their discipline. 

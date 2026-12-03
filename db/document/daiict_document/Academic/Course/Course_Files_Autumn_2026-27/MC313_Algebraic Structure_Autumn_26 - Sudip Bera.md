@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech MnC"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 ## **<u>MC313(Algebraic Structure)</u>** 
 
 **Course Placement** : Algebraic Structures is a core course offered in the third year of the B.Tech. (Mathematics and Computing) program. 

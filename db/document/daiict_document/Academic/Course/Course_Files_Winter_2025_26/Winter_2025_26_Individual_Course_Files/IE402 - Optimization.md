@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 Course Title: Optimization Course Code: IE402 Credit Structure(L-T-P-Cr): 3-0-2-4 Prerequisites: Fundamental understanding of Linear Algebra, Matrix Theory. 
 
 Suggested Textbook/references: Operations Research by HA Taha 8th/9th Edition 

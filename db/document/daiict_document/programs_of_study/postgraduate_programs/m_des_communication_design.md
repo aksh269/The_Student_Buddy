@@ -4,8 +4,15 @@ url: "https://www.daiict.ac.in/mdes-communication-design"
 category: "Programs_of_Study"
 subcategory: "Postgraduate Programs"
 page_type: "Program Page"
+doc_type: "programme_overview"
+programme: "M.Des CD; M.Des IUxD"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 [Application Process](https://www.daiict.ac.in/admissions-mdes) The M.Des. Program is a full-time Master’s program offering 2 specializations, namely: **Please note that in the academic year AY-2026-27, admissions in the M.Des. Programme are being offered only for the IUxD specialization.** M.Des. (Communication Design) is a distinctive 2-year interdisciplinary design specialization blending Communication Design with Interaction Design. This prepares students for careers in multi-media design, visual communication design, UI/UX, Interaction design & Immersive design, film/motion graphics, photography, design research, innovation, strategy, and academia. The DAIICT M.Des. (CD) is a legacy specialization which emphasizes a holistic design education that addresses cultural diversity and social needs and recognizes the enormous significance of information and communication design in a modern digital economy. The specialization uniquely integrates Technology, Humanities, and Social Sciences with Design skills and aesthetics.

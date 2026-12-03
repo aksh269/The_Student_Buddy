@@ -1,3 +1,14 @@
+---
+doc_type: "admissions"
+programme: "M.Sc. IT; M.Sc. DS; M.Sc. AA; M.Tech ICT; PhD"
+level: "PG; PhD"
+admission_category: "Gujarat-ACPC"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 # MTech_ICT - Gujarat_Category
 
 PG Programs

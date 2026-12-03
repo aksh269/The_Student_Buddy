@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT; B.Tech MnC; M.Tech ICT; PhD"
+level: "UG; PG; PhD"
+admission_category: "ALL"
+academic_year: "2025-26"
+effective_from: "2025-26"
+canonical: "true"
+supersedes: ""
+---
+
 IT549: Deep Learning Academic Year 2025-26 (Winter) 
 
 |**Instructor:**|Dr. Arpit Rana (arpit_rana@daiict.ac.in)|

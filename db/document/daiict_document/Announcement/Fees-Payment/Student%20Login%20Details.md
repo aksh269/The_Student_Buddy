@@ -1,3 +1,14 @@
+---
+doc_type: "notice"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2025-26"
+effective_from: "2025-26"
+canonical: "true"
+supersedes: ""
+---
+
 # Student%20Login%20Details
 
 Source: `Z:/minor project/daiict_documents raw/Announcement/Fees-Payment/Student%20Login%20Details.pdf`

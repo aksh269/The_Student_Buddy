@@ -2,9 +2,15 @@
 title: "People / Alumini / Alumini Association"
 url: "https://www.daiict.ac.in/alumni-association.html"
 category: "Student_services"
-
+doc_type: "student_services"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 The Alumni Association closely collaborates with the institute for strong alumni connect with Alma Mater.

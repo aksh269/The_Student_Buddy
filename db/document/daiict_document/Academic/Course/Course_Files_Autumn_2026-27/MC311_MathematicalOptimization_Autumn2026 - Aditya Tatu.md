@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Sc. DS"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 **MC311 Mathematical Optimization (3-1-0-4)** Autumn 2026 
 
 1. **Instructor:** Aditya Tatu 

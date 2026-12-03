@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 **<u>IE-403 HUMAN COMPUTER INTERACTION</u>** 
 
 **Course Placement** : BTech(CS and ICT) ICT & Technical Elective 

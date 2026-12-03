@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 # **1. Introduction to Language and Literature (PC 110)** 
 
 **Course Placement:** It is an institute core course for all B.Tech Programs, offered in the 1st semester. 

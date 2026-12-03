@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "M.Sc. IT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2023-24"
+effective_from: "2023-24"
+canonical: "true"
+supersedes: ""
+---
+
 **==> picture [91 x 86] intentionally omitted <==**
 
 ## **Academic Requirements for the M Sc (IT) Program** 

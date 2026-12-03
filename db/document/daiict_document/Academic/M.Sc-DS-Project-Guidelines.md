@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "M.Sc. DS"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2022"
+effective_from: "2022"
+canonical: "true"
+supersedes: ""
+---
+
 # M.Sc-DS-Project-Guidelines
 
 Source: `Z:/minor project/daiict_documents raw/Academic/M.Sc-DS-Project-Guidelines.pdf`

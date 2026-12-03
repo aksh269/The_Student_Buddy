@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 # **IT314 Software Engineering (3-0-2-4) Autumn 202 ����** 
 
 **Instructor -** Saurabh Tiwari (saurabh_t@daiict.ac.in) **Course Prerequisite -** Basics of Programming, OOP concepts. 

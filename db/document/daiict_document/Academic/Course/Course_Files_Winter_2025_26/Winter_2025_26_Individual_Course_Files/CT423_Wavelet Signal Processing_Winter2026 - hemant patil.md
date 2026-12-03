@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT; B.Tech MnC; B.Tech EVD; M.Tech ICT; PhD"
+level: "UG; PG; PhD"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 |1. Course Title|**Wavelet Signal Processing**|
 |---|---|
 |2. Course Instructor|------------------------------------------|

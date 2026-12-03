@@ -1,7 +1,14 @@
 ---
 title: Supervisor Evaluation
+doc_type: "general"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 Your supervisor at the host organization will be asked to evaluate you
 at the end of the internship. Your grade partially depends on this
 evaluation. More importantly, you can use the report as feedback for

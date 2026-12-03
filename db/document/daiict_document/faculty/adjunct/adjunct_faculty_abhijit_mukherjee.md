@@ -2,9 +2,15 @@
 title: "Abhijit Mukherjee"
 url: "https://www.daiict.ac.in/adjunct-faculty/abhijit-mukherjee"
 category: "Faculty"
-
+doc_type: "faculty_directory"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2023"
+effective_from: "2023"
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 Profile of Abhijit Mukherjee

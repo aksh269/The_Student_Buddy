@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech Honours; B.Tech MnC"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 **Application of Statistics to Complex Systems** (SC478) 
 
 # **1 Course Placement** 

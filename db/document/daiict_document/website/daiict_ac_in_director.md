@@ -4,8 +4,15 @@ url: "https://www.daiict.ac.in/director"
 category: "website"
 source_type: "webpage"
 scraped_date: "2026-11-26"
+doc_type: "general"
+programme: "M.Sc. DS; PhD"
+level: "PG; PhD"
+admission_category: "ALL"
+academic_year: "2026-11"
+effective_from: "2026-11"
+canonical: "true"
+supersedes: ""
 ---
-
 # logo
 
 ## Dr. G. Venkatesh

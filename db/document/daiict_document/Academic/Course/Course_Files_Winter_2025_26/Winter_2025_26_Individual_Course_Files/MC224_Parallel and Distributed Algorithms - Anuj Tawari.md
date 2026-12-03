@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech MnC"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 # MC224 Parallel and distributed algorithms 
 
 - **Course placement:** Parallel and distributed algorithms is a core course for second year students of B.Tech MNC program. 

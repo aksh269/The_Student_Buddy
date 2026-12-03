@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "BS-MS IT"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 _Autumn 2026-27_ 
 
 # **HM1001: Language and Communica3on** 

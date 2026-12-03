@@ -1,3 +1,14 @@
+---
+doc_type: "student_services"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2015"
+effective_from: "2015"
+canonical: "true"
+supersedes: ""
+---
+
 ﻿---
 title: "DCEI - DA-IICT Centre for Entrepreneurship and Incubation"
 url: "http://ceid.daiict.ac.in/"

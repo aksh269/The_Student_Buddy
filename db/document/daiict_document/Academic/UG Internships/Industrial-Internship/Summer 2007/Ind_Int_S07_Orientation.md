@@ -1,3 +1,14 @@
+---
+doc_type: "general"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 # Ind_Int_S07_Orientation
 
 Source: `Z:/minor project/daiict_documents raw/Academic/UG Internships/Industrial-Internship/Summer 2007/Ind_Int_S07_Orientation.pdf`

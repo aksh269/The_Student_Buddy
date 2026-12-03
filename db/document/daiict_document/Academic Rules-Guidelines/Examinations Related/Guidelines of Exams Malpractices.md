@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 # Guidelines of Exams Malpractices
 
 Source: `Z:/minor project/daiict_documents raw/Academic Rules-Guidelines/Examinations Related/Guidelines of Exams Malpractices.pdf`

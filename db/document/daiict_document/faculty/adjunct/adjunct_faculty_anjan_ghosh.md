@@ -2,9 +2,15 @@
 title: "Anjan Ghosh"
 url: "https://www.daiict.ac.in/adjunct-faculty/anjan-ghosh"
 category: "Faculty"
-
+doc_type: "faculty_directory"
+programme: "PhD"
+level: "PhD"
+admission_category: "ALL"
+academic_year: "2018"
+effective_from: "2018"
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 Profile of Anjan Ghosh

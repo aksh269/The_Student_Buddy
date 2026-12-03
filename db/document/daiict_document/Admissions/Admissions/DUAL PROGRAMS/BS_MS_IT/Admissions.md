@@ -1,3 +1,14 @@
+---
+doc_type: "admissions"
+programme: "ALL"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "false"
+supersedes: ""
+---
+
 # BS_MS_IT
 
 Important Dates

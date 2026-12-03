@@ -17,14 +17,12 @@ from app.services.sbg_scraper import format_events_as_context, scraper
 
 LOGGER = logging.getLogger(__name__)
 
-# Keywords that indicate a query is asking about live campus events / activities
+# Keywords that indicate a query is asking about live campus events / schedules
 EVENT_KEYWORDS = [
     r"\bevents?\b",
     r"\bfests?\b",
-    r"\bsbg\b",
+    r"\bsbg\s+(?:events?|calendar|schedule|updates?)\b",
     r"\bclub\s+(?:events?|activit(?:y|ies)|workshops?|sessions?|competitions?|fests?|schedules?)\b",
-    r"\bactivities\b",
-    r"\bactivity\b",
     r"\bworkshops?\b",
     r"\bseminars?\b",
     r"\bhackathons?\b",
@@ -32,37 +30,31 @@ EVENT_KEYWORDS = [
     r"\bsynapse\b",
     r"\bconcours\b",
     r"\bi\.?fest\b",
-    r"\bcultural\b",
-    r"\bsports\b",
-    r"\bhappening\b",
-    r"\bupcoming\b",
-    r"\bcampus life\b",
+    r"\bhappening\s+(?:today|this\s+week|next\s+week|on\s+campus|now)\b",
+    r"\bupcoming\s+(?:events?|fests?|workshops?|seminars?|hackathons?|competitions?)\b",
 ]
 
 _COMPILED_EVENT_REGEX = re.compile("|".join(EVENT_KEYWORDS), re.IGNORECASE)
-_DIRECTORY_QUERY_REGEX = re.compile(
+_STATIC_FACILITY_OR_POLICY_REGEX = re.compile(
     r"\b(list\s+(?:all\s+)?(?:the\s+)?clubs?|all\s+(?:the\s+)?clubs?|how\s+many\s+clubs?|"
-    r"convener\s+of|who\s+leads|committee\s+members?|what\s+clubs)\b",
+    r"convener\s+of|who\s+leads|committee\s+members?|what\s+clubs|"
+    r"sports\s+(?:playing\s+)?facilit(?:y|ies)|gym|library|laborator(?:y|ies)|operating\s+hours|"
+    r"report\s+a\s+problem|complaint|internship|attendance|relaxation|what\s+is\s+(?:sbg|rbg))\b",
     re.IGNORECASE,
 )
 
 
 def is_events_query(query: str) -> bool:
-    """Check if the given query appears to ask about live events, fests, or workshops."""
+    """Check if the given query genuinely asks about live campus events, fests, or workshops."""
     if not query:
         return False
-    # Static directory lookups like "List all the clubs in the college" belong in Vector DB docs,
-    # unless the user also asks about events/workshops/activities happening.
-    has_event_signal = bool(_COMPILED_EVENT_REGEX.search(query))
-    if not has_event_signal:
-        return False
-    if _DIRECTORY_QUERY_REGEX.search(query) and not re.search(
-        r"\b(events?|workshops?|hackathons?|fests?|upcoming|happening|today|this\s+week|next\s+week|activities)\b",
+    if _STATIC_FACILITY_OR_POLICY_REGEX.search(query) and not re.search(
+        r"\b(upcoming|happening|today|this\s+week|next\s+week|schedule\s+of\s+events)\b",
         query,
         re.IGNORECASE,
     ):
         return False
-    return True
+    return bool(_COMPILED_EVENT_REGEX.search(query))
 
 
 def fetch_sbg_events(force_refresh: bool = False) -> List[Dict[str, Any]]:

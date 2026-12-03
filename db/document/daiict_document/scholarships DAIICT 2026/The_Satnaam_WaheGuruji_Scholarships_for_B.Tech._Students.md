@@ -1,3 +1,14 @@
+---
+doc_type: "scholarship"
+programme: "B.Tech ICT; B.Tech MnC; B.Tech EVD"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 # The Satnaam WaheGuruji Scholarships for B.Tech. Students
 
 Source: https://www.daiict.ac.in/index.ph%70/satnaam-waheguruji-scholarships-btech-students

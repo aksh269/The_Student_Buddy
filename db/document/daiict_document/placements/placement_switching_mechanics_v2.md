@@ -3,9 +3,15 @@ title: "Placement Offer Switching Mechanics"
 category: "Placement Policy"
 url: "placement_switching_mechanics.md"
 
-
+doc_type: "placements"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Offer Switching Mechanics
 
 ### The Core Rule

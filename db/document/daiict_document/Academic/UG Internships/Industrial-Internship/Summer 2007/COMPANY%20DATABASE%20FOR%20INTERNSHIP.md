@@ -1,3 +1,14 @@
+---
+doc_type: "general"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2017"
+effective_from: "2017"
+canonical: "true"
+supersedes: ""
+---
+
 # COMPANY%20DATABASE%20FOR%20INTERNSHIP
 
 Source: `Z:/minor project/daiict_documents raw/Academic/UG Internships/Industrial-Internship/Summer 2007/COMPANY%20DATABASE%20FOR%20INTERNSHIP.pdf`

@@ -1,3 +1,14 @@
+---
+doc_type: "placements"
+programme: "B.Tech MnC; B.Tech EVD; M.Sc. DS; M.Sc. AA"
+level: "UG; PG"
+admission_category: "ALL"
+academic_year: "2025-26"
+effective_from: "2025-26"
+canonical: "true"
+supersedes: ""
+---
+
 ﻿---
 title: "Placement Cell"
 url: "https://daiict.ac.in/placements"

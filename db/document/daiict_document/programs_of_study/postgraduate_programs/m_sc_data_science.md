@@ -4,8 +4,15 @@ url: "https://www.daiict.ac.in/msc-data-science"
 category: "Programs_of_Study"
 subcategory: "Postgraduate Programs"
 page_type: "Program Page"
+doc_type: "programme_overview"
+programme: "M.Sc. DS"
+level: "PG"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 | **Award** | **Duration** | **Study Mode** | | --- | --- | --- | | **M.Sc. Data Science** | **2 Years (4 semesters)** | **Full Time (on campus)** | | **Intake** | **Selection Process** | **Program Starts** | | --- | --- | --- | | **60 seats** | **Entrance Test** | **Yearly in July** | The M.Sc. in Data Science at DA-IICT brings together computational and statistical skills for effective data-driven problem-solving. This full-time program equips students with the analytical tools to design advanced technical solutions, emphasizing modern computational methods and rigorous statistical thinking.

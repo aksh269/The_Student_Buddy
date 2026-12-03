@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "B.Tech ICT; B.Tech MnC; B.Tech EVD; M.Sc. IT; M.Sc. DS; M.Sc. AA; M.Tech ICT; M.Des CD; M.Des IUxD"
+level: "UG; PG"
+admission_category: "ALL"
+academic_year: "2025-26"
+effective_from: "2025-26"
+canonical: "true"
+supersedes: ""
+---
+
 ###### **Course Booklet for Winter 2025-26** 
 
 |**COURSE**|**TITLE**|**CREDITS**|**Course Type**|

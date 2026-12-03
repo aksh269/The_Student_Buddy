@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2025-27"
+effective_from: "2025-27"
+canonical: "true"
+supersedes: ""
+---
+
 # **SC402 – Introduction to Cryptography (3-0-0-3)** 
 
 Instructor: Dr. Manik Lal Das Office: 2103, Faculty Block 2 Email: maniklal_das@daiict.ac.in 

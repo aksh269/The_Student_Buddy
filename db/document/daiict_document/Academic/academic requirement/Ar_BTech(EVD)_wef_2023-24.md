@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "B.Tech EVD"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2023-24"
+effective_from: "2023-24"
+canonical: "true"
+supersedes: ""
+---
+
 **==> picture [91 x 91] intentionally omitted <==**
 
 ## **ACADEMIC REQUIREMENT FOR B TECH (EVD) PROGRAM** _**(Effective from Autumn 2023-24)**_ 

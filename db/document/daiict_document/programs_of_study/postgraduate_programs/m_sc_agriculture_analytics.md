@@ -4,8 +4,15 @@ url: "https://www.daiict.ac.in/msc-agriculture-analytics"
 category: "Programs_of_Study"
 subcategory: "Postgraduate Programs"
 page_type: "Program Page"
+doc_type: "programme_overview"
+programme: "M.Sc. AA"
+level: "PG"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 [Application Process](https://www.daiict.ac.in/admissions-msc-agriculture-analytics) The M.Sc. (Agriculture Analytics) is Jointly offered by DA-IICT, Anand Agriculture University and Indian Institute of Remote Sensing (IIRS, Dehradun) with active participation of Industries by offering value added courses. It is a two-year (Four semesters) postgraduate program and the degree will be offered by DA-IICT, Gandhinagar.

@@ -1,3 +1,14 @@
+---
+doc_type: "faculty_directory"
+programme: "PhD"
+level: "PhD"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 ﻿---
 title: "Stefano Mizzaro"
 url: "https://www.daiict.ac.in/adjunct-faculty-international/stefano-mizzaro"

@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "M.Tech ICT; PhD"
+level: "PG; PhD"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 # Tranfer_between_MTech_and_PhD_Programs
 
 Source: `Z:/minor project/daiict_documents raw/Academic Rules-Guidelines/Tranfer_between_MTech_and_PhD_Programs.pdf`

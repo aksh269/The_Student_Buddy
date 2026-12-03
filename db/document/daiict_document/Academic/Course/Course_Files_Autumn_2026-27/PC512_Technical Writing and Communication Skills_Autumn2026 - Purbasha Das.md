@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Tech ICT; PhD"
+level: "PG; PhD"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 **Course Name** : Technical Writing and Communication Skills **Course Code** : PC 512 
 
 **Instructor:** Purbasha Das 

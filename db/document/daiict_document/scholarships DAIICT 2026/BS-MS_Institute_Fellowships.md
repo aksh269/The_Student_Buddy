@@ -1,3 +1,14 @@
+---
+doc_type: "scholarship"
+programme: "ALL"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 # BS-MS Institute Fellowships
 
 Source: https://www.daiict.ac.in/index.ph%70/bs-ms-institute-fellowships-dau

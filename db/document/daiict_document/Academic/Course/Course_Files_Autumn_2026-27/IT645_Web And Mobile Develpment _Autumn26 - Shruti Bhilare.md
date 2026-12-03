@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Sc. IT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 # **Course name and code: Web and Mobile Development (IT645)** 
 
 # **Course placement: core course for M.Sc.(IT) Sem III** 

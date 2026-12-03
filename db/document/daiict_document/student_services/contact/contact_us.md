@@ -2,9 +2,15 @@
 title: "Contact"
 url: "https://www.daiict.ac.in/contact-0"
 category: "Student_services"
-
+doc_type: "student_services"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
 ---
-
 # Overview
 
 _Text_ DA-IICT, DA-IICT Road,  

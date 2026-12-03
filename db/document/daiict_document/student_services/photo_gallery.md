@@ -1,3 +1,14 @@
+---
+doc_type: "student_services"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: ""
+effective_from: ""
+canonical: "true"
+supersedes: ""
+---
+
 ﻿---
 title: "Photo Gallery"
 url: "https://daiict.ac.in/photo-gallery"

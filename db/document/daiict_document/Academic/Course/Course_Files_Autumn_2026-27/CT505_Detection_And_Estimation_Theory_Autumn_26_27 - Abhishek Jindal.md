@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Tech ICT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 # **CT 505: Detection & Estimation Theory** 
 
 DAU (Formerly DA-IICT), Autumn Semester 2026-2027 

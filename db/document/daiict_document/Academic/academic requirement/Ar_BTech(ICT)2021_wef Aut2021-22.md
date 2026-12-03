@@ -1,3 +1,14 @@
+---
+doc_type: "policy"
+programme: "B.Tech ICT"
+level: "UG"
+admission_category: "ALL"
+academic_year: "2021-22"
+effective_from: "2021-22"
+canonical: "true"
+supersedes: ""
+---
+
 **==> picture [91 x 91] intentionally omitted <==**
 
 ## **ACADEMIC REQUIREMENT FOR B TECH (ICT) PROGRAM** _**(Effective from Autumn 2021-22)**_ 

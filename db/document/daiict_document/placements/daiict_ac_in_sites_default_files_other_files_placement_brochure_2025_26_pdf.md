@@ -4,8 +4,15 @@ url: "https://www.daiict.ac.in/sites/default/files/other-files/Placement-Brochur
 category: "placements"
 source_type: PDF
 pdf_name: "Placement / Placement Cell / PLACEMENT BROCHURE 2025-26"
+doc_type: "placements"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2025-26"
+effective_from: "2025-26"
+canonical: "true"
+supersedes: ""
 ---
-
 # Placement / Placement Cell / PLACEMENT BROCHURE 2025-26
 
 ## Overview

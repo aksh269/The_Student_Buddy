@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Sc. IT"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2025"
+effective_from: "2025"
+canonical: "true"
+supersedes: ""
+---
+
 # IT620: Object Oriented Programming 
 
 Instructor:                                       Sourish Dasgupta Prerequisites: Programming in C++ or Java Slot: M.Sc. IT Semester-II Category: Core Course Credits(L--T--P--Cr): 3--0--2--4 Lectures: Yes (Offline) Lab and Practical: Yes TA contact info: TBD 

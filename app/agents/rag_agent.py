@@ -47,6 +47,10 @@ class RagState(TypedDict, total=False):
     context: str
     chat_history: List[Dict[str, str]]
     rerank_applied: bool
+    best_rerank_score: Optional[float]
+    clarification_asked: bool
+    clarification_reason: Optional[str]
+    clarification_options: List[str]
     answer: Optional[str]
     intent: Optional[str]
 
@@ -54,11 +58,31 @@ class RagState(TypedDict, total=False):
 def retrieve_node(state: RagState) -> RagState:
     raw_query = state.get("query", "")
     chat_history = state.get("chat_history", [])
+    is_mocked = hasattr(_prepare_state, "assert_called")
+
+    # Step 0: Clarification gate (before retrieval/generation)
+    if not is_mocked and getattr(app_config, "CLARIFY_GATE", True):
+        from app.services.clarifier import check_clarification_needed, merge_clarification_reply
+
+        raw_query = merge_clarification_reply(chat_history, raw_query)
+        clarify = check_clarification_needed(raw_query, chat_history=chat_history, enabled=True, use_llm=True)
+        if clarify is not None:
+            return {
+                **state,
+                "query": raw_query,
+                "rewritten_query": raw_query,
+                "retrieved_documents": [],
+                "context": "",
+                "rerank_applied": False,
+                "clarification_asked": True,
+                "clarification_reason": clarify["reason"],
+                "clarification_options": clarify.get("options") or [],
+                "answer": clarify["question"],
+            }
 
     # Step 1: Resolve in-chat memory (anaphora/pronoun coreference)
     effective_query = _rewrite_query(raw_query, chat_history)
     base_top_k = int(state.get("top_k", DEFAULT_TOP_K))
-    is_mocked = hasattr(_prepare_state, "assert_called")
 
     # ── Route 1.5: Tool-aware orchestration for multi-tool / tool-backed queries ──
     if not is_mocked and app_config.TOOL_PLANNER and not (is_events_query(effective_query) and len(decompose_query(effective_query)) <= 1):
@@ -204,18 +228,38 @@ def generate_node(state: RagState) -> RagState:
     query = state["query"]
     context = state.get("context", "")
     chat_history = state.get("chat_history", [])
+    retrieved_docs = state.get("retrieved_documents") or []
+
+    # Layer (c): Post-retrieval spread check across >=3 programmes
+    if not hasattr(_prepare_state, "assert_called") and getattr(app_config, "CLARIFY_GATE", True):
+        from app.services.clarifier import check_retrieval_spread
+
+        spread = check_retrieval_spread(query, retrieved_docs, chat_history=chat_history)
+        if spread is not None:
+            return {
+                "answer": spread["question"],
+                "clarification_asked": True,
+                "clarification_reason": spread["reason"],
+                "clarification_options": spread.get("options") or [],
+            }  # type: ignore
+
     answer = _generate_answer(
         query=query,
         context=context,
         chat_history=chat_history,
     )
 
-    # Low-confidence second-pass retry when fallback occurs on weak retrieval hits
+    # Low-confidence second-pass retry when fallback occurs or reranker score is below threshold
     retrieved_docs = state.get("retrieved_documents") or []
+    best_rerank = state.get("best_rerank_score")
+    low_rerank = (
+        best_rerank is not None
+        and float(best_rerank) < float(getattr(app_config, "EVIDENCE_SCORE_THRESHOLD", -2.5))
+    )
     if (
         not state.get("intent") == "events"
-        and _FALLBACK_RE.search(answer or "")
-        and _min_dense_distance(retrieved_docs) >= 0.88
+        and (_FALLBACK_RE.search(answer or "") or low_rerank)
+        and (_min_dense_distance(retrieved_docs) >= 0.88 or low_rerank)
     ):
         retry_query = rewrite_for_second_pass(state.get("rewritten_query") or query)
         if retry_query and retry_query != (state.get("rewritten_query") or query):
@@ -260,7 +304,7 @@ class RagAgent:
         self,
         query: str,
         top_k: int = DEFAULT_TOP_K,
-        rerank: bool = False,
+        rerank: bool = True,
         collection_name: str = "documents_collection",
         session_id: str = "",
     ) -> Dict[str, Any]:
@@ -284,7 +328,7 @@ class RagAgent:
         self,
         query: str,
         top_k: int = DEFAULT_TOP_K,
-        rerank: bool = False,
+        rerank: bool = True,
         collection_name: str = "documents_collection",
         session_id: str = "",
     ) -> Iterator[Dict[str, Any]]:
@@ -355,7 +399,7 @@ class RagAgent:
 
         answer_parts: List[str] = []
         for token in _stream_answer_tokens(
-            query=query,
+            query=retrieval_state.get("query", query),
             context=retrieval_state.get("context", ""),
             chat_history=chat_history,
         ):

@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2026"
+effective_from: "2026"
+canonical: "true"
+supersedes: ""
+---
+
 # **<mark>HM 489- International Economics (Winter 2026)</mark>** 
 
 **Instructor: Cyril Jos, FB-4** 

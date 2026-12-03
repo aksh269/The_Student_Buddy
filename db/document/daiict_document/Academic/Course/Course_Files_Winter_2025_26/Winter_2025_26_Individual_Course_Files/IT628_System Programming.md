@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "ALL"
+level: "ALL"
+admission_category: "ALL"
+academic_year: "2025-26"
+effective_from: "2025-26"
+canonical: "true"
+supersedes: ""
+---
+
 # **IT628: Systems Programming, Winter 2025-26 Course handout** 
 
 **Instructor:** Anish Mathuria 

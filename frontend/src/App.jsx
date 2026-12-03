@@ -34,7 +34,9 @@ export default function App() {
   const [messages, setMessages] = useState([]);
   const [streamingSessions, setStreamingSessions] = useState(new Set());
   const [sidebarTab, setSidebarTab] = useState("chats"); // "chats" | "events"
+  const [mobileSidebarOpen, setMobileSidebarOpen] = useState(false);
   const scrollRef = useRef(null);
+  const abortRef = useRef(null);
   const isCurrentStreaming = streamingSessions.has(currentSessionId);
 
   const isAdmin = currentUser?.role === "admin";
@@ -120,9 +122,20 @@ export default function App() {
     handleNewChat();
   };
 
+  const handleStop = useCallback(() => {
+    if (abortRef.current) {
+      abortRef.current.abort();
+      abortRef.current = null;
+    }
+  }, []);
+
   const handleSubmit = useCallback(
     async (query) => {
+      if (isCurrentStreaming) return;
       const capturedSessionId = currentSessionId;
+      const controller = new AbortController();
+      abortRef.current = controller;
+
       const userMsg = { id: nextId(), role: "user", text: query };
       const assistantId = nextId();
       const assistantMsg = {
@@ -132,6 +145,8 @@ export default function App() {
         status: "waiting-first-token",
         sources: [],
         retrievedCount: null,
+        originalQuery: query,
+        clarificationOptions: [],
       };
 
       setMessages((prev) => [...prev, userMsg, assistantMsg]);
@@ -173,8 +188,8 @@ export default function App() {
               updateAssistant({
                 text: data.answer,
                 status: "done",
+                clarificationOptions: data.clarification_options || [],
               });
-              // Refresh sessions list to display updated turn title
               loadSessions();
             },
             onError: (data) => {
@@ -183,14 +198,20 @@ export default function App() {
                 error: data.message ?? "The assistant returned an error.",
               });
             },
-          }
+          },
+          controller.signal
         );
       } catch (err) {
-        updateAssistant({
-          status: "error",
-          error: "Could not reach the server. Please check your connection and try again.",
-        });
+        if (err && err.name === "AbortError") {
+          updateAssistant({ status: "done" });
+        } else {
+          updateAssistant({
+            status: "error",
+            error: "Could not reach the server or model endpoint. Please check your connection and try again.",
+          });
+        }
       } finally {
+        abortRef.current = null;
         setStreamingSessions((prev) => {
           const next = new Set(prev);
           next.delete(capturedSessionId);
@@ -198,13 +219,13 @@ export default function App() {
         });
       }
     },
-    [currentSessionId, messages.length]
+    [currentSessionId, isCurrentStreaming, messages.length]
   );
 
   return (
     <div className="app-shell">
       {/* Sidebar for Sessions and Campus Events */}
-      <aside className="sidebar">
+      <aside className={`sidebar ${mobileSidebarOpen ? "sidebar-open" : ""}`}>
         {/* Sidebar Mode Tabs */}
         <div className="sidebar-tabs" role="tablist">
           <button
@@ -276,6 +297,14 @@ export default function App() {
       {/* Main Content Area */}
       <div className="main-content">
         <header className="app-header">
+          <button
+            type="button"
+            className="mobile-menu-btn"
+            onClick={() => setMobileSidebarOpen((v) => !v)}
+            aria-label="Toggle navigation menu"
+          >
+            ☰
+          </button>
           <div className="brand" onClick={() => setActiveView("chat")} style={{ cursor: "pointer" }}>
             <span className="brand-mark" aria-hidden="true">🎓</span>
             <span className="brand-name">StudentBuddy</span>
@@ -379,15 +408,26 @@ export default function App() {
                 </div>
               ) : (
                 <div className="message-list">
-                  {messages.map((m) => (
-                    <ChatMessage key={m.id} message={m} />
+                  {messages.map((m, idx) => (
+                    <ChatMessage
+                      key={m.id}
+                      message={m}
+                      isLastAssistant={m.role === "assistant" && idx === messages.length - 1}
+                      onQuickReply={handleSubmit}
+                      onRetry={handleSubmit}
+                    />
                   ))}
                 </div>
               )}
             </main>
 
             <footer className="input-area">
-              <ChatInput onSubmit={handleSubmit} disabled={isCurrentStreaming} />
+              <ChatInput
+                onSubmit={handleSubmit}
+                onStop={handleStop}
+                disabled={isCurrentStreaming}
+                isStreaming={isCurrentStreaming}
+              />
             </footer>
           </>
         )}

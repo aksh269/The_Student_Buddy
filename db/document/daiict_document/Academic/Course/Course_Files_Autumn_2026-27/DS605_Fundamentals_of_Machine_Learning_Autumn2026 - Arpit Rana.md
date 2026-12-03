@@ -1,3 +1,14 @@
+---
+doc_type: "course"
+programme: "M.Sc. DS"
+level: "PG"
+admission_category: "ALL"
+academic_year: "2026-27"
+effective_from: "2026-27"
+canonical: "true"
+supersedes: ""
+---
+
 # DS605: Fundamentals of Machine Learning Academic Year 2026-27 (Autumn) 
 
 |**Instructor:**|Dr. Arpit Rana (arpit_rana@dau.ac.in)|
