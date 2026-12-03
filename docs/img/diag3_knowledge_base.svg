@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="270" viewBox="0 0 1040 270" style="font-family:Inter, 'Segoe UI', Arial, sans-serif;background:#FFFFFF;">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E3A5F"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <text x="520" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1E3A5F">Figure 3: How the Knowledge Base Was Built</text>
+  <rect x="30" y="85" width="170" height="76" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2" filter="url(#shadow)"/>
+  <text x="115.0" y="117.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1E3A5F">Raw Documents</text>
+  <text x="115.0" y="137.0" text-anchor="middle" font-size="12" fill="#475569">559 markdown files</text>  <line x1="200" y1="123" x2="235" y2="123" stroke="#1E3A5F" stroke-width="2" marker-end="url(#arrow)"/>  <rect x="235" y="85" width="185" height="76" rx="10" fill="#CCFBF1" stroke="#0D9488" stroke-width="2" filter="url(#shadow)"/>
+  <text x="327.5" y="117.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1E3A5F">Clean &amp; Deduplicate</text>
+  <text x="327.5" y="137.0" text-anchor="middle" font-size="12" fill="#475569">151 duplicate groups</text>  <line x1="420" y1="123" x2="455" y2="123" stroke="#0D9488" stroke-width="2" marker-end="url(#arrow-teal)"/>  <rect x="455" y="85" width="185" height="76" rx="10" fill="#CCFBF1" stroke="#0D9488" stroke-width="2" filter="url(#shadow)"/>
+  <text x="547.5" y="117.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1E3A5F">Add Metadata Labels</text>
+  <text x="547.5" y="137.0" text-anchor="middle" font-size="12" fill="#475569">Programme, year, topic</text>  <line x1="640" y1="123" x2="675" y2="123" stroke="#0D9488" stroke-width="2" marker-end="url(#arrow-teal)"/>  <rect x="675" y="85" width="165" height="76" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2" filter="url(#shadow)"/>
+  <text x="757.5" y="117.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1E3A5F">Split into Sections</text>
+  <text x="757.5" y="137.0" text-anchor="middle" font-size="12" fill="#475569">Structured chunks</text>  <line x1="840" y1="123" x2="875" y2="123" stroke="#1E3A5F" stroke-width="2" marker-end="url(#arrow)"/>  <rect x="875" y="85" width="140" height="76" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2" filter="url(#shadow)"/>
+  <text x="945.0" y="117.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1E3A5F">Search Indexes</text>
+  <text x="945.0" y="137.0" text-anchor="middle" font-size="12" fill="#475569">Dense + Keyword</text>  <g transform="translate(260,225)">
+    <rect x="0" y="0" width="14" height="14" rx="3" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+    <text x="22" y="12" font-size="12" fill="#475569">Existing / Core</text>
+    <rect x="145" y="0" width="14" height="14" rx="3" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+    <text x="167" y="12" font-size="12" font-weight="600" fill="#0D9488">New or Changed in This Project</text>
+    <rect x="385" y="0" width="14" height="14" rx="3" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+    <text x="407" y="12" font-size="12" fill="#D97706">Decision / Gate</text>
+  </g>
+</svg>
