@@ -464,7 +464,7 @@ To compare apples-to-apples against the original 138-query baseline, we re-ran a
 3. **Reranker and ablations not yet run:** Cross-encoder reranking, chunk-size ablations, and second-model comparisons remain unexecuted.
 4. **Partially verified test set:** **30 of 132** gold test questions are still flagged for human verification, and category sizes are small (e.g., only 1 event question and 5 ambiguous questions per split).
 5. **11 documents missing from the knowledge base:** Students still cannot get grounded answers for: (1) semester result-checking steps in UniRP, (2) campus main gate timings and visitor entry rules, (3) a unified scholarship document checklist, (4) total faculty headcount including adjuncts, (5) a backlog advising contact directory, (6) student name-correction procedures, (7) exam rechecking/re-evaluation rules, (8) library, sports complex, and gym hours, (9) campus food court directory, (10) creche facility timings, and (11) Summer Research Internship 2026 stipend and project list.
-6. **No real-student trial:** No live user study with DAU students has been conducted yet.
+
 
 ---
 
@@ -474,6 +474,8 @@ To compare apples-to-apples against the original 138-query baseline, we re-ran a
 2. **Fill the 11 missing documents and verify gold answers:** Collect the missing campus SOPs and review the 30 flagged test questions.
 3. **Use an independent judge and run a student study:** Replace same-model judging and measure real multi-turn clarification satisfaction.
 4. **Resolve remaining Edge UI edge cases:** Route explicit privacy/malpractice queries before the clarification gate and recognise `"M.Sc. Data Science"` directly in eligibility rules.
+5. **Google Email Authentication (OAuth 2.0):** Add Google email sign-in (restricted to `@dau.ac.in` / `@daiict.ac.in` student and faculty accounts) to clearly identify each user, simplify role-based authorization (student vs admin), and tie chat history and feedback safely to verified accounts.
+
 
 ---
 
@@ -510,6 +512,7 @@ By auditing 559 university documents, removing search boilerplate, adding struct
 - `data_audit/`: Corpus inventory (`inventory.csv`) and 42-query probe report (`probe_report.md`)
 - `eval/` & `qa/`: Gold benchmarks (`gold.jsonl`, `gold_dev.jsonl`, `gold_test.jsonl`), vague suite (`vague_set.jsonl`), and evaluation scripts
 - `frontend/`: React + Vite chat interface
+- `tests/`: Automated unit and contract test suite (`pytest`)
 - `results/` & `docs/img/`: Saved experiment JSON outputs and figure assets
 
 ### B. How to Run
