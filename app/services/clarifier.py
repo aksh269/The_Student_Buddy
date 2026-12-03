@@ -11,7 +11,7 @@ from typing import Any, Dict, List, Optional, Tuple
 import yaml
 
 from app.services.chunking import parse_frontmatter
-from app.services.normalization import extract_query_entities
+from app.services.normalization import correct_query_typos, extract_query_entities
 
 LOGGER = logging.getLogger(__name__)
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -61,14 +61,33 @@ def _load_corpus_programmes() -> Dict[str, Dict[str, List[str]]]:
     }
 
 
+_PROG_DISPLAY: Dict[str, str] = {
+    "M.Sc. IT": "M.Sc. IT",
+    "M.Sc. DS": "M.Sc. Data Science",
+    "M.Sc. AA": "M.Sc. Agriculture Analytics",
+    "M.Tech ICT": "M.Tech ICT",
+    "M.Des CD": "M.Des (Communication Design / IUxD)",
+    "M.Des IUxD": "M.Des (Communication Design / IUxD)",
+}
+
+
+def _format_corpus_programmes(progs: List[str]) -> List[str]:
+    out: List[str] = []
+    for p in progs:
+        disp = _PROG_DISPLAY.get(p, p)
+        if disp not in out:
+            out.append(disp)
+    return out
+
+
 def build_corpus_options(doc_type: str = "programme_overview", level: Optional[str] = None) -> List[str]:
     """Derive 2-5 numbered options + Other from actual corpus front-matter."""
     idx = _load_corpus_programmes()
     by_level = idx.get(doc_type) or idx.get("programme_overview") or {}
     if level and by_level.get(level):
-        progs = by_level[level]
+        progs = _format_corpus_programmes(by_level[level])
     else:
-        progs = by_level.get("ALL") or []
+        progs = _format_corpus_programmes(by_level.get("ALL") or [])
 
     if len(progs) > 5 and not level:
         return ["UG (B.Tech / BS-MS)", "PG (M.Sc. / M.Tech / M.Des)", "PhD", "Other"]
@@ -203,6 +222,9 @@ def check_clarification_needed(
     """
     if not enabled or not query or not query.strip():
         return None
+    query = correct_query_typos(query)
+    if _COURSE_CODE_RE.search(query):
+        return None
 
     cfg = _load_clarify_config()
     max_turns = int(cfg.get("max_clarification_turns", 2))
@@ -256,9 +278,12 @@ def check_clarification_needed(
                     doc_type=spec.get("doc_type", "programme_overview"),
                     level=slots.get("level"),
                 )
+                q_prompt = spec["question"]
+                if slots.get("level") == "PG" and "programme" in missing:
+                    q_prompt = "Which master's programme do you mean?"
                 return {
                     "reason": f"missing_slots:{','.join(missing)}",
-                    "question": format_clarification_question(spec["question"], opts),
+                    "question": format_clarification_question(q_prompt, opts),
                     "options": opts,
                 }
             return None  # Intent matched and all required slots are present
@@ -296,6 +321,8 @@ def check_retrieval_spread(
     """
     if not retrieved_docs or len(retrieved_docs) < 3:
         return None
+    if _COURSE_CODE_RE.search(query):
+        return None
     cfg = _load_clarify_config()
     if chat_history and count_clarification_turns(chat_history) >= int(cfg.get("max_clarification_turns", 2)):
         return None
@@ -311,16 +338,27 @@ def check_retrieval_spread(
     if len(query.split()) > 10:
         return None
     progs: set[str] = set()
+    years: set[str] = set()
     for d in retrieved_docs[:6]:
         meta = d.get("metadata") or {}
         doc_progs = [pr.strip() for pr in str(meta.get("programme") or "").split(";") if pr.strip() and pr.strip() != "ALL"]
         if len(doc_progs) == 1:
             progs.add(doc_progs[0])
+        yr = str(meta.get("effective_from") or meta.get("academic_year") or "").strip()
+        if yr and yr.upper() != "ALL":
+            years.add(yr)
     if len(progs) >= 3:
-        opts = sorted(progs)[:5] + ["Other"]
+        opts = _format_corpus_programmes(sorted(progs))[:5] + ["Other"]
         return {
             "reason": f"retrieval_spread:{len(progs)}_programmes",
             "question": format_clarification_question("Your question applies to multiple programmes. Which one do you mean?", opts),
+            "options": opts,
+        }
+    if len(years) >= 3:
+        opts = sorted(years, reverse=True)[:5] + ["Other"]
+        return {
+            "reason": f"retrieval_spread:{len(years)}_years",
+            "question": format_clarification_question("This rule varies by batch/academic year. Which year do you mean?", opts),
             "options": opts,
         }
     return None

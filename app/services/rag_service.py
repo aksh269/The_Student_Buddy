@@ -407,7 +407,53 @@ def _entity_and_canonical_bonus(query: str, doc: Dict[str, Any]) -> float:
     yr = entities.get("academic_year")
     if yr and yr in combined:
         bonus += 0.004
+    if str(meta.get("doc_type") or "").lower() == "faq":
+        bonus += 0.008
     return bonus
+
+
+def _infer_doc_level(doc: Dict[str, Any]) -> str:
+    meta = doc.get("metadata") or {}
+    lvl = str(meta.get("level") or "").upper()
+    sp = str(meta.get("source_path") or doc.get("id") or "").lower()
+    if "undergraduate" in sp or "btech_" in sp or "bs_ms_" in sp:
+        return "UG"
+    if "postgraduate" in sp or "mtech_" in sp or "msc_" in sp or "mdes_" in sp or "m_sc_" in sp or "m_tech_" in sp or "m_des_" in sp:
+        return "PG"
+    if "phd" in sp or "doctoral" in sp:
+        return "PHD"
+    if lvl in {"UG", "PG", "PHD"}:
+        return lvl
+    return "ALL"
+
+
+def _filter_by_query_level(documents: List[Dict[str, Any]], query: str) -> List[Dict[str, Any]]:
+    """Enforce hard level filtering (UG vs PG vs PhD) when the query targets a single level."""
+    if not query or not documents:
+        return documents
+    from app.services.normalization import extract_query_entities
+
+    ents = extract_query_entities(query)
+    q_low = query.lower()
+    if re.search(r"\b(?:all|compare|both)\b", q_low):
+        return documents
+    target = (ents.get("level") or "").upper()
+    if target not in {"UG", "PG", "PHD"}:
+        return documents
+
+    is_faculty_query = bool(re.search(r"\b(?:faculty|professor|assistant\s+professor|associate\s+professor|sabbatical|probation|teaching\s+track)\b", q_low))
+    filtered: List[Dict[str, Any]] = []
+    for doc in documents:
+        meta = doc.get("metadata") or {}
+        sp = str(meta.get("source_path") or doc.get("id") or "").lower()
+        if not is_faculty_query and "/faculty" in sp or sp.startswith("faculty/"):
+            if not is_faculty_query:
+                continue
+        doc_lvl = _infer_doc_level(doc)
+        meta_lvl = str(meta.get("level") or "").upper()
+        if doc_lvl == target or (doc_lvl == "ALL" and (not meta_lvl or meta_lvl == "ALL" or target in meta_lvl)):
+            filtered.append(doc)
+    return filtered if filtered else documents
 
 
 def _fuse_candidates(
@@ -429,10 +475,8 @@ def _fuse_candidates(
     if query and getattr(app_config, "USE_METADATA_FILTERS", True):
         for key, doc in fused.items():
             scores[key] += _entity_and_canonical_bonus(query, doc)
-    return [
-        fused[key]
-        for key, _ in scores.most_common(RETRIEVAL_CANDIDATES)
-    ]
+    ranked = [fused[key] for key, _ in scores.most_common(RETRIEVAL_CANDIDATES)]
+    return _filter_by_query_level(ranked, query)
 
 
 def _retrieve_documents(
@@ -599,6 +643,24 @@ def _inject_authority_docs(
     return final_docs
 
 
+def format_clean_source_title(document: Dict[str, Any]) -> str:
+    """Build a readable document title with effective year from front-matter, never chunk IDs."""
+    meta = document.get("metadata") or {}
+    title = str(meta.get("document_title") or meta.get("ai_title") or "").strip()
+    if not title:
+        raw = str(meta.get("source_file") or meta.get("source_path") or document.get("id") or "Institute Document")
+        title = raw.split("/")[-1]
+        title = re.sub(r"\.md(_\d+)?$", "", title, flags=re.I).replace("_", " ").strip()
+    title = re.sub(r"\s+", " ", title)
+    prog = str(meta.get("programme") or "").strip()
+    if prog and prog != "ALL" and ";" not in prog and prog.lower() not in title.lower():
+        title = f"{prog} — {title}"
+    eff = str(meta.get("effective_from") or meta.get("academic_year") or "").strip()
+    if eff and eff.upper() != "ALL" and eff not in title:
+        return f"{title}, {eff}"
+    return title
+
+
 def _format_context(documents: List[Dict[str, Any]], max_chars: int = 12800) -> str:
     # Build a readable, source-titled context block capped by character budget.
     if not documents:
@@ -610,21 +672,11 @@ def _format_context(documents: List[Dict[str, Any]], max_chars: int = 12800) -> 
 
     for index, document in enumerate(ordered_docs, start=1):
         metadata = document.get("metadata") or {}
-        source_title = (
-            metadata.get("document_title")
-            or metadata.get("source_file")
-            or metadata.get("source_path")
-            or document.get("id")
-        )
-        source_path = metadata.get("source_path")
-        effective_date = metadata.get("effective_from") or metadata.get("academic_year") or ""
+        clean_title = format_clean_source_title(document)
         section = metadata.get("section")
 
-        doc_label = source_path or source_title
-        header = f"[Document: {doc_label}"
-        if effective_date:
-            header += f" | Effective: {effective_date}"
-        if section and section != source_title:
+        header = f"[Document: {clean_title}"
+        if section and section != clean_title:
             header += f" | Section: {section}"
         header += "]"
 
@@ -1160,6 +1212,70 @@ _FRIENDLY_LLM_ERROR = (
     "Please try again in a few moments."
 )
 
+_SITUATIONAL_RE = re.compile(
+    r"\b(?:what\s+happens|will\s+this\s+work|can\s+(?:she|he|they)|is\s+(?:the\s+)?student\s+eligible|"
+    r"what\s+penalt(?:y|ies)|what\s+are\s+(?:her|his)\s+options|what\s+will\s+(?:it|the\s+student)\s+cost|"
+    r"what\s+consequences|what\s+support\s+can|i\s+have\s+\d|a\s+student\s+(?:has|is|was|with|admitted|whose|fractures|caught|skipped|could\s+not)|"
+    r"an\s+(?:industry|m\.?\s*sc|m\.?\s*tech)|cpi\s+of\s+\d|spi\s+(?:is|of)\s+\d)\b",
+    re.I,
+)
+_LONG_RE = re.compile(
+    r"\b(?:describe|explain|compare|eligibility\s+and\s+selection|structure\s+and\s+eligibility|"
+    r"rules\s+students\s+must\s+follow|composition\s+and\s+responsibilities|step-by-step|"
+    r"purposes,\s*limits|in\s+detail|detailed|elaborate|full\s+policy|salary,\s*teaching\s+load)\b",
+    re.I,
+)
+
+
+def classify_question_type(query: str) -> str:
+    """Classify a query into Short, Long, or Situational."""
+    q = (query or "").strip()
+    if _SITUATIONAL_RE.search(q):
+        return "Situational"
+    if _LONG_RE.search(q) or len(q.split()) >= 18:
+        return "Long"
+    return "Short"
+
+
+def token_budget_for_type(qtype: str) -> int:
+    return {"Short": 250, "Long": 700, "Situational": 600}.get(qtype, 450)
+
+
+def _ends_mid_sentence(text: str) -> bool:
+    s = (text or "").rstrip()
+    if not s:
+        return False
+    return s[-1] not in ".!?*`)]\"'"
+
+
+def _trim_to_last_sentence(text: str) -> str:
+    s = (text or "").rstrip()
+    m = list(re.finditer(r"[.!?](?=\s|$)", s))
+    if m:
+        return s[: m[-1].end()] + " Ask me to continue for the rest."
+    return s + " Ask me to continue for the rest."
+
+
+def verify_situational_arithmetic(answer: str) -> str:
+    """Check explicit simple arithmetic (A + B = C, A x B = C) in situational answers."""
+    if not answer:
+        return answer
+    # Check patterns like "2,500 + 1,000 = 3,500" or "4 x 300 = 1,200"
+    def _num(s: str) -> float:
+        return float(s.replace(",", ""))
+
+    m_add = re.search(r"([\d,]+)\s*\+\s*([\d,]+)\s*=\s*(?:Rs\.?\s*)?([\d,]+)", answer)
+    if m_add:
+        a, b, c = _num(m_add.group(1)), _num(m_add.group(2)), _num(m_add.group(3))
+        if abs((a + b) - c) > 1e-6:
+            return answer + f"\n\n*(Arithmetic check note: {int(a)} + {int(b)} = {int(a + b)}.)*"
+    m_mul = re.search(r"([\d,]+(?:\.\d+)?)\s*[x×\*]\s*([\d,]+(?:\.\d+)?)\s*=\s*(?:Rs\.?\s*)?([\d,]+(?:\.\d+)?)", answer)
+    if m_mul:
+        a, b, c = _num(m_mul.group(1)), _num(m_mul.group(2)), _num(m_mul.group(3))
+        if abs((a * b) - c) > 1e-2:
+            return answer + f"\n\n*(Arithmetic check note: {a:g} × {b:g} = {a * b:g}.)*"
+    return answer
+
 
 def _generate_answer(query: str, context: str, chat_history: List[Dict[str, str]] = None) -> str:
     # Ask the model for the final response using the retrieved context within token budget.
@@ -1168,18 +1284,20 @@ def _generate_answer(query: str, context: str, chat_history: List[Dict[str, str]
     use_concise = bool(getattr(app_config, "CONCISE_SYNTHESIS", False))
     sys_prompt = CONCISE_SYSTEM_PROMPT if use_concise else SYSTEM_PROMPT
     user_tmpl = CONCISE_USER_PROMPT_TEMPLATE if use_concise else USER_PROMPT_TEMPLATE
+    qtype = classify_question_type(query)
+    max_out = token_budget_for_type(qtype)
+
     messages = [
         {"role": "system", "content": sys_prompt},
     ]
     messages.extend(chat_history)
     user_content = user_tmpl.format(query=query, context=context)
-    if use_concise and re.search(r"\b(in\s+detail|detailed|elaborate|full\s+policy)\b", query or "", re.IGNORECASE):
-        user_content += "\nNote: The user explicitly asked for full details — provide a comprehensive, structured breakdown covering all clauses, roles, and rules in the evidence without cutting off at 120 words."
+    user_content += f"\nQuestion type: {qtype}."
     messages.append({"role": "user", "content": user_content})
-    messages = fit_messages_to_token_budget(messages, max_output_tokens=380)
+    messages = fit_messages_to_token_budget(messages, max_output_tokens=max_out)
     model = _get_generation_model()
     comp_kwargs = _completion_kwargs(model, messages, stream=False)
-    comp_kwargs.setdefault("max_tokens", 380)
+    comp_kwargs["max_tokens"] = max_out
     comp_kwargs.setdefault("timeout", 45)
     try:
         try:
@@ -1194,7 +1312,32 @@ def _generate_answer(query: str, context: str, chat_history: List[Dict[str, str]
         return _FRIENDLY_LLM_ERROR
     from app.services.guardrails import has_repetition_or_contradiction, validate_and_sanitize_output
 
-    raw_text = response.choices[0].message.content or ""
+    choice = response.choices[0]
+    raw_text = choice.message.content or ""
+    finish_reason = getattr(choice, "finish_reason", None)
+
+    if finish_reason == "length" or (isinstance(finish_reason, str) and len(raw_text.split()) >= 20 and _ends_mid_sentence(raw_text)):
+        cont_msgs = fit_messages_to_token_budget(
+            messages
+            + [
+                {"role": "assistant", "content": raw_text},
+                {"role": "user", "content": "Finish the incomplete sentence and remaining key points concisely in 2 to 4 sentences."},
+            ],
+            max_output_tokens=220,
+        )
+        cont_kwargs = _completion_kwargs(model, cont_msgs, stream=False)
+        cont_kwargs["max_tokens"] = 220
+        cont_kwargs.setdefault("timeout", 30)
+        try:
+            cont_resp = client.chat.completions.create(**cont_kwargs)
+            cont_txt = _strip_think_tags(cont_resp.choices[0].message.content or "")
+            if cont_txt:
+                raw_text = (raw_text.rstrip() + " " + cont_txt.lstrip()).strip()
+        except Exception:
+            pass
+        if _ends_mid_sentence(raw_text):
+            raw_text = _trim_to_last_sentence(raw_text)
+
     issue = has_repetition_or_contradiction(raw_text)
     if issue:
         LOGGER.warning("Detected %s in generated answer; regenerating once.", issue)
@@ -1202,13 +1345,13 @@ def _generate_answer(query: str, context: str, chat_history: List[Dict[str, str]
             messages + [
                 {
                     "role": "system",
-                    "content": "Your previous draft had repetition or self-contradiction. Rewrite concisely in <= 120 words without repeating any sentence.",
+                    "content": "Your previous draft had repetition or self-contradiction. Rewrite concisely without repeating any sentence.",
                 }
             ],
-            max_output_tokens=300,
+            max_output_tokens=max_out,
         )
         retry_kwargs = _completion_kwargs(model, retry_msgs, stream=False)
-        retry_kwargs.setdefault("max_tokens", 300)
+        retry_kwargs["max_tokens"] = max_out
         retry_kwargs.setdefault("timeout", 45)
         try:
             retry_resp = client.chat.completions.create(
@@ -1224,6 +1367,8 @@ def _generate_answer(query: str, context: str, chat_history: List[Dict[str, str]
         context=context if use_concise else "",
         query=query,
     )
+    if qtype == "Situational":
+        answer = verify_situational_arithmetic(answer)
     return answer
 
 
@@ -1234,18 +1379,20 @@ def _stream_answer_tokens(query: str, context: str, chat_history: List[Dict[str,
     use_concise = bool(getattr(app_config, "CONCISE_SYNTHESIS", False))
     sys_prompt = CONCISE_SYSTEM_PROMPT if use_concise else SYSTEM_PROMPT
     user_tmpl = CONCISE_USER_PROMPT_TEMPLATE if use_concise else USER_PROMPT_TEMPLATE
+    qtype = classify_question_type(query)
+    max_out = token_budget_for_type(qtype)
+
     messages = [
         {"role": "system", "content": sys_prompt},
     ]
     messages.extend(chat_history)
     user_content = user_tmpl.format(query=query, context=context)
-    if use_concise and re.search(r"\b(in\s+detail|detailed|elaborate|full\s+policy)\b", query or "", re.IGNORECASE):
-        user_content += "\nNote: The user explicitly asked for full details — provide a comprehensive, structured breakdown covering all clauses, roles, and rules in the evidence without cutting off at 120 words."
+    user_content += f"\nQuestion type: {qtype}."
     messages.append({"role": "user", "content": user_content})
-    messages = fit_messages_to_token_budget(messages, max_output_tokens=380)
+    messages = fit_messages_to_token_budget(messages, max_output_tokens=max_out)
     model = _get_generation_model()
     stream_kwargs = _completion_kwargs(model, messages, stream=True)
-    stream_kwargs.setdefault("max_tokens", 380)
+    stream_kwargs["max_tokens"] = max_out
     stream_kwargs.setdefault("timeout", 45)
     try:
         response = client.chat.completions.create(**stream_kwargs)
@@ -1305,6 +1452,29 @@ def _stream_answer_tokens(query: str, context: str, chat_history: List[Dict[str,
     if pending and not in_think:
         answer_parts.append(pending)
         yield pending
+
+    full_streamed = "".join(answer_parts).strip()
+    if full_streamed and len(full_streamed.split()) >= 20 and _ends_mid_sentence(full_streamed):
+        cont_msgs = fit_messages_to_token_budget(
+            messages
+            + [
+                {"role": "assistant", "content": full_streamed},
+                {"role": "user", "content": "Finish the incomplete sentence and remaining key points concisely in 2 to 4 sentences."},
+            ],
+            max_output_tokens=200,
+        )
+        cont_kwargs = _completion_kwargs(model, cont_msgs, stream=False)
+        cont_kwargs["max_tokens"] = 200
+        cont_kwargs.setdefault("timeout", 25)
+        try:
+            cont_resp = client.chat.completions.create(**cont_kwargs)
+            cont_txt = _strip_think_tags(cont_resp.choices[0].message.content or "")
+            if cont_txt:
+                suffix = " " + cont_txt.lstrip()
+                answer_parts.append(suffix)
+                yield suffix
+        except Exception:
+            pass
 
     return "".join(answer_parts).strip()
 

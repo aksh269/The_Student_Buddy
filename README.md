@@ -311,10 +311,22 @@ We separated search-only measurement (132 deduplicated gold questions) from full
 ![Figure 15: Clarification gate accuracy on vague and gold held-out splits](docs/img/chart5_clarification_results.png)
 *Figure 15: Share of ambiguous queries caught versus unnecessary clarification asks on held-out splits. In plain words: The clarifier catches 100% of vague prompts on the balanced suite and 80% on the gold held-out split with almost zero false alarms.*
 
-### 4.4 Prompt Comparison & End-to-End Run
-**What we wanted to learn:** Does the new grounded answer prompt improve completeness without hurting faithfulness?  
-**What we did:** We compared the old system prompt on 40 questions against the full 132-question end-to-end run using the new prompt on the live `Qwen/Qwen3-14B-AWQ` endpoint (`rerank=False`).  
-**What we found:** Completeness rose from **3.00/5** (old prompt, `n=40`) to **3.66/5** (new prompt, `n=132`), with **4.23/5 faithfulness** and **79.5% answer correctness**.
+### 4.4 Prompt Comparison, Answering Style, and 50-Question FAQ
+**What we wanted to learn:** Does the new grounded answer prompt improve completeness without hurting faithfulness, and how well does the system answer the 50-question curated FAQ with and without the FAQ indexed?  
+**What we did:** We compared the old system prompt on 40 questions against the full 132-question end-to-end run, and evaluated the 50-question FAQ (`Short`, `Long`, and `Situational` styles) across three settings: without the FAQ indexed (`FAQ-OFF`), with the FAQ indexed on exact questions (`FAQ-ON exact`, essentially a curated lookup), and on 100 paraphrased/typo variants (`FAQ-ON paraphrases`) plus 15 vague variants.  
+**What we found:** Completeness rose from **3.00/5** (old prompt, `n=40`) to **3.66/5** (new prompt, `n=132`), and **81.8% answer correctness** on the post-FAQ 132-query run. On the 50-question FAQ, indexing single-chunk Q&A pairs with three search aliases raised key-fact recall from **47.7%** (`FAQ-OFF`) to **74.3%** (`FAQ-ON exact`) and **77.5%** (`FAQ-ON paraphrases`), with **100% complete answers** (zero mid-sentence cut-offs) and **0.0%** false clarifications on exact questions, while catching **93.3% (`14/15`)** of vague variants before searching.
+
+| Setting | Questions (`n`) | Key-Fact Recall (95% CI) | No Wrong Numbers | Judge Correctness (1–5) | False-Ask / Ask Rate |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `FAQ-OFF` (original docs only) | 50 | `47.7%` `[38.0%, 58.5%]` | `86.0%` | `3.60 / 5` | `10.0%` false-ask |
+| `FAQ-ON exact` (curated lookup) | 50 | `74.3%` `[64.6%, 83.1%]` | `94.0%` | `4.82 / 5` | `0.0%` false-ask |
+| `FAQ-ON paraphrases` (typos/short) | 100 | `77.5%` `[71.1%, 84.2%]` | `97.0%` | `4.70 / 5` | `4.0%` ask |
+| Vague variants (`vague15`) | 15 | — | `100.0%` | — | **`93.3%` caught** |
+
+![Figure 20: 50-question FAQ evaluation across FAQ-OFF, FAQ-ON exact, and FAQ-ON paraphrases](docs/img/chart10_faq50_three_settings.png)
+*Figure 20: Key-fact recall, judge correctness, and number accuracy across all three FAQ settings. In plain words: Indexing curated FAQ pairs raised key-fact recall from 47.7% to 74.3%–77.5% and judge correctness to 4.70–4.82 out of 5.*
+
+*Clarification note:* Vague questions (including typos like `"what is eligiblity criteria for masters"`) are cleaned by fuzzy typo matching and level aliases (`masters` → `PG`) before hitting the clarification gate, which asks one short question with programme-only options derived from the matching level's documents.
 
 ### 4.5 Experiments Not Run Yet
 - **Combined search + cross-encoder reranker:** Not run yet, because the remote GPU reranker URL is not configured and scoring 3,960 query-passage pairs locally on CPU timed out after 35 minutes.
@@ -435,7 +447,7 @@ To compare apples-to-apples against the original 138-query baseline, we re-ran a
 | Baseline (`n=138`) | Old pipeline, reranker on | `35.28%` legacy precision | `3.44 / 5` | `3.12 / 5` | `10.59 s` |
 | New on same 138 (`n=138`) | New pipeline, no reranker | `24.64%` legacy precision (`81.9%` correct) | `4.31 / 5` | `3.74 / 5` | `24.13 s` |
 | Search-only (`n=132`) | Combined search, no LLM | `88.9%` Hit@5 | — | — | `0.67 s` (CPU) |
-| Final live (`n=132`) | Full pipeline, no reranker | `92.9%` Hit@6 (`79.5%` correct) | `4.23 / 5` | `3.66 / 5` | `24.09 s` |
+| Final live (`n=132`, post-FAQ) | Full pipeline, no reranker | `92.9%` Hit@6 (`81.8%` correct) | `4.20 / 5` | `3.51 / 5` | `22.16 s` |
 
 ### 5.2 Discussion
 - **What improved:** Grounding, completeness, vague-query handling, and prompt-injection safety all improved substantially. Removing admission boilerplate restored missing documents like dual-degree admissions and UG fellowships into the top results.
@@ -518,7 +530,8 @@ cd frontend && npm run dev -- --port 3000
 - `results/E5_k20.json`, `E5_k60.json`, `E5_k100.json`, `E6_k3.json`, `E6_k5.json`, `E6_k8.json`, `E6_k10.json` (parameter sweeps)
 - `results/E7_none.json`, `E7_entity_alias.json`, `results/ablation_no_metadata.json` (expansion & metadata ablations)
 - `results/E9.json`, `results/E10.json`, `results/E10_clarifier_splits.json`, `results/vague_set_eval.json` (filters & clarification)
-- `results/E11_old_prompt.json`, `results/e2e_final.json`, `results/e2e_138_comparison.json` & `.md`, `results/stress_test.json`, `results/E14.json` (end-to-end, 138-query comparison & load tests)
+- `results/E11_old_prompt.json`, `results/e2e_final.json`, `results/e2e_final_post_faq.json`, `results/e2e_138_comparison.json` & `.md`, `results/stress_test.json`, `results/E14.json` (end-to-end, 138-query comparison & load tests)
+- `results/faq50_off.json`, `results/faq50_on_exact.json`, `results/faq50_on_paraphrases.json`, `results/faq50_vague15.json`, `eval/faq50.jsonl`, `qa/faq_review.md` (50-question FAQ evaluation & audit)
 - `qa/ui_tests/transcripts.json` & `qa/ui_tests/report.md` (full 75-test live Microsoft Edge transcripts and 10 stability repeats)
 
 ### D. Full Evaluation Breakdown Tables

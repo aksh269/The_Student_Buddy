@@ -3,14 +3,16 @@ export default function SourceList({ sources }) {
 
   const getDisplayTitle = (doc) => {
     if (doc.title) return doc.title;
-    if (doc.id) {
-      const filename = doc.id.split("/").pop();
-      return filename.replace(/\.md(_\d+)?$/, "");
+    const raw = doc.full_path || doc.id || "";
+    if (raw) {
+      const filename = raw.split("/").pop();
+      return filename.replace(/\.md(_\d+)?$/, "").replace(/_/g, " ");
     }
-    return "Untitled document";
+    return "Institute document";
   };
 
   const getEffectiveDate = (doc) => {
+    if (doc.effective_year) return doc.effective_year;
     const meta = doc.metadata || {};
     return meta.effective_from || meta.academic_year || "";
   };
@@ -21,10 +23,12 @@ export default function SourceList({ sources }) {
       <div className="source-chips">
         {sources.map((doc, idx) => {
           const eff = getEffectiveDate(doc);
+          const title = getDisplayTitle(doc);
+          const showEff = eff && !title.includes(eff);
           return (
-            <span key={doc.id ?? idx} className="source-chip" title={doc.id || ""}>
-              <span className="source-chip-name">{getDisplayTitle(doc)}</span>
-              {eff && <span className="source-chip-date">{eff}</span>}
+            <span key={doc.id ?? idx} className="source-chip" title={doc.full_path || doc.id || ""}>
+              <span className="source-chip-name">{title}</span>
+              {showEff && <span className="source-chip-date">{eff}</span>}
             </span>
           );
         })}

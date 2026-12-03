@@ -1,0 +1,25 @@
+{
+  "step1": {
+    "query": "what is eligiblity criteria for masters",
+    "answer": "Which master's programme do you mean?\n1) M.Des (Communication Design / IUxD)  2) M.Sc. Agriculture Analytics  3) M.Sc. Data Science  4) M.Sc. IT  5) M.Tech ICT  6) Other",
+    "options": [
+      "M.Des (Communication Design / IUxD)",
+      "M.Sc. Agriculture Analytics",
+      "M.Sc. Data Science",
+      "M.Sc. IT",
+      "M.Tech ICT",
+      "Other"
+    ]
+  },
+  "step2": {
+    "query": "what is eligiblity criteria for M.Sc. IT",
+    "answer": "A Bachelor’s degree holder from a recognized University in any stream with an aggregate of 60% marks, or its equivalent as per the norms set by the degree granting institute/university, in the qualifying degree examination is eligible to apply [MSC_IT | Section: 90 Minutes]. Candidates appearing in their final Degree examination and expecting to complete it by July 2026 may also apply, but they must submit their degree certificates or proof of completion of the Degree before 30th October 2026 [MSC_IT | Section: 90 Minutes]. The decision of the concerned authorities of DA-IICT regarding eligibility of any candidate shall be final [MSC_IT | Section: 90 Minutes].",
+    "sources": [
+      "MSC_IT",
+      "Academic Requirements for the M Sc (IT) Program",
+      "logo",
+      "MTech_ICT - All_India_Category",
+      "MSC_IT"
+    ]
+  }
+}

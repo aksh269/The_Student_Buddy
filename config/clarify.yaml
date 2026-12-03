@@ -2,7 +2,7 @@ version: 1
 max_clarification_turns: 2
 
 universal_no_clarify:
-  pattern: '\b(?:bonafide|id\s+card|hostel\s+(?:room|maintenance|complaint|allocation)|wifi|wi-?fi|library\s+(?:timings?|hours?)|transcript|fee\s+(?:payment\s+)?receipt|correct\s+my\s+name|name\s+is\s+spelled|ragging|vehicle\s+rules?|code\s+of\s+conduct|creche|visitor|director|dean|registrar|sports\s+(?:playing\s+)?facilit|payment\s+gateway|rechecking|re-?evaluation|dual\s+degree|food\s+court|naac|escalat)\b'
+  pattern: '\b(?:bonafide|id\s+card|hostel\s+(?:room|maintenance|complaint|allocation)|wifi|wi-?fi|library\s+(?:timings?|hours?)|transcript|fee\s+(?:payment\s+)?receipt|correct\s+my\s+name|name\s+is\s+spelled|ragging|vehicle\s+rules?|code\s+of\s+conduct|creche|visitor|director|dean|registrar|sports\s+(?:playing\s+)?facilit|payment\s+gateway|rechecking|re-?evaluation|dual\s+degree|food\s+court|naac|escalat|leave\s+policy|exam(?:ination)?\s+hall\s+rules?|grievance\s+(?:redressal|process)|placement\s+categor|categoris(?:e|es)\s+recruiting\s+companies)\b'
 
 word_ambiguities:
   gate:
@@ -106,8 +106,8 @@ intents:
 
   admissions:
     doc_type: "admissions"
-    pattern: '\b(?:eligibility(?:\s+criteria)?|admission\s+process|how\s+to\s+get\s+admission|seats?(?:\s+offered|\s+available)?)\b'
-    exclude_pattern: '\b(?:placement|company|scholarship|fellowship|backlog|cgpa|compare|more\s+seats|all\s+india.*gujarat)\b'
+    pattern: '\b(?:eligibility(?:\s+criteria)?|admission\s+process|how\s+to\s+get\s+admission|seats?(?:\s+offered|\s+available)?|programme\s+structure|program\s+structure)\b'
+    exclude_pattern: '\b(?:placement|company|scholarship|fellowship|backlog|cgpa|compare|more\s+seats|all\s+india.*gujarat|associate\s+professor|faculty)\b'
     required_slots: ["programme"]
     question: "Which programme are you asking about?"
 
@@ -120,14 +120,14 @@ intents:
 
   masters_policy:
     doc_type: "policy"
-    pattern: '\b(?:masters?|postgraduate|pg)\b.*\b(?:course\s+policy|rules?|curriculum|grading)\b|\b(?:course\s+policy|rules?)\b.*\b(?:masters?|pg)\b'
+    pattern: '\b(?:masters?|postgraduate|pg)\b.*\b(?:course\s+policy|rules?|curriculum|grading|eligibility|admissions?|fees?|credits?)\b|\b(?:course\s+policy|rules?|eligibility|admissions?|fees?)\b.*\b(?:masters?|pg)\b'
     required_slots: ["programme"]
-    question: "Which masters programme do you mean?"
+    question: "Which master's programme do you mean?"
 
   course_policy:
     doc_type: "policy"
-    pattern: '\b(?:course\s+policy|academic\s+rules?|grading\s+policy|backlog\s+rules?|unable\s+to\s+register|fail\s+in\s+a\s+subject)\b'
-    exclude_pattern: '\b(?:placement|cgpa\s+of|step-by-step\s+plan)\b'
+    pattern: '\b(?:course\s+policy|academic\s+rules?|grading\s+policy|backlog\s+rules?|credits?\s+required|credit\s+requirements?|unable\s+to\s+register|fail\s+in\s+a\s+subject)\b'
+    exclude_pattern: '\b(?:placement|cgpa\s+of|step-by-step\s+plan|it\d{3}|mc\d{3}|ie\d{3}|m\.?\s*sc|m\.?\s*tech|b\.?\s*tech)\b'
     required_slots: ["level"]
     question: "Which programme level does your academic/course policy question apply to?"
     options:
@@ -148,12 +148,6 @@ intents:
       - "B.Tech EVD"
       - "B.Tech CS&AI"
       - "Other"
-
-  masters_policy:
-    doc_type: "policy"
-    pattern: '\b(?:masters?|postgraduate|pg)\b.*\b(?:course\s+policy|rules?|curriculum|grading)\b|\b(?:course\s+policy|rules?)\b.*\b(?:masters?|pg)\b'
-    required_slots: ["programme"]
-    question: "Which masters programme do you mean?"
 
   academic_calendar:
     doc_type: "notice"

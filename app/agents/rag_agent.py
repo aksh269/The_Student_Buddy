@@ -424,18 +424,34 @@ class RagAgent:
 
 
 def _summarize_documents(documents: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
-    # Keep the stream payload light by sending only a short source summary.
+    # Deduplicate by underlying document, build readable titles, and cap at 5 chips.
     summarized: List[Dict[str, Any]] = []
+    seen_docs: set[str] = set()
     for document in documents:
         metadata = document.get("metadata") or {}
+        full_path = str(metadata.get("source_path") or metadata.get("file_path") or document.get("id") or "")
+        doc_key = str(metadata.get("source_path") or metadata.get("source_file") or full_path.rsplit("_", 1)[0]).lower()
+        if doc_key in seen_docs:
+            continue
+        seen_docs.add(doc_key)
+        clean_title = (
+            metadata.get("file_name")
+            or metadata.get("ai_title")
+            or __import__("app.services.rag_service", fromlist=["format_clean_source_title"]).format_clean_source_title(document)
+        )
+        if metadata.get("document_title"):
+            from app.services.rag_service import format_clean_source_title
+            clean_title = format_clean_source_title(document)
+        eff_year = str(metadata.get("effective_from") or metadata.get("academic_year") or "").strip()
         summarized.append(
             {
-                "id": document.get("id"),
-                "title": metadata.get("file_name")
-                or metadata.get("ai_title")
-                or metadata.get("file_path")
-                or document.get("id"),
+                "id": doc_key,
+                "title": clean_title,
+                "effective_year": eff_year,
+                "full_path": full_path,
                 "distance": document.get("distance"),
             }
         )
+        if len(summarized) >= 5:
+            break
     return summarized
