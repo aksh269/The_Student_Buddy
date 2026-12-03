@@ -153,7 +153,7 @@ def retrieve_node(state: RagState) -> RagState:
     if not is_mocked and app_config.MULTI_QUERY:
         eff_top_k = max(base_top_k, 9) if is_agg else base_top_k
         max_per_source = 4 if is_agg else 2
-        variants = generate_query_variants(effective_query, max_variants=4, use_llm=bool(state.get("use_llm_variants", False)))
+        variants = generate_query_variants(effective_query, max_variants=2, use_llm=bool(state.get("use_llm_variants", False)))
         if len(variants) > 1:
             prepared = _retrieve_multi_query(
                 variants=variants,
@@ -171,7 +171,11 @@ def retrieve_node(state: RagState) -> RagState:
                 collection_name=state.get("collection_name", "documents_collection"),
                 max_per_source=max_per_source,
             )
-        if app_config.MULTI_HOP:
+        top_has_faq = any(
+            str((d.get("metadata") or {}).get("doc_type") or "").lower() == "faq"
+            for d in (prepared.get("retrieved_documents") or [])[:2]
+        )
+        if app_config.MULTI_HOP and not top_has_faq:
             _, prepared = run_multihop_retrieval(
                 query=effective_query,
                 initial_state=prepared,

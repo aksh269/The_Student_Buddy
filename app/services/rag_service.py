@@ -661,10 +661,12 @@ def format_clean_source_title(document: Dict[str, Any]) -> str:
     return title
 
 
-def _format_context(documents: List[Dict[str, Any]], max_chars: int = 12800) -> str:
+def _format_context(documents: List[Dict[str, Any]], max_chars: int = 7500) -> str:
     # Build a readable, source-titled context block capped by character budget.
     if not documents:
         return ""
+    if str((documents[0].get("metadata") or {}).get("doc_type") or "").lower() == "faq":
+        max_chars = min(max_chars, 5500)
 
     ordered_docs = _order_for_context_attention(documents)
     context_parts: List[str] = []

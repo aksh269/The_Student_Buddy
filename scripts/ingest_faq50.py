@@ -75,6 +75,8 @@ def main() -> None:
     ids: List[str] = []
     docs: List[str] = []
     metas: List[Dict[str, str]] = []
+    faq_dir = REPO_ROOT / "db" / "document" / "daiict_document" / "faq"
+    faq_dir.mkdir(parents=True, exist_ok=True)
 
     for i, it in enumerate(items, 1):
         meta = infer_faq_metadata(it)
@@ -85,6 +87,21 @@ def main() -> None:
             f"Search aliases: {' | '.join(aliases)}\n\n"
             f"Answer: {it['reference_answer']}"
         )
+        md_content = (
+            "---\n"
+            f'doc_type: "faq"\n'
+            f'programme: "{meta["programme"]}"\n'
+            f'level: "{meta["level"]}"\n'
+            f'academic_year: "{meta["academic_year"]}"\n'
+            f'effective_from: "{meta["effective_from"]}"\n'
+            f'canonical: "true"\n'
+            f'document_title: "{meta["document_title"]}"\n'
+            "---\n\n"
+            f"# {meta['document_title']} ({it['id']})\n\n"
+            f"{chunk_text}\n"
+        )
+        (faq_dir / f"faq_{it['id']}.md").write_text(md_content, encoding="utf-8")
+        meta["source_path"] = f"faq/faq_{it['id']}.md"
         ids.append(f"faq_{it['id']}_0")
         docs.append(chunk_text)
         metas.append(meta)
