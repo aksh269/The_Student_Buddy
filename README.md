@@ -414,17 +414,9 @@ We tested the live website end-to-end in Microsoft Edge at `2x` display scale ac
 ![Figure 18: Live Microsoft Edge test results by group across 75 interactive tests](docs/img/chart8_live_edge_results.png)
 *Figure 18: Stacked counts of Works, Partly works, and Does not work across all ten live Edge test groups (n=75). In plain words: Vague questions, multi-turn clarification, memory follow-ups, false premises, robustness, error recovery, and past failure re-tests all scored 100%, while 6 cases in normal, safety, and out-of-campus groups exposed remaining edge cases.*
 
-| Desktop Home Screen | Mobile Home Screen (`375x812`) |
-| :---: | :---: |
-| ![Desktop Home](docs/screenshots/00_home_desktop.png) | ![Mobile Home](docs/screenshots/00_home_mobile.png) |
-
-| Streaming Typing Indicator | Broken Backend Error + Retry |
-| :---: | :---: |
-| ![Typing Indicator](docs/screenshots/00_typing_indicator.png) | ![Broken Backend Retry](docs/screenshots/78_I01_broken_backend.png) |
-
-| Clarification Step 1 (Tappable Options) | Clarification Step 2 (After Clicking Option) |
-| :---: | :---: |
-| ![Clarify Step 1](docs/screenshots/66_C01_fees_flow_step1.png) | ![Clarify Step 2](docs/screenshots/67_C01_fees_flow_step2.png) |
+| Desktop Home Screen | Mobile Home Screen (`375x812`) | Streaming Typing Indicator |
+| :---: | :---: | :---: |
+| ![Desktop Home](docs/screenshots/00_home_desktop.png) | ![Mobile Home](docs/screenshots/00_home_mobile.png) | ![Typing Indicator](docs/screenshots/00_typing_indicator.png) |
 
 #### Live User & Test Screenshots (`sc1`–`sc17`) with Backend Trace
 Below are all 17 captured UI screenshots (`sc1`–`sc17`) alongside their backend routing agent, query normalization/rewriting, and recorded response times (`qa/ui_tests/transcripts.json` for `sc1`–`sc8`; session logs for `sc9`–`sc17` did not store per-turn latency):
